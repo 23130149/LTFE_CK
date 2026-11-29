@@ -1,6 +1,9 @@
 import type { NavigationItem } from '../types/navigation.ts';
 import { routes } from '../routing/routes.ts';
 
+export const menu: NavigationItem[] = [
+    { title: 'Mới nhất', href: '/tin-moi-nhat' },
+    { title: 'Xem nhiều', href: '/tin-xem-nhieu' },
 export const quickNewsLinks: NavigationItem[] = [
     { title: 'Mới nhất', href: routes.latest },
     { title: 'Xem nhiều', href: routes.popular },
@@ -25,21 +28,7 @@ export const sectionLinks: NavigationItem[] = [
     { title: 'Cộng đồng', href: '/cong-dong' },
 ];
 
-export const menu: NavigationItem[] = [...quickNewsLinks, ...sectionLinks];
-
-export const newsTopics = {
-    economy: 'Diễn đàn Kinh tế mùa Thu',
-    weather: 'El Nino trở lại',
-    walkingBridge: 'Cầu đi bộ qua sông Sài Gòn',
-    assembly: 'Kỳ họp thứ 2 Quốc hội khóa XVI',
-    education: 'Tiếp sức đến trường 2026',
-    cityBus: 'TP.HCM miễn phí xe buýt',
-};
-
-export const hotTags: string[] = Object.values(newsTopics);
-
-export const headerLinks = [
-    { title: 'Podcast', href: 'https://podcast.tuoitre.vn/', external: true },
-    { title: 'YouTube', href: 'https://www.youtube.com/@baotuoitre', external: true },
-    { title: 'Cần biết', href: routes.guides, external: false },
+export const hotTags: string[] = [
+    'Diễn đàn Kinh tế mùa Thu', 'El Nino trở lại', 'Cầu đi bộ qua sông Sài Gòn',
+    'Kỳ họp thứ 2 Quốc hội khóa XVI', 'Tiếp sức đến trường 2026', 'TP.HCM miễn phí xe buýt',
 ];

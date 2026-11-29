@@ -1,8 +1,16 @@
 import type { NavigationItem } from '../types/navigation.ts';
+import { routes } from '../routing/routes.ts';
 
 export const menu: NavigationItem[] = [
     { title: 'Mới nhất', href: '/tin-moi-nhat' },
     { title: 'Xem nhiều', href: '/tin-xem-nhieu' },
+export const quickNewsLinks: NavigationItem[] = [
+    { title: 'Mới nhất', href: routes.latest },
+    { title: 'Xem nhiều', href: routes.popular },
+    { title: 'Video', href: routes.video },
+];
+
+export const sectionLinks: NavigationItem[] = [
     { title: 'Thời sự', href: '/thoi-su' },
     { title: 'Thế giới', href: '/the-gioi' },
     { title: 'Pháp luật', href: '/phap-luat' },

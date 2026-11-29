@@ -1,10 +1,27 @@
-import { useRef } from 'react'
+import { useLayoutEffect, useRef } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { headerLinks, menu, sectionLinks } from '../data/menu.ts'
 import { routes } from '../routing/routes.ts'
 
 export default function Header() {
     const directory = useRef<HTMLDivElement>(null)
+    const navigation = useRef<HTMLElement>(null)
+
+    useLayoutEffect(() => {
+        const nav = navigation.current
+        if (!nav) return
+
+        const root = document.documentElement
+        const updateScrollOffset = () => root.style.setProperty('--site-nav-height', `${nav.offsetHeight}px`)
+        updateScrollOffset()
+
+        const observer = new ResizeObserver(updateScrollOffset)
+        observer.observe(nav, { box: 'border-box' })
+        return () => {
+            observer.disconnect()
+            root.style.removeProperty('--site-nav-height')
+        }
+    }, [])
 
     return (
         <>
@@ -20,7 +37,7 @@ export default function Header() {
                 </div>
             </header>
 
-            <nav className="site-nav" aria-label="Chuyên mục chính">
+            <nav ref={navigation} className="site-nav" aria-label="Chuyên mục chính">
                 <div className="container site-nav__inner">
                     <NavLink className="site-nav__home" to={routes.home} end aria-label="Trang chủ">
                         <span aria-hidden="true" className="site-nav__home-icon" />

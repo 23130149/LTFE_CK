@@ -103,7 +103,7 @@
 .community-detail figure { margin: 26px 0; }
 .community-detail figcaption { font-size: 12px; color: #62686d; margin-top: 8px; }
 .community-detail__body p { font-size: 18px; line-height: 1.9; margin: 24px 0; white-space: pre-wrap; }
-.community-comments { border-top: 2px solid #c31620; margin-top: 32px; padding-top: 22px; scroll-margin-top: 20px; }
+.community-comments { border-top: 2px solid #c31620; margin-top: 32px; padding-top: 22px; }
 .community-comments h2 { font-size: 24px; margin-bottom: 8px; }
 .community-comments > form > button { justify-self: start; }
 .community-comment-list { margin-top: 24px; }

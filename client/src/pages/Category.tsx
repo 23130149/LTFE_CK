@@ -10,7 +10,7 @@ import { selectLatestNews, selectNewsArticles, selectNewsViews, selectPopularNew
 export default function Category() {
     const { zone = '' } = useParams()
     const [params] = useSearchParams()
-    const path = `/${zone}`
+    const path = `/${zone.toLowerCase()}`
     const isPopular = path === routes.popular
     const isLatest = path === routes.latest
     const news = useAppSelector(isPopular ? selectPopularNews : isLatest ? selectLatestNews : selectNewsArticles)

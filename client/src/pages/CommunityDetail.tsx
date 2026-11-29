@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Link, useLocation, useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import CategoryImage from '../components/category/CategoryImage.tsx';
 import CommunityComments from '../components/community/CommunityComments.tsx';
 import { communityDate } from '../services/communityFormat.ts';
@@ -10,7 +10,6 @@ import { communityArticlePath, routes } from '../routing/routes.ts';
 
 export default function CommunityDetail() {
     const { id } = useParams();
-    const { hash } = useLocation();
     const dispatch = useAppDispatch();
     const warning = useAppSelector(selectCommunityWarning);
     const likes = useAppSelector(selectCommunityLikes);
@@ -23,10 +22,6 @@ export default function CommunityDetail() {
         document.title = title;
         return () => { document.title = previous; };
     }, [title]);
-    useEffect(() => {
-        if (hash === '#binh-luan') document.getElementById('binh-luan')?.scrollIntoView();
-        else window.scrollTo(0, 0);
-    }, [id, hash]);
     const liked = post ? likes.includes(post.id) : false;
     return <main className="community-page community-detail" id="main-content">
         <nav className="category-breadcrumb" aria-label="Đường dẫn trang"><Link to={routes.home}>Trang chủ</Link><span aria-hidden="true">/</span><Link to={routes.community}>Cộng đồng</Link><span aria-hidden="true">/</span><span aria-current="page">Thảo luận</span></nav>

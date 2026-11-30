@@ -1,7 +1,6 @@
-import { createBrowserRouter, Outlet } from 'react-router-dom'
+import { createBrowserRouter, Navigate } from 'react-router-dom'
 import type { RouteObject } from 'react-router-dom'
 import Layout from './Layout.tsx'
-import EducationAlias from './EducationAlias.tsx'
 import ErrorPage from './Error.tsx'
 import Home from '../pages/Home.tsx'
 import Category from '../pages/Category.tsx'
@@ -51,18 +50,11 @@ export const appRoutes: RouteObject[] = [
         errorElement: <ErrorPage />,
         loader: newsLoader,
         children: [
-            {
-                element: <main className="main" id="main-content"><Outlet /></main>,
-                children: [
-                    { index: true, element: <Home /> },
-                    { path: 'bai/:id', element: <ArticleDetail /> },
-                    { path: routes.video.slice(1), element: <VideoPage /> },
-                    { path: routes.educationLegacy.slice(1), element: <EducationAlias /> },
-                    { path: ':zone', element: <Category /> },
-                    { path: '*', element: <NotFoundPage embedded /> },
-                ],
-            },
+            { index: true, element: <Home /> },
+            { path: 'bai/:id', element: <ArticleDetail /> },
+            { path: routes.video.slice(1), element: <VideoPage /> },
             { path: routes.education.slice(1), element: <CategoryPage config={educationConfig} /> },
+            { path: routes.educationLegacy.slice(1), element: <Navigate to={routes.education} replace /> },
             ...editorialSections.flatMap(section => [
                 { path: section.path.slice(1), element: <EditorialSectionPage section={section} /> },
                 { path: `${section.path.slice(1)}/bai/:id`, element: <EditorialArticleDetail section={section} /> },
@@ -78,10 +70,17 @@ export const appRoutes: RouteObject[] = [
                     { path: 'bai/:id', element: <CommunityDetail /> },
                 ] },
             { path: routes.thoiSu.slice(1), element: <CategoryPage config={thoiSuConfig} /> },
+            { path: `${routes.thoiSu.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={thoiSuConfig} /> },
             { path: routes.theGioi.slice(1), element: <CategoryPage config={theGioiConfig} /> },
+            { path: `${routes.theGioi.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={theGioiConfig} /> },
             { path: routes.phapLuat.slice(1), element: <CategoryPage config={phapLuatConfig} /> },
+            { path: `${routes.phapLuat.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={phapLuatConfig} /> },
             { path: routes.kinhDoanh.slice(1), element: <CategoryPage config={kinhDoanhConfig} /> },
+            { path: `${routes.kinhDoanh.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={kinhDoanhConfig} /> },
             { path: routes.congNghe.slice(1), element: <CategoryPage config={congNgheConfig} /> },
+            { path: `${routes.congNghe.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={congNgheConfig} /> },
+            { path: ':zone', element: <Category /> },
+            { path: '*', element: <NotFoundPage embedded /> },
         ],
     },
 ]

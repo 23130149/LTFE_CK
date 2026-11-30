@@ -1,6 +1,7 @@
-import { createBrowserRouter, Navigate } from 'react-router-dom'
+import { createBrowserRouter, Outlet } from 'react-router-dom'
 import type { RouteObject } from 'react-router-dom'
 import Layout from './Layout.tsx'
+import EducationAlias from './EducationAlias.tsx'
 import ErrorPage from './Error.tsx'
 import Home from '../pages/Home.tsx'
 import Category from '../pages/Category.tsx'
@@ -50,11 +51,19 @@ export const appRoutes: RouteObject[] = [
         errorElement: <ErrorPage />,
         loader: newsLoader,
         children: [
-            { index: true, element: <Home /> },
-            { path: 'bai/:id', element: <ArticleDetail /> },
-            { path: routes.video.slice(1), element: <VideoPage /> },
+            {
+                element: <main className="main" id="main-content"><Outlet /></main>,
+                children: [
+                    { index: true, element: <Home /> },
+                    { path: 'bai/:id', element: <ArticleDetail /> },
+                    { path: routes.video.slice(1), element: <VideoPage /> },
+                    { path: ':zone', element: <Category /> },
+                    { path: '*', element: <NotFoundPage embedded /> },
+                ],
+            },
             { path: routes.education.slice(1), element: <CategoryPage config={educationConfig} /> },
-            { path: routes.educationLegacy.slice(1), element: <Navigate to={routes.education} replace /> },
+            { path: `${routes.education.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={educationConfig} /> },
+            { path: routes.educationLegacy.slice(1), element: <EducationAlias /> },
             ...editorialSections.flatMap(section => [
                 { path: section.path.slice(1), element: <EditorialSectionPage section={section} /> },
                 { path: `${section.path.slice(1)}/bai/:id`, element: <EditorialArticleDetail section={section} /> },
@@ -79,8 +88,6 @@ export const appRoutes: RouteObject[] = [
             { path: `${routes.kinhDoanh.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={kinhDoanhConfig} /> },
             { path: routes.congNghe.slice(1), element: <CategoryPage config={congNgheConfig} /> },
             { path: `${routes.congNghe.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={congNgheConfig} /> },
-            { path: ':zone', element: <Category /> },
-            { path: '*', element: <NotFoundPage embedded /> },
         ],
     },
 ]

@@ -38,6 +38,6 @@ export default function CommunityComposer({ onPublished }: { onPublished: () => 
                 <div className="community-form__actions"><button className="community-primary" type="submit">Đăng bài demo</button><button type="button" onClick={close}>Hủy</button></div>
             </form>}
         </div>
-        {success && <p className="community-success" role="status">{success.persisted ? 'Bài viết demo đã được lưu trên trình duyệt này.' : 'Bài viết demo chỉ được thêm trong phiên này vì trình duyệt không cho lưu dữ liệu.'} <Link to={communityArticlePath(success.id)}>Mở bài viết →</Link></p>}
+        {success && <p className="community-success" role="status">{success.persisted ? 'Bài viết demo đã được lưu trên trình duyệt này.' : 'Bài viết demo đã được thêm và chỉ giữ trong phiên này.'} <Link to={communityArticlePath(success.id)}>Mở bài viết →</Link></p>}
     </section>;
 }

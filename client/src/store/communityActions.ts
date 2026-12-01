@@ -12,10 +12,13 @@ export const publishCommunityPost = (input: CommunityPostInput): CommunityThunk<
     const clean = { title: input.title.trim(), content: input.content.trim(), topicId: input.topicId, author: input.author.trim() || 'Bạn đọc · demo' };
     const error = validateCommunityPost(clean);
     if (error) return { error, persisted: false };
-    if (getState().community.local.posts.length >= communityLimits.posts) return { error: 'Bản demo cho phép tối đa 30 bài trên trình duyệt này.', persisted: false };
+    const previousCount = getState().community.local.posts.length;
+    if (previousCount >= communityLimits.posts) return { error: 'Bản demo cho phép tối đa 30 bài trên trình duyệt này.', persisted: false };
     const post = { ...clean, id: `local-post-${crypto.randomUUID()}`, publishedAt: new Date().toISOString(), demoLikes: 0 };
     dispatch(postPublished(post));
-    return { error: '', persisted: getState().community.persistence === 'ready', id: post.id };
+    const { local, persistence } = getState().community;
+    if (local.posts.length === previousCount) return { error: 'Không thể thêm bài viết demo. Vui lòng thử lại.', persisted: false };
+    return { error: '', persisted: persistence === 'ready', id: post.id };
 };
 
 export const commentOnCommunityPost = (postId: string, author: string, content: string): CommunityThunk<string> => (dispatch, getState) => {
@@ -23,9 +26,10 @@ export const commentOnCommunityPost = (postId: string, author: string, content: 
     if (!clean || clean.length > communityLimits.comment) return 'Nhập bình luận từ 1 đến 1.000 ký tự.';
     if (name.length > communityLimits.author) return 'Tên hiển thị tối đa 40 ký tự.';
     if (!selectCommunityPostById(getState(), postId)) return 'Bài viết không tồn tại.';
-    if (getState().community.local.comments.length >= communityLimits.comments) return 'Bản demo đã đạt giới hạn 200 bình luận trên trình duyệt này.';
+    const previousCount = getState().community.local.comments.length;
+    if (previousCount >= communityLimits.comments) return 'Bản demo đã đạt giới hạn 200 bình luận trên trình duyệt này.';
     dispatch(commentAdded({ id: `local-comment-${crypto.randomUUID()}`, postId, author: name, content: clean, createdAt: new Date().toISOString() }));
-    return '';
+    return getState().community.local.comments.length > previousCount ? '' : 'Không thể thêm bình luận demo. Vui lòng thử lại.';
 };
 
 export const voteInCommunityPoll = (pollId: string, optionId: string): CommunityThunk<boolean> => (dispatch, getState) => {

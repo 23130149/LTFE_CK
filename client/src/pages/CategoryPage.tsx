@@ -38,7 +38,7 @@ export default function CategoryPage({ config }: { config: CategoryConfig }) {
 function ClassicCategory({ config }: { config: CategoryConfig }) {
     const [searchParams] = useSearchParams();
     const activeSection = config.filterSections ? searchParams.get('muc') || '' : '';
-    return <main id="main-content" className={`category-page${config.filterSections ? ' category-page--filterable' : ''}`}>
+    return <main id="main-content" tabIndex={-1} className={`category-page${config.filterSections ? ' category-page--filterable' : ''}`}>
         <CategoryHeader config={config} /><CategoryNavigation config={config} activeSection={activeSection} />
         <div className="category-demo"><strong>{categoryMessages.demo}</strong><p>{config.demoDescription || categoryMessages.demoDescription}</p></div>
         <ClassicContent key={activeSection} config={config} activeSection={activeSection} />

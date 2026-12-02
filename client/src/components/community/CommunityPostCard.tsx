@@ -18,6 +18,6 @@ export default function CommunityPostCard({ post }: { post: CommunityPost }) {
         <h3><Link to={communityArticlePath(post.id)}>{post.title}</Link></h3>
         <p className="community-post__summary">{post.content.split('\n\n')[0]}</p>
         {post.image && <Link to={communityArticlePath(post.id)} aria-label={`Đọc: ${post.title}`}><CategoryImage image={post.image} /></Link>}
-        <div className="community-post__actions"><button type="button" aria-pressed={liked} onClick={() => dispatch(likeToggled(post.id))}>♡ {liked ? 'Đã đồng cảm' : 'Đồng cảm'} · {post.demoLikes + Number(liked)}</button><Link to={`${communityArticlePath(post.id)}#binh-luan`}>{commentCount} bình luận demo →</Link></div>
+        <div className="community-post__actions"><button type="button" aria-label="Đồng cảm" aria-pressed={liked} aria-description={`${post.demoLikes + Number(liked)} lượt đồng cảm demo`} onClick={() => dispatch(likeToggled(post.id))}>♡ {liked ? 'Đã đồng cảm' : 'Đồng cảm'} · {post.demoLikes + Number(liked)}</button><Link to={`${communityArticlePath(post.id)}#binh-luan`}>{commentCount} bình luận demo →</Link></div>
     </article>;
 }

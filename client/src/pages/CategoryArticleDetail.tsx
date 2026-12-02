@@ -30,7 +30,7 @@ export default function CategoryArticleDetail({ config }: { config: CategoryConf
         : categoryTopicPath(config.path, config.filterSections && config.subcategories.includes(topic) ? topic : '');
     const sectionPath = categoryTopicPath(config.path, article?.section ?? '');
 
-    return <main id="main-content" className="category-page category-page--filterable category-detail">
+    return <main id="main-content" tabIndex={-1} className="category-page category-page--filterable category-detail">
         <nav aria-label="Đường dẫn trang" className="category-breadcrumb"><Link to={routes.home}>Trang chủ</Link><span aria-hidden="true">/</span><Link to={backPath} state={list?.state}>{config.title}</Link>{article && <>{!isEducation && <><span aria-hidden="true">/</span><Link to={sectionPath}>{article.section}</Link></>}<span aria-hidden="true">/</span><span aria-current="page">Bài viết</span></>}</nav>
         {!article ? <section className="category-state"><h1>Bài viết không tồn tại</h1><p>Hãy chọn bài khác trong chuyên mục {config.title}.</p><Link to={backPath} state={list?.state}>← Về {config.title}</Link></section> : <>
             <article>

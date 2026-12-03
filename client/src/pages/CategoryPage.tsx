@@ -90,7 +90,7 @@ function SectionCategory({ config, articles }: ViewProps) {
     const selectedArticles = tab === 0 ? articles : isThoiSu && selectedSection === 'Nổi bật'
         ? articles.slice(0, 4) : articles.filter((article) => article.section === selectedSection);
     const items = selectedArticles.map((article) => toSectionArticle(article, config.path));
-    return <main id="main-content" className="container sec-page">
+    return <main id="main-content" tabIndex={-1} className="container sec-page">
         {isThoiSu && (
             <nav className="sec-crumb" aria-label="Đường dẫn trang">
                 <Link to="/">Trang chủ</Link><span>/</span><span>{config.title}</span>

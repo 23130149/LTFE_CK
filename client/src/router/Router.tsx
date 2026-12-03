@@ -52,7 +52,7 @@ export const appRoutes: RouteObject[] = [
         loader: newsLoader,
         children: [
             {
-                element: <main className="main" id="main-content"><Outlet /></main>,
+                element: <main className="main" id="main-content" tabIndex={-1}><Outlet /></main>,
                 children: [
                     { index: true, element: <Home /> },
                     { path: 'bai/:id', element: <ArticleDetail /> },

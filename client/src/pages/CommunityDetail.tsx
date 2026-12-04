@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Link, useLocation, useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import CategoryImage from '../components/category/CategoryImage.tsx';
 import CommunityComments from '../components/community/CommunityComments.tsx';
 import { communityDate } from '../services/communityFormat.ts';
@@ -10,7 +10,6 @@ import { communityArticlePath, routes } from '../routing/routes.ts';
 
 export default function CommunityDetail() {
     const { id } = useParams();
-    const { hash } = useLocation();
     const dispatch = useAppDispatch();
     const warning = useAppSelector(selectCommunityWarning);
     const likes = useAppSelector(selectCommunityLikes);
@@ -23,12 +22,8 @@ export default function CommunityDetail() {
         document.title = title;
         return () => { document.title = previous; };
     }, [title]);
-    useEffect(() => {
-        if (hash === '#binh-luan') document.getElementById('binh-luan')?.scrollIntoView();
-        else window.scrollTo(0, 0);
-    }, [id, hash]);
     const liked = post ? likes.includes(post.id) : false;
-    return <main className="community-page community-detail" id="main-content">
+    return <main className="community-page community-detail" id="main-content" tabIndex={-1}>
         <nav className="category-breadcrumb" aria-label="Đường dẫn trang"><Link to={routes.home}>Trang chủ</Link><span aria-hidden="true">/</span><Link to={routes.community}>Cộng đồng</Link><span aria-hidden="true">/</span><span aria-current="page">Thảo luận</span></nav>
         {warning && <p className="community-error" role="status">{warning}</p>}
         {!post ? <section className="community-empty"><h1>Thảo luận không tồn tại</h1><p>Bài demo có thể thuộc một trình duyệt khác hoặc chưa được lưu. Hãy chọn bài trong danh sách hiện tại.</p><Link to={routes.community}>← Về Cộng đồng</Link></section> : <>
@@ -36,7 +31,7 @@ export default function CommunityDetail() {
                 <div className="community-disclosure"><strong>Thảo luận demo</strong><p>Nội dung và tác giả minh họa cho đồ án. Bài do bạn tạo chỉ có trên trình duyệt này, không được gửi đến Tuổi Trẻ.</p></div>
                 {post.image && <figure><CategoryImage image={post.image} priority /><figcaption>Ảnh minh họa dùng trong đồ án, không mô tả nhân vật hoặc sự kiện trong bài.</figcaption></figure>}
                 <div className="community-detail__body">{post.content.split(/\n\s*\n/).map((paragraph, index) => <p key={`${post.id}-${index}`}>{paragraph}</p>)}</div>
-                <div className="community-post__actions"><button type="button" aria-pressed={liked} onClick={() => dispatch(likeToggled(post.id))}>♡ {liked ? 'Đã đồng cảm' : 'Đồng cảm'} · {post.demoLikes + Number(liked)} (demo)</button><Link to={routes.community}>← Về Cộng đồng</Link></div>
+                <div className="community-post__actions"><button type="button" aria-label="Đồng cảm" aria-pressed={liked} aria-description={`${post.demoLikes + Number(liked)} lượt đồng cảm demo`} onClick={() => dispatch(likeToggled(post.id))}>♡ {liked ? 'Đã đồng cảm' : 'Đồng cảm'} · {post.demoLikes + Number(liked)} (demo)</button><Link to={routes.community}>← Về Cộng đồng</Link></div>
             </article>
             <CommunityComments key={post.id} postId={post.id} />
             {related.length > 0 && <section className="community-related"><h2>Cùng chủ đề {topic?.name}</h2><ul>{related.map(item => <li key={item.id}><Link to={communityArticlePath(item.id)}>{item.title} →</Link></li>)}</ul></section>}

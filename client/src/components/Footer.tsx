@@ -43,6 +43,7 @@ export default function Footer() {
                         </ul>
                     </nav>
                 </div>
+                <p className="site-footer__disclosure">© Demo học tập, không phải trang chính thức của Báo Tuổi Trẻ.</p>
             </div>
         </footer>
     )

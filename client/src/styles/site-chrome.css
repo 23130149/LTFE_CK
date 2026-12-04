@@ -164,7 +164,9 @@
 .site-footer .site-wordmark:hover { text-decoration: none; }
 .site-footer a[aria-current="page"] { color: #ac1020; }
 
-.site-shell #main-content { scroll-margin-top: 60px; }
+.site-footer__disclosure { padding-bottom: 20px; }
+
+html { scroll-padding-top: calc(var(--site-nav-height, 0px) + 8px); }
 
 @supports not selector(:popover-open) {
     .site-nav__toggle, .site-nav__directory { display: none; }

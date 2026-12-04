@@ -7,6 +7,7 @@ export type CommunityTab = 'moi-nhat' | 'thinh-hanh' | 'da-tham-gia';
 export const selectCommunityTopics = (state: RootState) => state.community.topics;
 export const selectCommunityLocalState = (state: RootState) => state.community.local;
 export const selectCommunityWarning = (state: RootState) => state.community.warning;
+export const selectCommunityPersistence = (state: RootState) => state.community.persistence;
 export const selectCommunityMemberships = (state: RootState) => state.community.local.memberships;
 export const selectCommunityLikes = (state: RootState) => state.community.local.likes;
 export const selectCommunityVotes = (state: RootState) => state.community.local.votes;

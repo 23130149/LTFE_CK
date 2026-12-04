@@ -78,6 +78,8 @@ export const educationConfig = Object.freeze<CategoryConfig>({
     navigationNote: 'Chuyên mục con đang ở chế độ giới thiệu.',
     subcategories: ['Tuyển sinh', 'Nhịp sống học đường', 'Chân dung nhà giáo', 'Du học', 'Câu chuyện giáo dục'],
     featuredCount: 4, pageSize: 6, listTitle: 'Tin giáo dục',
+    demoDescription: 'Bài viết và ngày đăng là dữ liệu minh họa tự biên soạn cho đồ án. Các tình huống học tập được xây dựng để minh họa, không phải tin tức hay thông báo tuyển sinh chính thức.',
+    imageCaption: 'Ảnh minh họa chủ đề học tập trong bản demo.',
     sidebarTitle: 'Cùng bạn đến trường',
     sidebarDescription: 'Một vài gợi ý nhỏ cho hành trình học tập mỗi ngày.',
     guides: [

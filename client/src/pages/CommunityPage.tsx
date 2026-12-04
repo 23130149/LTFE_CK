@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import CommunityComposer from '../components/community/CommunityComposer.tsx';
 import CommunityGroups from '../components/community/CommunityGroups.tsx';
@@ -34,7 +34,7 @@ export default function CommunityPage() {
         next.delete('muc'); next.delete('tab');
         setParams(next, { preventScrollReset: true });
     }
-    return <main className="community-page" id="main-content">
+    return <main className="community-page" id="main-content" tabIndex={-1}>
         <nav className="category-breadcrumb" aria-label="Đường dẫn trang"><Link to={routes.home}>Trang chủ</Link><span aria-hidden="true">/</span><span aria-current="page">Cộng đồng</span></nav>
         <div className="community-heading"><div><span className="community-eyebrow">KẾT NỐI · LẮNG NGHE · CHIA SẺ</span><h1>CỘNG ĐỒNG</h1></div><p>Câu chuyện của bạn,<br />góc nhìn của chúng ta.</p></div>
         <div className="community-disclosure"><strong>Không gian demo học tập</strong><p>Bài viết, tác giả, thời gian và số tương tác đều là minh họa. Hoạt động chỉ được lưu trên trình duyệt này; không có tài khoản hay kết nối hệ thống Tuổi Trẻ.</p></div>
@@ -54,6 +54,18 @@ export default function CommunityPage() {
 
 function DiscussionList({ posts, onReset }: { posts: readonly CommunityPost[]; onReset: () => void }) {
     const [visible, setVisible] = useState(5);
+    const items = useRef<HTMLDivElement>(null);
+    const focusIndex = useRef<number | null>(null);
+    useEffect(() => {
+        if (focusIndex.current === null) return;
+        const link = items.current?.children.item(focusIndex.current)?.querySelector<HTMLAnchorElement>('h3 a');
+        focusIndex.current = null;
+        link?.focus();
+    }, [visible]);
+
     if (!posts.length) return <div className="community-empty"><h3>Chưa có thảo luận phù hợp</h3><p>Thử chủ đề khác hoặc đồng cảm, bình luận, đăng bài demo để tạo hoạt động của bạn.</p><button type="button" onClick={onReset}>Xem tất cả thảo luận</button></div>;
-    return <><div className="community-post-list">{posts.slice(0, visible).map(post => <CommunityPostCard key={post.id} post={post} />)}</div><div className="community-more"><p className="community-muted" role="status">Đang hiển thị {Math.min(visible, posts.length)}/{posts.length} thảo luận</p>{visible < posts.length ? <button type="button" onClick={() => setVisible(count => count + 5)}>Xem thêm thảo luận ↓</button> : <p>Bạn đã xem hết thảo luận phù hợp.</p>}</div></>;
+    return <><div ref={items} className="community-post-list">{posts.slice(0, visible).map(post => <CommunityPostCard key={post.id} post={post} />)}</div><div className="community-more"><p className="community-muted" role="status">Đang hiển thị {Math.min(visible, posts.length)}/{posts.length} thảo luận</p>{visible < posts.length ? <button type="button" onClick={event => {
+        if (event.detail === 0) focusIndex.current = visible;
+        setVisible(count => count + 5);
+    }}>Xem thêm thảo luận ↓</button> : <p>Bạn đã xem hết thảo luận phù hợp.</p>}</div></>;
 }

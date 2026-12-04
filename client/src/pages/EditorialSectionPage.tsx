@@ -38,7 +38,7 @@ export default function EditorialSectionPage({ section }: { section: EditorialSe
         setParams(next ? { muc: next } : {}, { preventScrollReset: true });
     }
 
-    return <main className="category-page editorial-page" id="main-content">
+    return <main className="category-page editorial-page" id="main-content" tabIndex={-1}>
         <nav className="category-breadcrumb" aria-label="Đường dẫn trang"><Link to="/">Trang chủ</Link><span aria-hidden="true">/</span><span aria-current="page">{section.title}</span></nav>
         <header className="category-heading"><div className="category-heading__line"><h1>{section.title}</h1><p>{section.description}</p></div></header>
         <nav className="editorial-topics" aria-label={`Chủ đề ${section.title}`}>
@@ -72,7 +72,7 @@ export function EditorialArticleDetail({ section }: { section: EditorialSection 
         return () => { document.title = previous; };
     }, [article, section.title]);
 
-    return <main className="category-page editorial-detail" id="main-content">
+    return <main className="category-page editorial-detail" id="main-content" tabIndex={-1}>
         <nav className="category-breadcrumb" aria-label="Đường dẫn trang"><Link to="/">Trang chủ</Link><span aria-hidden="true">/</span><Link to={backPath}>{section.title}</Link><span aria-hidden="true">/</span><span aria-current="page">Bài viết</span></nav>
         {article ? <><article className="editorial-detail__article"><p className="editorial-detail__topic">{article.section}</p><h1>{article.title}</h1>{article.publishedAt && <time dateTime={article.publishedAt}>{dateFormatter.format(new Date(article.publishedAt))}</time>}
             <p className="editorial-detail__summary">{article.summary}</p><figure><CategoryImage image={article.image} priority /></figure>

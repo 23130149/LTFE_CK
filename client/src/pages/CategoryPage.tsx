@@ -1,6 +1,6 @@
 import type { CategoryArticle, CategoryConfig } from '../types/category.ts';
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import CategoryHeader from '../components/category/CategoryHeader.tsx';
 import CategoryNavigation from '../components/category/CategoryNavigation.tsx';
 import FeaturedArticle from '../components/category/FeaturedArticle.tsx';
@@ -14,6 +14,9 @@ import { toSectionArticle } from '../components/section/toSectionArticle.ts';
 import { categoryMessages } from '../config/categoryConfig.ts';
 import { useAppSelector } from '../store/hooks.ts';
 import { selectCategoryArticles, selectCategoryPage } from '../store/categorySelectors.ts';
+import { routes } from '../routing/routes.ts';
+import { getScrollKey } from '../routing/educationNavigation.ts';
+import type { EducationListState } from '../routing/educationNavigation.ts';
 import '../styles/section.css';
 
 const TODAY = new Date().toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
@@ -35,7 +38,7 @@ export default function CategoryPage({ config }: { config: CategoryConfig }) {
 function ClassicCategory({ config }: { config: CategoryConfig }) {
     const [searchParams] = useSearchParams();
     const activeSection = config.filterSections ? searchParams.get('muc') || '' : '';
-    return <main id="main-content" className={`category-page${config.filterSections ? ' category-page--filterable' : ''}`}>
+    return <main id="main-content" tabIndex={-1} className={`category-page${config.filterSections ? ' category-page--filterable' : ''}`}>
         <CategoryHeader config={config} /><CategoryNavigation config={config} activeSection={activeSection} />
         <div className="category-demo"><strong>{categoryMessages.demo}</strong><p>{config.demoDescription || categoryMessages.demoDescription}</p></div>
         <ClassicContent key={activeSection} config={config} activeSection={activeSection} />
@@ -44,15 +47,35 @@ function ClassicCategory({ config }: { config: CategoryConfig }) {
 
 function ClassicContent({ config, activeSection }: { config: CategoryConfig; activeSection: string }) {
     const pageSize = config.pageSize ?? 6;
-    const [visibleCount, setVisibleCount] = useState(pageSize);
+    const location = useLocation();
+    const navigate = useNavigate();
+    const [localCount, setLocalCount] = useState(pageSize);
+    const isEducation = config.path === routes.education;
+    const listState = location.state as EducationListState | null;
+    const visibleCount = isEducation ? listState?.visibleCount ?? pageSize : localCount;
     const options = useMemo(() => ({ section: activeSection, featuredCount: config.featuredCount, pageSize, visibleCount }), [activeSection, config.featuredCount, pageSize, visibleCount]);
     const page = useAppSelector((state) => selectCategoryPage(state, config.slug, options));
+
+    function loadMore() {
+        const nextCount = Math.min(visibleCount + pageSize, page.listTotal);
+        if (isEducation) {
+            const { pathname, search, hash } = location;
+            void navigate({ pathname, search, hash }, {
+                replace: true,
+                preventScrollReset: true,
+                state: { visibleCount: nextCount, scrollKey: getScrollKey(location) } satisfies EducationListState,
+            });
+        } else {
+            setLocalCount(nextCount);
+        }
+    }
+
     return <div className="category-layout">
         <div className="category-layout__main">
             {!activeSection && <FeaturedArticle articles={page.featured} layout={config.featuredLayout} />}
             {activeSection && <p className="category-filter-result" role="status">{page.total} bài viết · {activeSection}</p>}
             {!page.total && <CategoryEmpty />}
-            <CategoryNewsList articles={page.visibleArticles} totalCount={page.listTotal} config={activeSection ? { ...config, listTitle: activeSection } : config} visibleCount={visibleCount} onLoadMore={() => setVisibleCount((count) => Math.min(count + pageSize, page.listTotal))} />
+            <CategoryNewsList articles={page.visibleArticles} totalCount={page.listTotal} config={activeSection ? { ...config, listTitle: activeSection } : config} visibleCount={visibleCount} onLoadMore={loadMore} />
         </div>
         <CategorySidebar config={config} articles={config.filterSections ? page.sidebar : undefined} />
     </div>;
@@ -67,7 +90,7 @@ function SectionCategory({ config, articles }: ViewProps) {
     const selectedArticles = tab === 0 ? articles : isThoiSu && selectedSection === 'Nổi bật'
         ? articles.slice(0, 4) : articles.filter((article) => article.section === selectedSection);
     const items = selectedArticles.map((article) => toSectionArticle(article, config.path));
-    return <main id="main-content" className="container sec-page">
+    return <main id="main-content" tabIndex={-1} className="container sec-page">
         {isThoiSu && (
             <nav className="sec-crumb" aria-label="Đường dẫn trang">
                 <Link to="/">Trang chủ</Link><span>/</span><span>{config.title}</span>

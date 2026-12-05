@@ -2134,12 +2134,7 @@
         "image": {
           "src": "https://picsum.photos/seed/kd06/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        },
-        "content": [
-          "Phiên giao dịch đầu tuần ghi nhận thanh khoản tăng so với phiên trước. Nhóm cổ phiếu ngân hàng là điểm sáng khi nhiều mã vốn hóa lớn cùng đi lên, kéo chỉ số chung tăng điểm.",
-          "Nhà đầu tư cho biết dòng tiền tập trung vào các cổ phiếu có nền tảng tài chính ổn định và kết quả kinh doanh được cải thiện. Một số mã có biến động mạnh do khối lượng giao dịch lớn trong thời gian ngắn.",
-          "Các chuyên gia khuyến nghị nhà đầu tư theo dõi thông tin công bố từ doanh nghiệp và cân nhắc rủi ro trước khi ra quyết định. Đây là nội dung minh họa, không phải khuyến nghị đầu tư."
-        ]
+        }
       },
       {
         "id": "kd-07",
@@ -2150,12 +2145,7 @@
         "image": {
           "src": "https://picsum.photos/seed/kd07/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        },
-        "content": [
-          "Nhiều doanh nghiệp xuất khẩu đang điều chỉnh chiến lược sau những biến động trong thương mại quốc tế. Thay vì phụ thuộc vào một vài thị trường lớn, họ tìm kiếm khách hàng mới ở các khu vực khác nhau.",
-          "Việc đa dạng hóa thị trường đòi hỏi doanh nghiệp đầu tư thêm vào chứng nhận chất lượng, đóng gói và tiếp thị. Một số công ty hợp tác với hiệp hội ngành để chia sẻ thông tin và giảm chi phí tìm hiểu thị trường.",
-          "Lãnh đạo nhiều doanh nghiệp cho rằng việc chuẩn bị sớm giúp giảm rủi ro khi có thay đổi chính sách. Họ cũng nhấn mạnh tầm quan trọng của việc theo dõi thường xuyên các quy định của nước nhập khẩu."
-        ]
+        }
       },
       {
         "id": "kd-08",
@@ -2166,43 +2156,146 @@
         "image": {
           "src": "https://picsum.photos/seed/kd08/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
+        }
+      }
+    ],
+    "cong-nghe": [
+      {
+        "id": "cn-01",
+        "title": "Trí tuệ nhân tạo vào trường học: lợi ích và rủi ro",
+        "summary": "Nhiều trường thử nghiệm công cụ AI hỗ trợ học tập và chấm bài.",
+        "section": "Trí tuệ nhân tạo",
+        "publishedAt": "2026-11-01T07:00:00+07:00",
+        "image": {
+          "src": "https://picsum.photos/seed/cn01/720/450",
+          "alt": "Ảnh minh họa tin công nghệ"
         },
         "content": [
-          "Các cụm kho bãi và trung tâm phân phối mới đang được quy hoạch ở nhiều địa phương. Mục tiêu là rút ngắn thời gian vận chuyển và giảm chi phí logistics cho hàng hóa đi và đến khu vực.",
-          "Với doanh nghiệp địa phương, hạ tầng này mở ra cơ hội kết nối với chuỗi cung ứng lớn hơn. Tuy nhiên, nhiều đơn vị nhỏ vẫn cần hỗ trợ về vốn, công nghệ quản lý kho và đào tạo nhân lực.",
-          "Chính quyền địa phương cho biết sẽ phối hợp với cơ quan chức năng để công khai quỹ đất và điều kiện đầu tư. Đây là nội dung minh họa dành cho bản demo học tập."
+          "Nhiều trường học trên cả nước đang thử nghiệm các công cụ trí tuệ nhân tạo hỗ trợ việc học tập và chấm bài. Các công cụ này có thể gợi ý bài tập theo năng lực từng học sinh, giải thích lại kiến thức khi các em chưa hiểu và giúp giáo viên tiết kiệm thời gian chấm bài tự luận.",
+          "Giáo viên tham gia thử nghiệm cho rằng AI giúp họ nắm bắt nhanh hơn những khó khăn chung của lớp học, từ đó điều chỉnh bài giảng kịp thời. Tuy nhiên, nhiều người cũng nhấn mạnh rằng công nghệ chỉ là công cụ hỗ trợ, không thể thay thế vai trò định hướng và chăm sóc của thầy cô.",
+          "Về rủi ro, các chuyên gia giáo dục lo ngại học sinh lạm dụng AI để làm bài thay vì tự suy nghĩ, khiến kỹ năng tư duy và viết bị suy giảm. Dữ liệu cá nhân của học sinh khi sử dụng nền tảng AI cũng cần được bảo vệ chặt chẽ.",
+          "Để khắc phục, nhiều trường đề xuất xây dựng quy định rõ ràng về việc sử dụng AI trong bài tập, đồng thời thiết kế bài kiểm tra chú trọng quá trình suy luận thay vì chỉ đánh giá kết quả cuối cùng. Phụ huynh cũng được khuyến khích trao đổi cùng con về cách dùng công cụ một cách có trách nhiệm.",
+          "Các chuyên gia kết luận rằng việc đưa AI vào trường học cần đi kèm đào tạo cho giáo viên và đánh giá hiệu quả thường xuyên, thay vì chạy theo xu hướng công nghệ một cách ồ ạt."
         ]
       },
       {
-        "id": "kd-09",
-        "title": "Doanh nghiệp vừa và nhỏ mở rộng kênh bán hàng trực tuyến",
-        "summary": "Nhiều cửa hàng chuyển một phần hoạt động bán lẻ lên nền tảng số để tiếp cận khách mới.",
-        "section": "Doanh nghiệp",
-        "publishedAt": "2026-11-05T08:10:00+07:00",
+        "id": "cn-02",
+        "title": "Ứng dụng định danh điện tử được nâng cấp",
+        "summary": "Người dùng có thể xác thực nhanh hơn trên thiết bị di động.",
+        "section": "Chuyển đổi số",
+        "publishedAt": "2026-11-02T08:13:00+07:00",
         "image": {
-          "src": "https://picsum.photos/seed/kd09/720/450",
-          "alt": "Ảnh minh họa tin kinh doanh"
+          "src": "https://picsum.photos/seed/cn02/720/450",
+          "alt": "Ảnh minh họa tin công nghệ"
         },
         "content": [
-          "Nhiều doanh nghiệp vừa và nhỏ đang mở rộng kênh bán hàng trực tuyến để tiếp cận khách hàng mới. Các sàn thương mại điện tử và mạng xã hội trở thành nơi giới thiệu sản phẩm với chi phí thấp hơn so với cửa hàng truyền thống.",
-          "Tuy vậy, để bán hàng ổn định, doanh nghiệp cần chú ý đến chất lượng hình ảnh, thông tin sản phẩm và tốc độ giao hàng. Nhiều chủ cửa hàng phải học thêm kỹ năng quản lý đơn hàng và chăm sóc khách sau bán.",
-          "Các hiệp hội đề nghị doanh nghiệp theo dõi quy định về thanh toán điện tử và hóa đơn, đồng thời lưu giữ đầy đủ chứng từ giao dịch. Đây là nội dung minh họa, không phải hướng dẫn pháp lý."
+          "Ứng dụng định danh điện tử vừa được nâng cấp với nhiều tính năng mới, giúp người dùng xác thực danh tính nhanh hơn trên thiết bị di động. Thay vì phải mang theo giấy tờ hoặc đến cơ quan chức năng, người dùng có thể hoàn tất nhiều thao tác ngay trên điện thoại.",
+          "Điểm mới nổi bật là quy trình xác thực sinh trắc học được tối ưu, cho phép đăng nhập và ký xác nhận chỉ trong vài thao tác. Hệ thống cũng bổ sung khả năng cập nhật thông tin cá nhân và kiểm tra trạng thái giấy tờ điện tử ngay trong ứng dụng.",
+          "Các chuyên gia an ninh mạng khuyến nghị người dùng bật xác thực hai lớp, không chia sẻ mã xác nhận cho bất kỳ ai và chỉ cài đặt ứng dụng từ kho chính thức. Khi điện thoại bị mất, cần khóa tài khoản kịp thời qua kênh hỗ trợ được cung cấp.",
+          "Theo đánh giá từ một số người dùng thử nghiệm, thao tác mới giúp tiết kiệm đáng kể thời gian khi làm thủ tục trực tuyến, đặc biệt đối với người thường xuyên giao dịch với ngân hàng và cơ quan nhà nước.",
+          "Việc mở rộng định danh điện tử được xem là bước quan trọng trong tiến trình chuyển đổi số, khi mà các dịch vụ công và thương mại ngày càng dựa trên xác thực số."
         ]
       },
       {
-        "id": "kd-10",
-        "title": "Giá vàng và tỷ giá biến động, hộ gia đình rà soát kế hoạch chi tiêu",
-        "summary": "Chuyên gia khuyên lập ngân sách theo tháng và giữ khoản dự phòng trước khi mua sắm lớn.",
-        "section": "Tài chính",
-        "publishedAt": "2026-11-06T14:20:00+07:00",
+        "id": "cn-03",
+        "title": "Startup Việt gọi vốn thành công vòng hạt giống",
+        "summary": "Sản phẩm tập trung vào giải pháp thanh toán cho doanh nghiệp nhỏ.",
+        "section": "Sản phẩm mới",
+        "publishedAt": "2026-11-03T09:26:00+07:00",
         "image": {
-          "src": "https://picsum.photos/seed/kd10/720/450",
-          "alt": "Ảnh minh họa tin kinh doanh"
+          "src": "https://picsum.photos/seed/cn03/720/450",
+          "alt": "Ảnh minh họa tin công nghệ"
         },
         "content": [
-          "Diễn biến giá vàng và tỷ giá trong thời gian gần đây khiến nhiều hộ gia đình xem lại kế hoạch chi tiêu và tiết kiệm. Người dân được khuyên cân nhắc khoản tiền dự phòng trước khi quyết định mua sắm lớn.",
-          "Các chuyên gia tài chính cho rằng việc lập ngân sách theo tháng, phân loại chi tiêu thiết yếu và chi tiêu linh hoạt giúp hộ gia đình chủ động hơn trước biến động giá. Nhiều ngân hàng cũng công bố các công cụ hỗ trợ theo dõi thu chi trên ứng dụng.",
-          "Người tiêu dùng nên đọc kỹ điều kiện của các sản phẩm tiết kiệm và vay vốn, đồng thời chỉ giao dịch qua kênh chính thức. Đây là nội dung minh họa, không phải tư vấn tài chính."
+          "Một startup công nghệ do người Việt sáng lập vừa hoàn tất vòng gọi vốn hạt giống, thu hút sự quan tâm của một số quỹ đầu tư trong và ngoài nước. Số vốn huy động sẽ được dùng để hoàn thiện sản phẩm và mở rộng đội ngũ kỹ thuật.",
+          "Sản phẩm của công ty tập trung vào giải pháp thanh toán và quản lý dòng tiền cho doanh nghiệp nhỏ, nơi việc đối soát giao dịch thường còn thủ công. Nền tảng cho phép chủ cửa hàng theo dõi thu chi, nhận thanh toán qua nhiều kênh và xuất báo cáo tự động.",
+          "Nhà sáng lập chia sẻ, ý tưởng xuất phát từ việc quan sát nhiều chủ hộ kinh doanh phải ghi sổ bằng tay, dẫn đến sai sót và khó kiểm soát dòng tiền. Đội ngũ đã thử nghiệm sản phẩm với một nhóm khách hàng nhỏ trước khi mở rộng.",
+          "Các nhà đầu tư đánh giá cao tiềm năng thị trường thanh toán số cho doanh nghiệp nhỏ tại Việt Nam, nhưng cũng nhắc nhở rằng cạnh tranh trong lĩnh vực này khá gay gắt. Khả năng giữ chân khách hàng và tuân thủ quy định về an toàn tài chính sẽ là thước đo quan trọng trong giai đoạn tới.",
+          "Công ty dự kiến ra mắt phiên bản mở rộng trong vòng một năm, đồng thời tìm kiếm đối tác để kết nối với các ngân hàng và nền tảng thương mại điện tử."
+        ]
+      },
+      {
+        "id": "cn-04",
+        "title": "Thiết bị đeo thông minh tăng trưởng mạnh trong quý III",
+        "summary": "Đồng hồ và vòng đeo tay chiếm phần lớn doanh số.",
+        "section": "Sản phẩm mới",
+        "publishedAt": "2026-11-04T07:39:00+07:00",
+        "image": {
+          "src": "https://picsum.photos/seed/cn04/720/450",
+          "alt": "Ảnh minh họa tin công nghệ"
+        },
+        "content": [
+          "Thị trường thiết bị đeo thông minh ghi nhận mức tăng trưởng mạnh trong quý III, với đồng hồ thông minh và vòng đeo tay theo dõi sức khỏe chiếm phần lớn doanh số. Người tiêu dùng ngày càng quan tâm đến các chỉ số như nhịp tim, giấc ngủ và số bước chân hằng ngày.",
+          "Các hãng bán lẻ cho biết nhóm sản phẩm có giá dễ tiếp cận và tích hợp nhiều tính năng theo dõi sức khỏe đang bán chạy nhất. Ngoài ra, việc các thiết bị kết nối tốt hơn với ứng dụng điện thoại cũng góp phần thúc đẩy nhu cầu.",
+          "Tuy nhiên, các chuyên gia khuyến cáo người dùng không nên xem dữ liệu từ thiết bị đeo là chẩn đoán y tế. Những chỉ số này mang tính tham khảo, và khi có dấu hiệu bất thường cần đi khám bác sĩ.",
+          "Vấn đề bảo mật dữ liệu sức khỏe cũng được đặt ra. Người dùng nên xem kỹ chính sách quyền riêng tư của nhà sản xuất, cách dữ liệu được lưu trữ và có thể chia sẻ với bên thứ ba hay không.",
+          "Dự báo cho thấy nhu cầu sẽ tiếp tục duy trì trong những tháng cuối năm, đặc biệt khi các chương trình khuyến mại mua sắm cuối năm diễn ra sôi động."
+        ]
+      },
+      {
+        "id": "cn-05",
+        "title": "Cảnh báo lừa đảo qua tin nhắn giả mạo ngân hàng",
+        "summary": "Người dân nên kiểm tra kỹ đường dẫn trước khi nhập thông tin.",
+        "section": "An toàn thông tin",
+        "publishedAt": "2026-11-05T08:52:00+07:00",
+        "image": {
+          "src": "https://picsum.photos/seed/cn05/720/450",
+          "alt": "Ảnh minh họa tin công nghệ"
+        },
+        "content": [
+          "Cơ quan chức năng cảnh báo về sự gia tăng của các tin nhắn giả mạo thông báo từ ngân hàng, thường yêu cầu người nhận bấm vào đường dẫn để xác nhận tài khoản hoặc nhận ưu đãi. Đường dẫn này dẫn đến trang web giả giống hệt giao diện ngân hàng thật.",
+          "Theo mô tả của nạn nhân, các trang giả thường yêu cầu nhập tên đăng nhập, mật khẩu, mã OTP và số thẻ. Sau khi người dùng nhập thông tin, đối tượng nhanh chóng chiếm quyền truy cập tài khoản và chuyển tiền đi.",
+          "Người dân được khuyến cáo không bấm vào đường dẫn lạ trong tin nhắn, kể cả khi tin nhắn có vẻ đến từ tên ngân hàng quen thuộc. Thay vào đó, nên gọi trực tiếp đến số hotline in trên thẻ hoặc đăng nhập bằng ứng dụng chính thức đã cài sẵn.",
+          "Khi nghi ngờ bị lừa, cần liên hệ ngay ngân hàng để khóa tài khoản, đổi mật khẩu và báo cơ quan công an gần nhất. Lưu lại tin nhắn và thông tin giao dịch cũng giúp quá trình xử lý thuận lợi hơn.",
+          "Các chuyên gia an toàn thông tin nhấn mạnh rằng ngân hàng sẽ không yêu cầu khách hàng cung cấp mật khẩu hay mã OTP qua tin nhắn hay điện thoại. Ghi nhớ nguyên tắc này là cách phòng tránh đơn giản nhưng hiệu quả nhất."
+        ]
+      },
+      {
+        "id": "cn-06",
+        "title": "Trung tâm dữ liệu mới được xây dựng tại miền Nam",
+        "summary": "Dự án kỳ vọng hỗ trợ điện toán đám mây cho khu vực.",
+        "section": "Chuyển đổi số",
+        "publishedAt": "2026-11-06T09:05:00+07:00",
+        "image": {
+          "src": "https://picsum.photos/seed/cn06/720/450",
+          "alt": "Ảnh minh họa tin công nghệ"
+        },
+        "content": [
+          "Một trung tâm dữ liệu mới đang được xây dựng tại khu vực miền Nam, với mục tiêu cung cấp hạ tầng điện toán đám mây cho doanh nghiệp và cơ quan trong vùng. Dự án được triển khai theo từng giai đoạn để đảm bảo tiến độ.",
+          "Theo kế hoạch, trung tâm sẽ có hệ thống làm mát tiết kiệm năng lượng, đường truyền dự phòng và khả năng mở rộng khi nhu cầu lưu trữ tăng. Các doanh nghiệp nhỏ được kỳ vọng sử dụng dịch vụ với chi phí thấp hơn so với tự đầu tư máy chủ.",
+          "Chủ đầu tư cho biết sẽ công bố lộ trình và tiêu chuẩn an toàn dữ liệu trước khi đưa vào vận hành. Đây là nội dung minh họa dành cho bản demo học tập."
+        ]
+      },
+      {
+        "id": "cn-07",
+        "title": "Xe điện tự lái thử nghiệm trên một số tuyến đường",
+        "summary": "Thử nghiệm diễn ra trong điều kiện kiểm soát và có người giám sát.",
+        "section": "Trí tuệ nhân tạo",
+        "publishedAt": "2026-11-01T07:18:00+07:00",
+        "image": {
+          "src": "https://picsum.photos/seed/cn07/720/450",
+          "alt": "Ảnh minh họa tin công nghệ"
+        },
+        "content": [
+          "Một số xe điện tự lái được thử nghiệm trên các tuyến đường đã chọn sẵn, trong điều kiện được kiểm soát và luôn có người giám sát ngồi trong xe. Mục tiêu của thử nghiệm là đánh giá khả năng nhận diện làn đường, biển báo và người đi bộ.",
+          "Các kỹ sư cho biết dữ liệu từ cảm biến và camera được ghi lại để phân tích những tình huống khó như giao lộ đông đúc, thời tiết mưa hoặc ánh sáng yếu. Từ đó, nhóm phát triển điều chỉnh thuật toán trước mỗi đợt thử nghiệm mới.",
+          "Cơ quan quản lý yêu cầu đơn vị thử nghiệm báo cáo định kỳ về an toàn và thông báo rõ phạm vi hoạt động. Đây là nội dung minh họa, không phải thông tin về một sản phẩm thương mại."
+        ]
+      },
+      {
+        "id": "cn-08",
+        "title": "Chuyển đổi số ngành y tế: khám chữa bệnh từ xa",
+        "summary": "Hồ sơ bệnh án điện tử giúp bệnh nhân không phải mang giấy tờ.",
+        "section": "Chuyển đổi số",
+        "publishedAt": "2026-11-02T08:31:00+07:00",
+        "image": {
+          "src": "https://picsum.photos/seed/cn08/720/450",
+          "alt": "Ảnh minh họa tin công nghệ"
+        },
+        "content": [
+          "Khám chữa bệnh từ xa đang được nhiều cơ sở y tế triển khai để giảm thời gian đi lại cho người bệnh, đặc biệt ở vùng xa. Bác sĩ có thể tư vấn qua video, theo dõi đơn thuốc và hẹn tái khám trên một nền tảng chung.",
+          "Hồ sơ bệnh án điện tử giúp người bệnh không phải mang theo nhiều giấy tờ khi khám ở các cơ sở khác nhau. Dữ liệu được mã hóa và chỉ những người được ủy quyền mới truy cập được, theo quy định về bảo mật thông tin y tế.",
+          "Các chuyên gia lưu ý khám từ xa không thay thế cho khám trực tiếp trong những trường hợp cần thăm khám và xét nghiệm. Người dân nên cung cấp thông tin trung thực và làm theo hướng dẫn của bác sĩ. Đây là nội dung minh họa, không phải tư vấn y tế."
         ]
       }
     ]

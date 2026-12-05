@@ -9,10 +9,7 @@ import ArticleDetail from '../pages/ArticleDetail.tsx'
 import VideoPage from '../pages/VideoPage.tsx'
 import { store } from '../store/Store.ts'
 import { load } from '../store/slice/NewsSlice.ts'
-import { loadCategory } from '../store/slice/CategoryNewsSlice.ts'
 import { mockNews } from '../data/mock.ts'
-import { congNgheNews } from '../data/congNgheNews.ts'
-import { kinhDoanhNews } from '../data/kinhDoanhNews.ts'
 import CategoryPage from '../pages/CategoryPage.tsx'
 import CategoryArticleDetail, { ApiArticleDetail } from '../pages/CategoryArticleDetail.tsx'
 import NotFoundPage from '../pages/NotFoundPage.tsx'
@@ -33,8 +30,6 @@ import CommunityDetail from '../pages/CommunityDetail.tsx'
 
 const newsLoader = () => {
     store.dispatch(load(mockNews))
-    store.dispatch(loadCategory({ slug: kinhDoanhConfig.slug, articles: kinhDoanhNews }))
-    store.dispatch(loadCategory({ slug: congNgheConfig.slug, articles: congNgheNews }))
     return null
 }
 
@@ -79,9 +74,9 @@ export const appRoutes: RouteObject[] = [
             { path: routes.phapLuat.slice(1), element: <CategoryPage config={phapLuatConfig} /> },
             { path: `${routes.phapLuat.slice(1)}/bai/:id`, element: <ApiArticleDetail config={phapLuatConfig} /> },
             { path: routes.kinhDoanh.slice(1), element: <CategoryPage config={kinhDoanhConfig} /> },
-            { path: `${routes.kinhDoanh.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={kinhDoanhConfig} /> },
+            { path: `${routes.kinhDoanh.slice(1)}/bai/:id`, element: <ApiArticleDetail config={kinhDoanhConfig} /> },
             { path: routes.congNghe.slice(1), element: <CategoryPage config={congNgheConfig} /> },
-            { path: `${routes.congNghe.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={congNgheConfig} /> },
+            { path: `${routes.congNghe.slice(1)}/bai/:id`, element: <ApiArticleDetail config={congNgheConfig} /> },
         ],
     },
 ]

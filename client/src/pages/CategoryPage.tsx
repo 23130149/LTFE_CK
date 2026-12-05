@@ -6,6 +6,7 @@ import CategoryNavigation from '../components/category/CategoryNavigation.tsx';
 import FeaturedArticle from '../components/category/FeaturedArticle.tsx';
 import CategoryNewsList from '../components/category/CategoryNewsList.tsx';
 import CategoryEmpty from '../components/category/CategoryEmpty.tsx';
+import CategoryStates from '../components/category/CategoryStates.tsx';
 import CategorySidebar from '../components/category/CategorySidebar.tsx';
 import SectionHeader from '../components/section/SectionHeader.tsx';
 import ThoiSuLayout from '../components/section/ThoiSuLayout.tsx';
@@ -14,6 +15,8 @@ import { toSectionArticle } from '../components/section/toSectionArticle.ts';
 import { categoryMessages } from '../config/categoryConfig.ts';
 import { useAppSelector } from '../store/hooks.ts';
 import { selectCategoryArticles, selectCategoryPage } from '../store/categorySelectors.ts';
+import { useCategoryNews } from '../hooks/useCategoryNews.ts';
+import { API_CATEGORY_SLUGS, loadCategoryNews } from '../services/categoryDataService.ts';
 import { routes } from '../routing/routes.ts';
 import { getScrollKey } from '../routing/educationNavigation.ts';
 import type { EducationListState } from '../routing/educationNavigation.ts';
@@ -30,9 +33,20 @@ export default function CategoryPage({ config }: { config: CategoryConfig }) {
         document.title = config.pageTitle;
         return () => { document.title = previousTitle; };
     }, [config.pageTitle]);
+    if (API_CATEGORY_SLUGS.includes(config.slug)) return <ApiCategory config={config} />;
     return config.layout === 'classic'
         ? <ClassicCategory key={config.slug} config={config} />
         : <SectionCategory key={config.slug} config={config} articles={articles} />;
+}
+
+function ApiCategory({ config }: { config: CategoryConfig }) {
+    const { status, articles, error, retry } = useCategoryNews(config.slug, loadCategoryNews);
+    if (status !== 'ready') {
+        return <main id="main-content" tabIndex={-1} className="container sec-page">
+            <CategoryStates status={status} error={error} onRetry={retry} />
+        </main>;
+    }
+    return <SectionCategory key={config.slug} config={config} articles={articles} />;
 }
 
 function ClassicCategory({ config }: { config: CategoryConfig }) {

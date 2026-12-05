@@ -13,7 +13,6 @@ import { loadCategory } from '../store/slice/CategoryNewsSlice.ts'
 import { mockNews } from '../data/mock.ts'
 import { congNgheNews } from '../data/congNgheNews.ts'
 import { kinhDoanhNews } from '../data/kinhDoanhNews.ts'
-import { phapLuatNews } from '../data/phapLuatNews.ts'
 import CategoryPage from '../pages/CategoryPage.tsx'
 import CategoryArticleDetail, { ApiArticleDetail } from '../pages/CategoryArticleDetail.tsx'
 import NotFoundPage from '../pages/NotFoundPage.tsx'
@@ -34,7 +33,6 @@ import CommunityDetail from '../pages/CommunityDetail.tsx'
 
 const newsLoader = () => {
     store.dispatch(load(mockNews))
-    store.dispatch(loadCategory({ slug: phapLuatConfig.slug, articles: phapLuatNews }))
     store.dispatch(loadCategory({ slug: kinhDoanhConfig.slug, articles: kinhDoanhNews }))
     store.dispatch(loadCategory({ slug: congNgheConfig.slug, articles: congNgheNews }))
     return null
@@ -79,7 +77,7 @@ export const appRoutes: RouteObject[] = [
             { path: routes.theGioi.slice(1), element: <CategoryPage config={theGioiConfig} /> },
             { path: `${routes.theGioi.slice(1)}/bai/:id`, element: <ApiArticleDetail config={theGioiConfig} /> },
             { path: routes.phapLuat.slice(1), element: <CategoryPage config={phapLuatConfig} /> },
-            { path: `${routes.phapLuat.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={phapLuatConfig} /> },
+            { path: `${routes.phapLuat.slice(1)}/bai/:id`, element: <ApiArticleDetail config={phapLuatConfig} /> },
             { path: routes.kinhDoanh.slice(1), element: <CategoryPage config={kinhDoanhConfig} /> },
             { path: `${routes.kinhDoanh.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={kinhDoanhConfig} /> },
             { path: routes.congNghe.slice(1), element: <CategoryPage config={congNgheConfig} /> },

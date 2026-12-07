@@ -51,7 +51,7 @@ export const appRoutes: RouteObject[] = [
                 ],
             },
             { path: routes.education.slice(1), element: <CategoryPage config={educationConfig} /> },
-            { path: `${routes.education.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={educationConfig} /> },
+            { path: `${routes.education.slice(1)}/bai/:id`, element: <ApiArticleDetail config={educationConfig} /> },
             { path: routes.educationLegacy.slice(1), element: <EducationAlias /> },
             ...editorialSections.flatMap(section => [
                 { path: section.path.slice(1), element: <EditorialSectionPage section={section} /> },

@@ -2,19 +2,21 @@ import { useEffect } from 'react';
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom';
 import type { CategoryArticle, CategoryConfig } from '../types/category.ts';
 import { useAppSelector } from '../store/hooks.ts';
-import { selectCategoryArticleById, selectRelatedCategoryArticles } from '../store/categorySelectors.ts';
+import { selectCategoryArticles, selectRelatedCategoryArticles } from '../store/categorySelectors.ts';
 import { useCategoryNews } from '../hooks/useCategoryNews.ts';
 import { loadCategoryNews } from '../services/categoryDataService.ts';
 import CategoryStates from '../components/category/CategoryStates.tsx';
 import CategoryImage from '../components/category/CategoryImage.tsx';
 import CategoryArticleCard from '../components/category/CategoryArticleCard.tsx';
-import { categoryTopicPath, routes } from '../routing/routes.ts';
+import { categoryArticlePath, categoryTopicPath, routes } from '../routing/routes.ts';
+import { useEducationScrollRestoration } from '../routing/educationNavigation.ts';
 import type { EducationArticleState } from '../routing/educationNavigation.ts';
 
 const dateFormatter = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', dateStyle: 'long', timeStyle: 'short' });
 
-function relatedArticles(articles: CategoryArticle[], article?: CategoryArticle) {
-    return article ? articles.filter((item) => item.id !== article.id && item.section === article.section).slice(0, 3) : [];
+export default function CategoryArticleDetail({ config }: { config: CategoryConfig }) {
+    const articles = useAppSelector((state) => selectCategoryArticles(state, config.slug));
+    return <ArticleDetailContent config={config} articles={articles} />;
 }
 
 export function ApiArticleDetail({ config }: { config: CategoryConfig }) {
@@ -24,17 +26,15 @@ export function ApiArticleDetail({ config }: { config: CategoryConfig }) {
             <CategoryStates status={status} error={error} onRetry={retry} />
         </main>;
     }
-    return <CategoryArticleDetail config={config} articles={articles} />;
+    return <ArticleDetailContent config={config} articles={articles} />;
 }
 
-export default function CategoryArticleDetail({ config, articles }: { config: CategoryConfig; articles?: CategoryArticle[] }) {
+function ArticleDetailContent({ config, articles }: { config: CategoryConfig; articles: CategoryArticle[] }) {
     const { id } = useParams();
     const location = useLocation();
     const [params] = useSearchParams();
-    const storedArticle = useAppSelector((state) => selectCategoryArticleById(state, config.slug, id ?? ''));
-    const storedRelated = useAppSelector((state) => selectRelatedCategoryArticles(state, config.slug, id ?? ''));
-    const article = articles ? articles.find((item) => item.id === id) : storedArticle;
-    const related = articles ? relatedArticles(articles, article) : storedRelated;
+    const article = articles.find((item) => item.id === id);
+    const related = selectRelatedCategoryArticles(articles, article);
     const title = article ? `${article.title} | ${config.title} — Demo` : config.pageTitle;
     useEffect(() => {
         const previousTitle = document.title;
@@ -43,6 +43,7 @@ export default function CategoryArticleDetail({ config, articles }: { config: Ca
     }, [title]);
     const topic = params.get('muc') ?? '';
     const isEducation = config.path === routes.education;
+    useEducationScrollRestoration(isEducation);
     const list = isEducation ? (location.state as EducationArticleState | null)?.educationList : undefined;
     const backPath = isEducation
         ? { pathname: config.path, search: list?.search ?? location.search, hash: list?.hash }
@@ -60,7 +61,9 @@ export default function CategoryArticleDetail({ config, articles }: { config: Ca
                 <div className="category-detail__body">{article.content?.length ? article.content.map((paragraph, index) => <p key={`${article.id}-${index}`}>{paragraph}</p>) : <p>Nội dung chi tiết minh họa chưa được bổ sung.</p>}</div>
                 <Link className="category-detail__back" to={backPath} state={list?.state}>← Về chuyên mục {config.title}</Link>
             </article>
-            {related.length > 0 && <section className="category-detail__related" aria-labelledby="related-title"><h2 id="related-title">Cùng chủ đề {article.section}</h2><div>{related.map((item) => <CategoryArticleCard key={item.id} article={item} variant="compact" />)}</div></section>}
+            {related.length > 0 && <section className="category-detail__related" aria-labelledby="related-title"><h2 id="related-title">Cùng chủ đề {article.section}</h2><div>{related.map((item) => (
+                <CategoryArticleCard key={item.id} article={item.path ? item : { ...item, path: categoryArticlePath(config.path, item.id) }} variant="compact" />
+            ))}</div></section>}
         </>}
     </main>;
 }

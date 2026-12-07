@@ -13,22 +13,19 @@ export interface CategorySelection {
 }
 
 const DEFAULT_SELECTION: CategorySelection = {}
-const selectOptions = (_state: RootState, _slug: string, options: CategorySelection = DEFAULT_SELECTION) => options
+const selectArticleList = (articles: CategoryArticle[]) => articles
+const selectOptions = (_articles: CategoryArticle[], options: CategorySelection = DEFAULT_SELECTION) => options
 
 export const selectCategoryArticles = (state: RootState, slug: string) => state.categoryNews[slug] ?? NO_ARTICLES
 
-export const selectCategoryArticleById = (state: RootState, slug: string, id: string) =>
-    selectCategoryArticles(state, slug).find((article) => article.id === id)
-
-export const selectRelatedCategoryArticles = createSelector(
-    [selectCategoryArticles, selectCategoryArticleById],
-    (articles, article) => article
+export function selectRelatedCategoryArticles(articles: CategoryArticle[], article?: CategoryArticle) {
+    return article
         ? articles.filter((item) => item.id !== article.id && item.section === article.section).slice(0, 3)
-        : NO_ARTICLES,
-)
+        : NO_ARTICLES
+}
 
-export const selectFilteredCategoryArticles = createSelector(
-    [selectCategoryArticles, selectOptions],
+const selectFilteredCategoryArticles = createSelector(
+    [selectArticleList, selectOptions],
     (articles, { section, sort }) => {
         const filtered = section ? articles.filter((article) => article.section === section) : articles
         if (!sort || sort === 'fixture') return filtered
@@ -36,7 +33,7 @@ export const selectFilteredCategoryArticles = createSelector(
     },
 )
 
-export const selectFeaturedCategoryArticles = createSelector(
+const selectFeaturedCategoryArticles = createSelector(
     [selectFilteredCategoryArticles, selectOptions],
     (articles, { section, featuredCount = 4 }) => articles.slice(0, section ? 0 : featuredCount),
 )

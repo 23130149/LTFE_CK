@@ -1,3 +1,5 @@
+import { useLayoutEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import type { Location } from 'react-router-dom';
 import { routes } from './routes.ts';
 
@@ -22,6 +24,26 @@ export function getScrollKey(location: Location) {
     const { key, pathname, search, hash } = location;
     const listState = isEducationList(pathname) ? location.state as EducationListState | null : null;
     return listState?.scrollKey ?? (key === 'default' ? `${pathname}${search}${hash}` : key);
+}
+
+const educationScrollPositions = new Map<string, number>();
+
+export function useEducationScrollRestoration(enabled: boolean) {
+    const location = useLocation();
+    const key = getScrollKey(location);
+    const { hash } = location;
+    useLayoutEffect(() => {
+        if (!enabled) return;
+        const savedPosition = educationScrollPositions.get(key);
+        if (savedPosition !== undefined) {
+            window.scrollTo(0, savedPosition);
+        } else if (hash) {
+            document.getElementById(hash.slice(1))?.scrollIntoView();
+        }
+        return () => {
+            educationScrollPositions.set(key, window.scrollY);
+        };
+    }, [enabled, key, hash]);
 }
 
 export function getEducationArticleState(location: Location): EducationArticleState | undefined {

@@ -813,6 +813,280 @@
     }
   ],
   "categories": {
+    "giao-duc": [
+      {
+        "id": "edu-01",
+        "path": "/giao-duc/bai/edu-01",
+        "title": "Khi lớp học mở ra những cách học mới",
+        "summary": "Từ một câu hỏi nhỏ đến dự án của cả lớp, việc học trở nên gần gũi hơn khi học sinh được tự khám phá và cùng nhau tìm lời giải.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-03T08:30:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        },
+        "content": [
+          "Trong một tiết học minh họa, cả lớp thử tìm nơi nóng nhất trong sân trường. Trước khi đo, mỗi nhóm đánh dấu chỗ mình dự đoán lên sơ đồ và giải thích vì sao. Các em thống nhất đo ở cùng một độ cao, vào cùng thời điểm, để kết quả giữa các nhóm có thể so sánh được.",
+          "Khi mang số đo về lớp, một nhóm nhận ra chỗ có mái che mát hơn dự kiến. Nhóm khác phát hiện mình đã ghi nhầm vị trí và đề nghị đo lại. Giáo viên dành thời gian để các em giải thích cách làm của mình trước khi cả lớp bàn cách bố trí một góc nghỉ có bóng mát.",
+          "Cuối buổi, mỗi học sinh viết một câu hỏi mới vào sổ. Từ những câu hỏi về bóng cây và hướng nắng, lớp có thêm đề tài cho buổi học sau."
+        ]
+      },
+      {
+        "id": "edu-02",
+        "path": "/giao-duc/bai/edu-02",
+        "title": "Chọn ngành học: bắt đầu từ sự hiểu mình",
+        "summary": "Một buổi trò chuyện hướng nghiệp giúp học sinh nhận diện sở thích và tìm hiểu những lựa chọn sau phổ thông.",
+        "section": "Tuyển sinh",
+        "publishedAt": "2026-11-03T08:15:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        },
+        "content": [
+          "Một tờ giấy chia ba cột có thể mở đầu buổi hướng nghiệp: việc em thích làm, việc em muốn học thêm và điều em còn băn khoăn. Khi nhìn lại các việc cụ thể như sửa một món đồ, viết bài cho câu lạc bộ hay hướng dẫn bạn làm bài, học sinh có thêm căn cứ để nói về sở thích của mình.",
+          "Bước tiếp theo là đọc phần mô tả học phần của vài chương trình và thử một nhiệm vụ nhỏ liên quan. Người thích vẽ có thể thử làm sơ đồ chỉ đường cho một sự kiện, rồi tự hỏi mình hứng thú hơn với cách sắp xếp thông tin hay phần minh họa.",
+          "Ghi lại điều đã thử và một câu hỏi còn mở giúp buổi trao đổi với gia đình hoặc người đi trước cụ thể hơn. Danh sách ngành quan tâm cũng có thể thay đổi khi học sinh hiểu rõ hơn công việc hằng ngày của từng lĩnh vực."
+        ]
+      },
+      {
+        "id": "edu-03",
+        "path": "/giao-duc/bai/edu-03",
+        "title": "Một góc thư viện, nhiều thế giới để khám phá",
+        "summary": "Những giờ đọc sách cùng bạn bè nuôi dưỡng thói quen đặt câu hỏi và chia sẻ điều vừa học được.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-03T08:00:00+07:00",
+        "image": {
+          "src": "/images/education/reading.jpg",
+          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
+        },
+        "content": [
+          "Một góc thư viện có thể dành một kệ nhỏ cho chủ đề thay đổi theo tuần. Với chủ đề thành phố, kệ có thể đặt cạnh nhau một truyện ngắn, một tập bản đồ và sách ảnh. Bạn đọc chọn cuốn mình muốn xem trước theo câu hỏi đang quan tâm.",
+          "Trong giờ đọc chung, mỗi người ghi lại một chi tiết khiến mình dừng lại. Một nhóm có thể đối chiếu con đường trong truyện với bản đồ, rồi thử giải thích vì sao hai cuốn sách mô tả cùng một nơi theo hai cách khác nhau.",
+          "Những tấm thẻ giới thiệu sách ngắn ở cạnh kệ giúp người đến sau tiếp tục cuộc trò chuyện. Một câu hỏi còn bỏ ngỏ trên thẻ cũng có thể gợi ý cuốn tiếp theo để tìm đọc."
+        ]
+      },
+      {
+        "id": "edu-04",
+        "path": "/giao-duc/bai/edu-04",
+        "title": "Người thầy kiên nhẫn với từng câu hỏi",
+        "summary": "Không chỉ giảng bài, thầy cô còn là người khích lệ học trò thử lại sau mỗi lần chưa thành công.",
+        "section": "Chân dung nhà giáo",
+        "publishedAt": "2026-11-03T07:45:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        },
+        "content": [
+          "Trong tình huống minh họa, một học sinh nói rằng em hiểu đề bài nhưng mắc kẹt ở bước đầu. Giáo viên mời em vẽ lại dữ kiện và chỉ ra phần đã biết. Nhìn vào hình, cả hai phát hiện một mối liên hệ em từng dùng trong bài tập trước.",
+          "Lời gợi ý chỉ dừng ở mối liên hệ đó. Học sinh được thử tiếp, rồi giải thích vì sao lần này em chọn cách khác. Những chỗ còn vướng được đánh dấu để hai thầy trò quay lại sau giờ học.",
+          "Một tờ giấy nhỏ để học sinh ghi câu hỏi cuối tiết giúp giáo viên nhận ra các vướng mắc mà lớp chưa kịp nói thành lời. Có câu hỏi được trả lời bằng ví dụ ngắn ở buổi sau, có câu được dành cho một cuộc trao đổi riêng."
+        ]
+      },
+      {
+        "id": "edu-05",
+        "path": "/giao-duc/bai/edu-05",
+        "title": "Chuẩn bị hồ sơ học tập: từng bước nhỏ để tự tin hơn",
+        "summary": "Sắp xếp giấy tờ, ghi lại hoạt động và đọc kỹ yêu cầu là những bước đầu cho một kế hoạch học tập có chủ đích.",
+        "section": "Tuyển sinh",
+        "publishedAt": "2026-11-02T17:00:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        },
+        "content": [
+          "Một thư mục hồ sơ dễ quản lý có thể bắt đầu bằng ba mục: giấy tờ đã có, tài liệu cần xin và bản nháp đang viết. Đặt tên tệp theo nội dung và ngày cập nhật giúp nhận ra phiên bản cần dùng khi mở lại sau vài tuần.",
+          "Với hoạt động học tập, hãy ghi rõ mình phụ trách phần nào, đã làm được gì và còn muốn cải thiện điều gì. Chẳng hạn, nếu từng làm việc nhóm để thiết kế một mô hình, người viết có thể mô tả bản phác thảo mình thực hiện và một lần sửa theo góp ý.",
+          "Trước lúc gửi, đối chiếu từng mục với hướng dẫn của chương trình đang quan tâm. Một lượt tự mở lại tệp kiểm tra chữ có đọc được và thông tin cá nhân có đúng giúp tránh những lỗi dễ bỏ qua."
+        ]
+      },
+      {
+        "id": "edu-06",
+        "path": "/giao-duc/bai/edu-06",
+        "title": "Câu lạc bộ đọc sách kết nối những người bạn mới",
+        "summary": "Một cuốn sách có thể trở thành điểm khởi đầu cho cuộc trò chuyện giữa những học sinh chưa từng quen biết.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-02T16:30:00+07:00",
+        "image": {
+          "src": "/images/education/reading.jpg",
+          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
+        },
+        "content": [
+          "Buổi gặp đầu có thể bắt đầu bằng việc mỗi người chọn một đoạn ngắn và giải thích vì sao muốn đọc nó cho cả nhóm. Một người nhớ đến nhân vật, người khác để ý cách câu chuyện chuyển cảnh. Những điểm khác nhau cho các bạn đề tài để hỏi nhau ngay cả khi mới gặp.",
+          "Để người ít nói dễ tham gia, nhóm có thể chia cặp trong vài phút trước khi chia sẻ chung. Câu hỏi như tình tiết nào khiến bạn đổi ý về một nhân vật thường mở ra cuộc trao đổi cụ thể hơn việc chấm điểm cuốn sách.",
+          "Cuối buổi, nhóm đổi cho nhau một lời giới thiệu sách viết tay. Khi gặp lại, mỗi bạn có thể kể mình đã đọc đến đâu hoặc đề nghị thêm một cuốn cùng chủ đề."
+        ]
+      },
+      {
+        "id": "edu-07",
+        "path": "/giao-duc/bai/edu-07",
+        "title": "Hành trang du học không chỉ có ngoại ngữ",
+        "summary": "Kỹ năng tự chăm sóc, quản lý chi tiêu và tìm kiếm hỗ trợ cũng cần được chuẩn bị trước một hành trình xa nhà.",
+        "section": "Du học",
+        "publishedAt": "2026-11-02T15:20:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        },
+        "content": [
+          "Trước khi sống xa nhà, người học có thể thử tự lên kế hoạch cho một tuần: đi chợ, giặt đồ, chuẩn bị bữa ăn và dành thời gian nghỉ. Lần thử này giúp hình dung khoản nào cần dự trù và việc nào dễ bị quên khi lịch học dày lên.",
+          "Một bảng chi tiêu đơn giản nên có chỗ cho khoản cố định, khoản thay đổi và một phần dành cho phát sinh. Thử tính trước vài tình huống như đổi chỗ ở hoặc mua dụng cụ học tập sẽ giúp nhìn rõ các khoản có thể điều chỉnh.",
+          "Danh sách liên hệ hỗ trợ cũng nên được chuẩn bị trước. Người học có thể lưu thông tin bộ phận sinh viên, người phụ trách chỗ ở và một người thân để biết sẽ hỏi ai khi gặp khó khăn."
+        ]
+      },
+      {
+        "id": "edu-08",
+        "path": "/giao-duc/bai/edu-08",
+        "title": "Để mỗi học sinh đều có cơ hội lên tiếng",
+        "summary": "Những hoạt động nhóm nhỏ tạo thêm không gian cho học sinh chia sẻ ý tưởng theo cách riêng của mình.",
+        "section": "Câu chuyện giáo dục",
+        "publishedAt": "2026-11-02T14:00:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        },
+        "content": [
+          "Trong một hoạt động thảo luận minh họa, giáo viên cho cả lớp thời gian viết ý kiến trước khi trao đổi. Một số em chọn phác sơ đồ, số khác chỉ ghi một câu. Khi chuyển sang nhóm nhỏ, mọi người đã có điều cụ thể để chia sẻ.",
+          "Để việc phân vai công bằng hơn, nhóm có thể luân phiên người ghi chép, người theo dõi thời gian và người trình bày. Bạn chưa muốn nói trước lớp vẫn có thể đóng góp bằng cách viết các ý chính để nhóm dùng khi báo cáo.",
+          "Sau buổi học, giáo viên hỏi riêng cả lớp hình thức nào giúp mỗi em tham gia dễ hơn. Câu trả lời có thể gợi ý thêm thời gian chuẩn bị, đổi cách lập nhóm hoặc mở một kênh viết ý kiến sau giờ học."
+        ]
+      },
+      {
+        "id": "edu-09",
+        "path": "/giao-duc/bai/edu-09",
+        "title": "Cô giáo và những buổi học từ khu vườn nhỏ",
+        "summary": "Quan sát một chiếc lá, ghi lại sự thay đổi của cây giúp kiến thức khoa học trở nên sinh động.",
+        "section": "Chân dung nhà giáo",
+        "publishedAt": "2026-11-02T11:30:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        },
+        "content": [
+          "Trong câu chuyện minh họa, cô giáo chọn hai chậu cây cùng loại cho lớp làm quen với nhật ký quan sát. Học sinh tự phác hình chiếc lá đầu tiên, ghi vị trí đặt chậu và mô tả góc có nắng bằng lời của mình.",
+          "Mỗi buổi quan sát, các nhóm trở lại đúng chậu đã chọn và ghi điều mình thấy trước khi giải thích nguyên nhân. Có nhóm ban đầu đo chiều cao từ thành chậu, sau đó đổi sang cùng một mốc ở mặt đất để các lần đo dễ đối chiếu.",
+          "Khi mang nhật ký ra trao đổi, lớp tìm được những câu hỏi thú vị chỉ từ các mô tả nhỏ. Nếu một lá đổi màu hoặc một chậu nghiêng đi, học sinh có thể đề xuất quan sát thêm vào buổi tiếp theo."
+        ]
+      },
+      {
+        "id": "edu-10",
+        "path": "/giao-duc/bai/edu-10",
+        "title": "Tìm học bổng với một kế hoạch vừa sức",
+        "summary": "Thay vì gửi hồ sơ vội vàng, người học có thể bắt đầu bằng danh sách tiêu chí và lịch chuẩn bị phù hợp.",
+        "section": "Du học",
+        "publishedAt": "2026-11-02T10:15:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        },
+        "content": [
+          "Người tìm học bổng có thể lập bảng theo dõi gồm điều kiện, hạn nộp, giấy tờ và đường dẫn đến thông báo của từng chương trình. Bắt đầu với vài lựa chọn phù hợp giúp dành thời gian đọc kỹ yêu cầu và kiểm tra các khoản được hỗ trợ.",
+          "Từ hạn cuối, hãy tính ngược thời gian cho những bước phụ thuộc vào người khác, chẳng hạn xin nhận xét hoặc xin bản sao hồ sơ. Chừa một khoảng để đọc lại và mở từng tệp đính kèm giúp việc nộp hồ sơ bớt gấp gáp.",
+          "Với bài giới thiệu bản thân, có thể chọn một trải nghiệm mình hiểu rõ và kể về quyết định đã đưa ra. Góp ý từ người đọc thử nên giúp đoạn viết sáng rõ hơn mà vẫn giữ được lời kể của chính người nộp."
+        ]
+      },
+      {
+        "id": "edu-11",
+        "path": "/giao-duc/bai/edu-11",
+        "title": "Học cách kiểm chứng thông tin ngay từ lớp học",
+        "summary": "So sánh nhiều nguồn và đặt câu hỏi về bằng chứng giúp học sinh xây dựng thói quen tiếp nhận thông tin cẩn trọng.",
+        "section": "Câu chuyện giáo dục",
+        "publishedAt": "2026-11-02T09:00:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        },
+        "content": [
+          "Một bài tập minh họa có thể đưa ra hai bản tin giả định về cùng một hoạt động của lớp. Học sinh gạch chân những chi tiết giống nhau, đánh dấu điểm mâu thuẫn và tìm trong mỗi bản tin chỗ nào cho biết thông tin đến từ đâu.",
+          "Khi gặp một bức ảnh, nhóm thử hỏi bức ảnh được chụp ở đâu, vào lúc nào và phần chú thích có cung cấp đủ ngữ cảnh hay không. Nếu dữ kiện còn thiếu, nhóm ghi rõ câu hỏi cần kiểm tra thêm trước khi dùng ảnh để kết luận.",
+          "Sản phẩm cuối giờ có thể là một tờ ghi chú ngắn gồm điều đã đối chiếu được và điều còn chưa rõ. Việc viết lại nguồn bên cạnh từng nhận định giúp người khác lần theo quá trình kiểm tra."
+        ]
+      },
+      {
+        "id": "edu-12",
+        "path": "/giao-duc/bai/edu-12",
+        "title": "Ngày hội hướng nghiệp: thử trước khi chọn",
+        "summary": "Trải nghiệm công việc qua dự án nhỏ là một cách để học sinh hiểu rõ hơn điều mình muốn theo đuổi.",
+        "section": "Tuyển sinh",
+        "publishedAt": "2026-11-01T16:45:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        },
+        "content": [
+          "Một ngày hội hướng nghiệp minh họa có thể chia thành các trạm với nhiệm vụ ngắn. Ở trạm thiết kế, nhóm thử dựng bố cục cho một bảng chỉ dẫn. Ở trạm tổ chức sự kiện, nhóm sắp thứ tự công việc khi địa điểm bất ngờ thay đổi.",
+          "Sau mỗi lượt, học sinh ghi lại phần việc mình muốn thử thêm và phần khiến mình mất nhiều thời gian. Người hướng dẫn có thể giải thích trong thực tế các công việc tương tự thường được chia cho ai và cần phối hợp như thế nào.",
+          "Khi ra về, mỗi bạn chọn một bước tìm hiểu tiếp, chẳng hạn đọc mô tả một chương trình học hoặc hỏi người làm nghề về một ngày làm việc điển hình. Trải nghiệm của buổi thử trở thành tư liệu để đặt những câu hỏi sát với sở thích của mình."
+        ]
+      },
+      {
+        "id": "edu-13",
+        "path": "/giao-duc/bai/edu-13",
+        "title": "Bữa trưa ở trường và những câu chuyện sẻ chia",
+        "summary": "Những cuộc trò chuyện giản dị trong giờ nghỉ góp phần tạo nên một môi trường học tập thân thiện.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-01T14:30:00+07:00",
+        "image": {
+          "src": "/images/education/reading.jpg",
+          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
+        },
+        "content": [
+          "Ở bàn ăn trong câu chuyện minh họa, một bạn mới chuyển lớp chưa biết ngồi đâu. Nhóm bạn bên cạnh chủ động để trống một chỗ và bắt chuyện bằng một câu hỏi về món ăn hôm đó. Chuyện nhỏ ấy giúp bạn mới có người để chào khi gặp lại vào giờ ra chơi.",
+          "Giờ trưa cũng là lúc cả nhóm học cách để ý đến thói quen của nhau. Có bạn muốn nói chuyện, có bạn cần vài phút nghỉ yên tĩnh. Việc hỏi trước khi rủ thêm người hoặc chia đồ ăn giúp mọi người tham gia theo cách mình thấy thoải mái.",
+          "Trước khi quay lại lớp, các bạn thay phiên dọn chỗ ngồi. Từ một bàn ăn dùng chung, học sinh có thêm dịp tập những việc nhỏ như mời bạn vào nhóm và để lại không gian gọn gàng cho lượt sau."
+        ]
+      },
+      {
+        "id": "edu-14",
+        "path": "/giao-duc/bai/edu-14",
+        "title": "Thầy cô cùng học với công nghệ mới",
+        "summary": "Một nhóm giáo viên chia sẻ cách lựa chọn công cụ số phù hợp, giữ sự tương tác với học sinh ở trung tâm.",
+        "section": "Chân dung nhà giáo",
+        "publishedAt": "2026-11-01T10:00:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        },
+        "content": [
+          "Trong buổi trao đổi minh họa, một nhóm giáo viên chọn việc thu câu hỏi cuối tiết để thử công cụ số. Một người soạn biểu mẫu ngắn, người khác đóng vai học sinh và mở thử bằng điện thoại. Cả nhóm cùng ghi lại những thao tác dễ vướng.",
+          "Tiêu chí thử nghiệm là học sinh có thể gửi câu hỏi nhanh và giáo viên đọc được trước tiết sau. Nhóm chuẩn bị thêm phiếu giấy cho người không thuận tiện dùng thiết bị, rồi thử tổng hợp cả hai nguồn phản hồi vào cùng một danh sách.",
+          "Sau buổi dạy, các thầy cô có thể so sánh câu hỏi thu được với mục tiêu của tiết học. Nếu biểu mẫu làm mất nhiều thời gian, họ có thể rút bớt bước hoặc đưa hoạt động trở lại một cuộc trao đổi trực tiếp."
+        ]
+      },
+      {
+        "id": "edu-15",
+        "path": "/giao-duc/bai/edu-15",
+        "title": "Làm quen môi trường học tập đa văn hóa",
+        "summary": "Lắng nghe, tôn trọng khác biệt và chủ động hỏi giúp người học kết nối tốt hơn trong một cộng đồng mới.",
+        "section": "Du học",
+        "publishedAt": "2026-10-31T15:00:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        },
+        "content": [
+          "Ngày đầu làm bài nhóm ở một môi trường mới, người học có thể gặp những cách khác nhau để góp ý hoặc chia phần việc. Một câu hỏi mở về cách cả nhóm muốn phối hợp thường giúp làm rõ kỳ vọng, nhất là khi thành viên chưa quen cách làm của nhau.",
+          "Sau khi phân công, nhóm có thể viết lại việc của mỗi người, thời điểm trao đổi bản nháp và chỗ lưu tài liệu chung. Khi cách diễn đạt còn mơ hồ, thử nhắc lại điều mình hiểu giúp cả nhóm sớm nhận ra chỗ cần điều chỉnh.",
+          "Ngoài lớp học, một buổi sinh hoạt câu lạc bộ hoặc cuộc trò chuyện với bạn cùng lớp có thể tạo cơ hội để hỏi về những tập quán chưa quen. Kể lại một thói quen của mình cũng là một cách để việc làm quen diễn ra từ hai phía."
+        ]
+      },
+      {
+        "id": "edu-16",
+        "path": "/giao-duc/bai/edu-16",
+        "title": "Một lời động viên có thể thay đổi buổi học",
+        "summary": "Nhìn nhận nỗ lực thay vì chỉ nhìn điểm số giúp học sinh mạnh dạn tiếp tục thử sức với điều mới.",
+        "section": "Câu chuyện giáo dục",
+        "publishedAt": "2026-10-31T09:30:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        },
+        "content": [
+          "Trong bài tập làm cầu giấy minh họa, mô hình của một nhóm bị gập ở giữa. Giáo viên chỉ ra rằng nhóm đã thử đặt vật nặng ở nhiều vị trí để tìm chỗ yếu. Ghi nhận cụ thể ấy giúp cả nhóm thấy dữ liệu mình vừa thu được có thể dùng cho lần thử tiếp theo.",
+          "Một học sinh đề xuất gấp mép giấy, bạn khác muốn đổi khoảng cách giữa hai điểm tựa. Nhóm quyết định thử từng thay đổi một để quan sát tác động. Sau lần thử mới, các em quay lại giải thích dự đoán nào của mình đã thay đổi.",
+          "Khi tổng kết, giáo viên mời học sinh kể một việc muốn thử thêm thay vì chỉ ghi kết quả. Một lời động viên gắn với lựa chọn hoặc cách làm cụ thể có thể giúp các em hình dung được bước tiếp theo."
+        ]
+      }
+    ],
     "thoi-su": [
       {
         "id": "ts-01",

@@ -1,4 +1,4 @@
-import { categoryMessages, educationConfig, realEstateConfig, healthConfig, factCheckConfig } from '../config/categoryConfig.ts';
+import { categoryMessages, educationConfig, realEstateConfig, healthConfig, factCheckConfig, thoiSuConfig, theGioiConfig, phapLuatConfig, kinhDoanhConfig, congNgheConfig } from '../config/categoryConfig.ts';
 import { educationNews } from '../data/educationNews.ts';
 import { realEstateNews } from '../data/realEstateNews.ts';
 import { healthNews } from '../data/healthNews.ts';
@@ -47,7 +47,20 @@ export function createCategoryDataService(sources: CategorySources) {
     };
 }
 
+const fetchCategoryFromApi = async (slug: string, signal?: AbortSignal): Promise<unknown> => {
+    const response = await fetch(`/api/categories/${slug}`, { signal });
+    if (!response.ok) throw new CategoryDataError();
+    return response.json();
+};
+
+export const API_CATEGORY_SLUGS: readonly string[] = [thoiSuConfig.slug, theGioiConfig.slug, phapLuatConfig.slug, kinhDoanhConfig.slug, congNgheConfig.slug];
+
 export const loadCategoryNews = createCategoryDataService({
+    [thoiSuConfig.slug]: ({ signal }) => fetchCategoryFromApi(thoiSuConfig.slug, signal),
+    [theGioiConfig.slug]: ({ signal }) => fetchCategoryFromApi(theGioiConfig.slug, signal),
+    [congNgheConfig.slug]: ({ signal }) => fetchCategoryFromApi(congNgheConfig.slug, signal),
+    [kinhDoanhConfig.slug]: ({ signal }) => fetchCategoryFromApi(kinhDoanhConfig.slug, signal),
+    [phapLuatConfig.slug]: ({ signal }) => fetchCategoryFromApi(phapLuatConfig.slug, signal),
     [educationConfig.slug]: async () => educationNews,
     [realEstateConfig.slug]: async () => realEstateNews,
     [healthConfig.slug]: async () => healthNews,

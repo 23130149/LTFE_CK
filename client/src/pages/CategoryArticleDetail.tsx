@@ -1,8 +1,11 @@
 import { useEffect } from 'react';
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom';
-import type { CategoryConfig } from '../types/category.ts';
+import type { CategoryArticle, CategoryConfig } from '../types/category.ts';
 import { useAppSelector } from '../store/hooks.ts';
 import { selectCategoryArticleById, selectRelatedCategoryArticles } from '../store/categorySelectors.ts';
+import { useCategoryNews } from '../hooks/useCategoryNews.ts';
+import { loadCategoryNews } from '../services/categoryDataService.ts';
+import CategoryStates from '../components/category/CategoryStates.tsx';
 import CategoryImage from '../components/category/CategoryImage.tsx';
 import CategoryArticleCard from '../components/category/CategoryArticleCard.tsx';
 import { categoryTopicPath, routes } from '../routing/routes.ts';
@@ -10,12 +13,28 @@ import type { EducationArticleState } from '../routing/educationNavigation.ts';
 
 const dateFormatter = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', dateStyle: 'long', timeStyle: 'short' });
 
-export default function CategoryArticleDetail({ config }: { config: CategoryConfig }) {
+function relatedArticles(articles: CategoryArticle[], article?: CategoryArticle) {
+    return article ? articles.filter((item) => item.id !== article.id && item.section === article.section).slice(0, 3) : [];
+}
+
+export function ApiArticleDetail({ config }: { config: CategoryConfig }) {
+    const { status, articles, error, retry } = useCategoryNews(config.slug, loadCategoryNews);
+    if (status !== 'ready') {
+        return <main id="main-content" tabIndex={-1} className="category-page category-detail">
+            <CategoryStates status={status} error={error} onRetry={retry} />
+        </main>;
+    }
+    return <CategoryArticleDetail config={config} articles={articles} />;
+}
+
+export default function CategoryArticleDetail({ config, articles }: { config: CategoryConfig; articles?: CategoryArticle[] }) {
     const { id } = useParams();
     const location = useLocation();
     const [params] = useSearchParams();
-    const article = useAppSelector((state) => selectCategoryArticleById(state, config.slug, id ?? ''));
-    const related = useAppSelector((state) => selectRelatedCategoryArticles(state, config.slug, id ?? ''));
+    const storedArticle = useAppSelector((state) => selectCategoryArticleById(state, config.slug, id ?? ''));
+    const storedRelated = useAppSelector((state) => selectRelatedCategoryArticles(state, config.slug, id ?? ''));
+    const article = articles ? articles.find((item) => item.id === id) : storedArticle;
+    const related = articles ? relatedArticles(articles, article) : storedRelated;
     const title = article ? `${article.title} | ${config.title} — Demo` : config.pageTitle;
     useEffect(() => {
         const previousTitle = document.title;

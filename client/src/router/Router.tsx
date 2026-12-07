@@ -9,15 +9,9 @@ import ArticleDetail from '../pages/ArticleDetail.tsx'
 import VideoPage from '../pages/VideoPage.tsx'
 import { store } from '../store/Store.ts'
 import { load } from '../store/slice/NewsSlice.ts'
-import { loadCategory } from '../store/slice/CategoryNewsSlice.ts'
 import { mockNews } from '../data/mock.ts'
-import { congNgheNews } from '../data/congNgheNews.ts'
-import { kinhDoanhNews } from '../data/kinhDoanhNews.ts'
-import { phapLuatNews } from '../data/phapLuatNews.ts'
-import { theGioiNews } from '../data/theGioiNews.ts'
-import { thoiSuNews } from '../data/thoiSuNews.ts'
 import CategoryPage from '../pages/CategoryPage.tsx'
-import CategoryArticleDetail from '../pages/CategoryArticleDetail.tsx'
+import CategoryArticleDetail, { ApiArticleDetail } from '../pages/CategoryArticleDetail.tsx'
 import NotFoundPage from '../pages/NotFoundPage.tsx'
 import {
     congNgheConfig,
@@ -36,11 +30,6 @@ import CommunityDetail from '../pages/CommunityDetail.tsx'
 
 const newsLoader = () => {
     store.dispatch(load(mockNews))
-    store.dispatch(loadCategory({ slug: thoiSuConfig.slug, articles: thoiSuNews }))
-    store.dispatch(loadCategory({ slug: theGioiConfig.slug, articles: theGioiNews }))
-    store.dispatch(loadCategory({ slug: phapLuatConfig.slug, articles: phapLuatNews }))
-    store.dispatch(loadCategory({ slug: kinhDoanhConfig.slug, articles: kinhDoanhNews }))
-    store.dispatch(loadCategory({ slug: congNgheConfig.slug, articles: congNgheNews }))
     return null
 }
 
@@ -79,15 +68,15 @@ export const appRoutes: RouteObject[] = [
                     { path: 'bai/:id', element: <CommunityDetail /> },
                 ] },
             { path: routes.thoiSu.slice(1), element: <CategoryPage config={thoiSuConfig} /> },
-            { path: `${routes.thoiSu.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={thoiSuConfig} /> },
+            { path: `${routes.thoiSu.slice(1)}/bai/:id`, element: <ApiArticleDetail config={thoiSuConfig} /> },
             { path: routes.theGioi.slice(1), element: <CategoryPage config={theGioiConfig} /> },
-            { path: `${routes.theGioi.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={theGioiConfig} /> },
+            { path: `${routes.theGioi.slice(1)}/bai/:id`, element: <ApiArticleDetail config={theGioiConfig} /> },
             { path: routes.phapLuat.slice(1), element: <CategoryPage config={phapLuatConfig} /> },
-            { path: `${routes.phapLuat.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={phapLuatConfig} /> },
+            { path: `${routes.phapLuat.slice(1)}/bai/:id`, element: <ApiArticleDetail config={phapLuatConfig} /> },
             { path: routes.kinhDoanh.slice(1), element: <CategoryPage config={kinhDoanhConfig} /> },
-            { path: `${routes.kinhDoanh.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={kinhDoanhConfig} /> },
+            { path: `${routes.kinhDoanh.slice(1)}/bai/:id`, element: <ApiArticleDetail config={kinhDoanhConfig} /> },
             { path: routes.congNghe.slice(1), element: <CategoryPage config={congNgheConfig} /> },
-            { path: `${routes.congNghe.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={congNgheConfig} /> },
+            { path: `${routes.congNghe.slice(1)}/bai/:id`, element: <ApiArticleDetail config={congNgheConfig} /> },
         ],
     },
 ]

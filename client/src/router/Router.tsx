@@ -58,7 +58,7 @@ export const appRoutes: RouteObject[] = [
                 { path: `${section.path.slice(1)}/bai/:id`, element: <EditorialArticleDetail section={section} /> },
             ]),
             { path: routes.realEstate.slice(1), element: <CategoryPage config={realEstateConfig} /> },
-            { path: `${routes.realEstate.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={realEstateConfig} /> },
+            { path: `${routes.realEstate.slice(1)}/bai/:id`, element: <ApiArticleDetail config={realEstateConfig} /> },
             { path: routes.health.slice(1), element: <CategoryPage config={healthConfig} /> },
             { path: `${routes.health.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={healthConfig} /> },
             { path: routes.factCheck.slice(1), element: <CategoryPage config={factCheckConfig} /> },

@@ -17,9 +17,9 @@ import { useAppSelector } from '../store/hooks.ts';
 import { selectCategoryArticles, selectCategoryPage } from '../store/categorySelectors.ts';
 import { useCategoryNews } from '../hooks/useCategoryNews.ts';
 import { API_CATEGORY_SLUGS, loadCategoryNews } from '../services/categoryDataService.ts';
-import { categoryArticlePath, routes } from '../routing/routes.ts';
-import { getScrollKey, useEducationScrollRestoration } from '../routing/educationNavigation.ts';
-import type { EducationListState } from '../routing/educationNavigation.ts';
+import { categoryArticlePath } from '../routing/routes.ts';
+import { getScrollKey, hasCategoryScrollRestoration, useCategoryScrollRestoration } from '../routing/categoryNavigation.ts';
+import type { CategoryListState } from '../routing/categoryNavigation.ts';
 import '../styles/section.css';
 
 const TODAY = new Date().toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
@@ -86,21 +86,21 @@ function ClassicContent({ config, articles, activeSection }: ViewProps & { activ
     const location = useLocation();
     const navigate = useNavigate();
     const [localCount, setLocalCount] = useState(pageSize);
-    const isEducation = config.path === routes.education;
-    useEducationScrollRestoration(isEducation);
-    const listState = location.state as EducationListState | null;
-    const visibleCount = isEducation ? listState?.visibleCount ?? pageSize : localCount;
+    const restoreScroll = hasCategoryScrollRestoration(config.path);
+    useCategoryScrollRestoration(restoreScroll);
+    const listState = location.state as CategoryListState | null;
+    const visibleCount = restoreScroll ? listState?.visibleCount ?? pageSize : localCount;
     const options = useMemo(() => ({ section: activeSection, featuredCount: config.featuredCount, pageSize, visibleCount }), [activeSection, config.featuredCount, pageSize, visibleCount]);
     const page = selectCategoryPage(articles, options);
 
     function loadMore() {
         const nextCount = Math.min(visibleCount + pageSize, page.listTotal);
-        if (isEducation) {
+        if (restoreScroll) {
             const { pathname, search, hash } = location;
             void navigate({ pathname, search, hash }, {
                 replace: true,
                 preventScrollReset: true,
-                state: { visibleCount: nextCount, scrollKey: getScrollKey(location) } satisfies EducationListState,
+                state: { visibleCount: nextCount, scrollKey: getScrollKey(location) } satisfies CategoryListState,
             });
         } else {
             setLocalCount(nextCount);

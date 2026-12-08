@@ -9,8 +9,7 @@ import CategoryStates from '../components/category/CategoryStates.tsx';
 import CategoryImage from '../components/category/CategoryImage.tsx';
 import CategoryArticleCard from '../components/category/CategoryArticleCard.tsx';
 import { categoryArticlePath, categoryTopicPath, routes } from '../routing/routes.ts';
-import { useEducationScrollRestoration } from '../routing/educationNavigation.ts';
-import type { EducationArticleState } from '../routing/educationNavigation.ts';
+import { getCategoryListEntry, hasCategoryScrollRestoration, useCategoryScrollRestoration } from '../routing/categoryNavigation.ts';
 
 const dateFormatter = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', dateStyle: 'long', timeStyle: 'short' });
 
@@ -43,9 +42,10 @@ function ArticleDetailContent({ config, articles }: { config: CategoryConfig; ar
     }, [title]);
     const topic = params.get('muc') ?? '';
     const isEducation = config.path === routes.education;
-    useEducationScrollRestoration(isEducation);
-    const list = isEducation ? (location.state as EducationArticleState | null)?.educationList : undefined;
-    const backPath = isEducation
+    const restoreScroll = hasCategoryScrollRestoration(config.path);
+    useCategoryScrollRestoration(restoreScroll);
+    const list = restoreScroll ? getCategoryListEntry(location) : undefined;
+    const backPath = list || isEducation
         ? { pathname: config.path, search: list?.search ?? location.search, hash: list?.hash }
         : categoryTopicPath(config.path, config.filterSections && config.subcategories.includes(topic) ? topic : '');
     const sectionPath = categoryTopicPath(config.path, article?.section ?? '');

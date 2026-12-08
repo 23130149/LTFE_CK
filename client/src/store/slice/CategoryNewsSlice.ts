@@ -1,11 +1,10 @@
 import { createSlice } from '@reduxjs/toolkit'
 import type { PayloadAction } from '@reduxjs/toolkit'
 import type { CategoryArticle } from '../../types/category.ts'
-import { realEstateNews } from '../../data/realEstateNews.ts'
 import { healthNews } from '../../data/healthNews.ts'
 import { factCheckNews } from '../../data/factCheckNews.ts'
 
-const initialState: Partial<Record<string, CategoryArticle[]>> = { 'nha-dat': realEstateNews, 'suc-khoe': healthNews, 'gia-that': factCheckNews }
+const initialState: Partial<Record<string, CategoryArticle[]>> = { 'suc-khoe': healthNews, 'gia-that': factCheckNews }
 
 const categoryNewsSlice = createSlice({
     name: 'categoryNews',

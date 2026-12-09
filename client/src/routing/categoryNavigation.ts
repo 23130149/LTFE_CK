@@ -21,7 +21,7 @@ type CategoryArticleState = {
 
 export function hasCategoryScrollRestoration(pathname: string) {
     const path = pathname.replace(/\/+$/, '').toLowerCase();
-    return path === routes.education || path === routes.realEstate || path === routes.health;
+    return path === routes.education || path === routes.realEstate || path === routes.health || path === routes.factCheck;
 }
 
 export function getScrollKey(location: Location) {

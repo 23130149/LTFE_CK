@@ -1,9 +1,8 @@
 import { createSlice } from '@reduxjs/toolkit'
 import type { PayloadAction } from '@reduxjs/toolkit'
 import type { CategoryArticle } from '../../types/category.ts'
-import { factCheckNews } from '../../data/factCheckNews.ts'
 
-const initialState: Partial<Record<string, CategoryArticle[]>> = { 'gia-that': factCheckNews }
+const initialState: Partial<Record<string, CategoryArticle[]>> = {}
 
 const categoryNewsSlice = createSlice({
     name: 'categoryNews',

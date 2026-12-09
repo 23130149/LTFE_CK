@@ -13,7 +13,7 @@ export default function CategoryArticleCard({ article, variant = 'row', headingL
     const topic = params.get('muc');
     const isEducation = article.path?.startsWith(`${routes.education}/bai/`);
     const path = article.path && (isEducation ? `${article.path}${location.search}` : categoryTopicPath(article.path, topic === article.section ? topic : ''));
-    const restoreScroll = isEducation || article.path?.startsWith(`${routes.realEstate}/bai/`) || article.path?.startsWith(`${routes.health}/bai/`);
+    const restoreScroll = isEducation || article.path?.startsWith(`${routes.realEstate}/bai/`) || article.path?.startsWith(`${routes.health}/bai/`) || article.path?.startsWith(`${routes.factCheck}/bai/`);
     const state = restoreScroll ? getCategoryArticleState(location) : undefined;
     return <article className={`category-card category-card--${variant}`}>
         {path ? <Link to={path} state={state} tabIndex={-1} aria-hidden="true"><CategoryImage image={article.image} priority={variant === 'lead'} /></Link> : <CategoryImage image={article.image} priority={variant === 'lead'} />}

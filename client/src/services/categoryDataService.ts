@@ -1,5 +1,4 @@
 import { categoryMessages, educationConfig, realEstateConfig, healthConfig, factCheckConfig, thoiSuConfig, theGioiConfig, phapLuatConfig, kinhDoanhConfig, congNgheConfig } from '../config/categoryConfig.ts';
-import { healthNews } from '../data/healthNews.ts';
 import { factCheckNews } from '../data/factCheckNews.ts';
 import type { CategoryArticle, CategoryLoadOptions, CategorySources } from '../types/category.ts';
 
@@ -59,13 +58,12 @@ const fetchCategoryFromApi = async (slug: string, signal?: AbortSignal): Promise
 
 export const API_CATEGORY_SLUGS: readonly string[] = [
     thoiSuConfig.slug, theGioiConfig.slug, phapLuatConfig.slug, kinhDoanhConfig.slug, congNgheConfig.slug, educationConfig.slug,
-    realEstateConfig.slug,
+    realEstateConfig.slug, healthConfig.slug,
 ];
 
 export const loadCategoryNews = createCategoryDataService({
     ...Object.fromEntries(API_CATEGORY_SLUGS.map((slug) => [
         slug, ({ signal }: CategoryLoadOptions) => fetchCategoryFromApi(slug, signal),
     ])),
-    [healthConfig.slug]: async () => healthNews,
     [factCheckConfig.slug]: async () => factCheckNews,
 });

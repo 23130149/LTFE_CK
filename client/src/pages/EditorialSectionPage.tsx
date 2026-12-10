@@ -47,7 +47,7 @@ export default function EditorialSectionPage({ section }: { section: EditorialSe
     }
 
     return (
-        <main className="category-page editorial-page" id="main-content">
+        <main className="category-page editorial-page" id="main-content" tabIndex={-1}>
             <nav className="category-breadcrumb" aria-label="Đường dẫn trang">
                 <Link to="/">Trang chủ</Link><span aria-hidden="true">/</span><span aria-current="page">{section.title}</span>
             </nav>
@@ -122,7 +122,7 @@ export function EditorialArticleDetail({ section }: { section: EditorialSection 
     }, [article, section.title]);
 
     return (
-        <main className="category-page editorial-detail" id="main-content">
+        <main className="category-page editorial-detail" id="main-content" tabIndex={-1}>
             <nav className="category-breadcrumb" aria-label="Đường dẫn trang">
                 <Link to="/">Trang chủ</Link><span aria-hidden="true">/</span>
                 <Link to={backPath}>{section.title}</Link><span aria-hidden="true">/</span>

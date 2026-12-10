@@ -17,9 +17,9 @@ import { useAppSelector } from '../store/hooks.ts';
 import { selectCategoryArticles, selectCategoryPage } from '../store/categorySelectors.ts';
 import { useCategoryNews } from '../hooks/useCategoryNews.ts';
 import { API_CATEGORY_SLUGS, loadCategoryNews } from '../services/categoryDataService.ts';
-import { routes } from '../routing/routes.ts';
-import { getScrollKey } from '../routing/educationNavigation.ts';
-import type { EducationListState } from '../routing/educationNavigation.ts';
+import { categoryArticlePath } from '../routing/routes.ts';
+import { getScrollKey, hasCategoryScrollRestoration, useCategoryScrollRestoration } from '../routing/categoryNavigation.ts';
+import type { CategoryListState } from '../routing/categoryNavigation.ts';
 import '../styles/section.css';
 
 const TODAY = new Date().toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
@@ -27,57 +27,80 @@ const TODAY = new Date().toLocaleDateString('vi-VN', { weekday: 'long', day: 'nu
 type ViewProps = { config: CategoryConfig; articles: CategoryArticle[] };
 
 export default function CategoryPage({ config }: { config: CategoryConfig }) {
-    const articles = useAppSelector((state) => selectCategoryArticles(state, config.slug));
     useEffect(() => {
         const previousTitle = document.title;
         document.title = config.pageTitle;
         return () => { document.title = previousTitle; };
     }, [config.pageTitle]);
-    if (API_CATEGORY_SLUGS.includes(config.slug)) return <ApiCategory config={config} />;
+    return API_CATEGORY_SLUGS.includes(config.slug) ? <ApiCategory config={config} /> : <StoredCategory config={config} />;
+}
+
+function StoredCategory({ config }: { config: CategoryConfig }) {
+    const articles = useAppSelector((state) => selectCategoryArticles(state, config.slug));
+    return <CategoryView config={config} articles={articles} />;
+}
+
+function CategoryView({ config, articles }: ViewProps) {
     return config.layout === 'classic'
-        ? <ClassicCategory key={config.slug} config={config} />
+        ? <ClassicCategory key={config.slug} config={config} articles={articles} />
         : <SectionCategory key={config.slug} config={config} articles={articles} />;
 }
 
 function ApiCategory({ config }: { config: CategoryConfig }) {
     const { status, articles, error, retry } = useCategoryNews(config.slug, loadCategoryNews);
+    const classic = config.layout === 'classic';
+    const viewArticles = useMemo(() => classic ? articles.map((article) => article.path ? article : {
+        ...article, path: categoryArticlePath(config.path, article.id),
+    }) : articles, [articles, classic, config.path]);
     if (status !== 'ready') {
+        if (classic) {
+            return <ClassicCategory config={config}>
+                <div className="category-layout">
+                    <div className="category-layout__main"><CategoryStates status={status} error={error} onRetry={retry} /></div>
+                    <CategorySidebar config={config} />
+                </div>
+            </ClassicCategory>;
+        }
         return <main id="main-content" tabIndex={-1} className="container sec-page">
             <CategoryStates status={status} error={error} onRetry={retry} />
         </main>;
     }
-    return <SectionCategory key={config.slug} config={config} articles={articles} />;
+    return <CategoryView config={config} articles={viewArticles} />;
 }
 
-function ClassicCategory({ config }: { config: CategoryConfig }) {
+function ClassicCategory({ config, ...content }: { config: CategoryConfig } & (
+    { articles: CategoryArticle[] } | { children: React.ReactNode }
+)) {
     const [searchParams] = useSearchParams();
     const activeSection = config.filterSections ? searchParams.get('muc') || '' : '';
     return <main id="main-content" tabIndex={-1} className={`category-page${config.filterSections ? ' category-page--filterable' : ''}`}>
         <CategoryHeader config={config} /><CategoryNavigation config={config} activeSection={activeSection} />
         <div className="category-demo"><strong>{categoryMessages.demo}</strong><p>{config.demoDescription || categoryMessages.demoDescription}</p></div>
-        <ClassicContent key={activeSection} config={config} activeSection={activeSection} />
+        {'children' in content ? content.children
+            : <ClassicContent key={activeSection} config={config} articles={content.articles} activeSection={activeSection} />}
     </main>;
 }
 
-function ClassicContent({ config, activeSection }: { config: CategoryConfig; activeSection: string }) {
+function ClassicContent({ config, articles, activeSection }: ViewProps & { activeSection: string }) {
     const pageSize = config.pageSize ?? 6;
     const location = useLocation();
     const navigate = useNavigate();
     const [localCount, setLocalCount] = useState(pageSize);
-    const isEducation = config.path === routes.education;
-    const listState = location.state as EducationListState | null;
-    const visibleCount = isEducation ? listState?.visibleCount ?? pageSize : localCount;
+    const restoreScroll = hasCategoryScrollRestoration(config.path);
+    useCategoryScrollRestoration(restoreScroll);
+    const listState = location.state as CategoryListState | null;
+    const visibleCount = restoreScroll ? listState?.visibleCount ?? pageSize : localCount;
     const options = useMemo(() => ({ section: activeSection, featuredCount: config.featuredCount, pageSize, visibleCount }), [activeSection, config.featuredCount, pageSize, visibleCount]);
-    const page = useAppSelector((state) => selectCategoryPage(state, config.slug, options));
+    const page = selectCategoryPage(articles, options);
 
     function loadMore() {
         const nextCount = Math.min(visibleCount + pageSize, page.listTotal);
-        if (isEducation) {
+        if (restoreScroll) {
             const { pathname, search, hash } = location;
             void navigate({ pathname, search, hash }, {
                 replace: true,
                 preventScrollReset: true,
-                state: { visibleCount: nextCount, scrollKey: getScrollKey(location) } satisfies EducationListState,
+                state: { visibleCount: nextCount, scrollKey: getScrollKey(location) } satisfies CategoryListState,
             });
         } else {
             setLocalCount(nextCount);

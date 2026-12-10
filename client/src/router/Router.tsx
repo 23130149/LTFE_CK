@@ -11,7 +11,7 @@ import { store } from '../store/Store.ts'
 import { load } from '../store/slice/NewsSlice.ts'
 import { mockNews } from '../data/mock.ts'
 import CategoryPage from '../pages/CategoryPage.tsx'
-import CategoryArticleDetail, { ApiArticleDetail } from '../pages/CategoryArticleDetail.tsx'
+import { ApiArticleDetail } from '../pages/CategoryArticleDetail.tsx'
 import NotFoundPage from '../pages/NotFoundPage.tsx'
 import {
     congNgheConfig,
@@ -51,18 +51,18 @@ export const appRoutes: RouteObject[] = [
                 ],
             },
             { path: routes.education.slice(1), element: <CategoryPage config={educationConfig} /> },
-            { path: `${routes.education.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={educationConfig} /> },
+            { path: `${routes.education.slice(1)}/bai/:id`, element: <ApiArticleDetail config={educationConfig} /> },
             { path: routes.educationLegacy.slice(1), element: <EducationAlias /> },
             ...editorialSections.flatMap(section => [
                 { path: section.path.slice(1), element: <EditorialSectionPage section={section} /> },
                 { path: `${section.path.slice(1)}/bai/:id`, element: <EditorialArticleDetail section={section} /> },
             ]),
             { path: routes.realEstate.slice(1), element: <CategoryPage config={realEstateConfig} /> },
-            { path: `${routes.realEstate.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={realEstateConfig} /> },
+            { path: `${routes.realEstate.slice(1)}/bai/:id`, element: <ApiArticleDetail config={realEstateConfig} /> },
             { path: routes.health.slice(1), element: <CategoryPage config={healthConfig} /> },
-            { path: `${routes.health.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={healthConfig} /> },
+            { path: `${routes.health.slice(1)}/bai/:id`, element: <ApiArticleDetail config={healthConfig} /> },
             { path: routes.factCheck.slice(1), element: <CategoryPage config={factCheckConfig} /> },
-            { path: `${routes.factCheck.slice(1)}/bai/:id`, element: <CategoryArticleDetail config={factCheckConfig} /> },
+            { path: `${routes.factCheck.slice(1)}/bai/:id`, element: <ApiArticleDetail config={factCheckConfig} /> },
             { path: routes.community.slice(1), children: [
                     { index: true, element: <CommunityPage /> },
                     { path: 'bai/:id', element: <CommunityDetail /> },

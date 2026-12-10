@@ -813,6 +813,280 @@
     }
   ],
   "categories": {
+    "giao-duc": [
+      {
+        "id": "edu-01",
+        "path": "/giao-duc/bai/edu-01",
+        "title": "Khi lớp học mở ra những cách học mới",
+        "summary": "Từ một câu hỏi nhỏ đến dự án của cả lớp, việc học trở nên gần gũi hơn khi học sinh được tự khám phá và cùng nhau tìm lời giải.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-03T08:30:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        },
+        "content": [
+          "Trong một tiết học minh họa, cả lớp thử tìm nơi nóng nhất trong sân trường. Trước khi đo, mỗi nhóm đánh dấu chỗ mình dự đoán lên sơ đồ và giải thích vì sao. Các em thống nhất đo ở cùng một độ cao, vào cùng thời điểm, để kết quả giữa các nhóm có thể so sánh được.",
+          "Khi mang số đo về lớp, một nhóm nhận ra chỗ có mái che mát hơn dự kiến. Nhóm khác phát hiện mình đã ghi nhầm vị trí và đề nghị đo lại. Giáo viên dành thời gian để các em giải thích cách làm của mình trước khi cả lớp bàn cách bố trí một góc nghỉ có bóng mát.",
+          "Cuối buổi, mỗi học sinh viết một câu hỏi mới vào sổ. Từ những câu hỏi về bóng cây và hướng nắng, lớp có thêm đề tài cho buổi học sau."
+        ]
+      },
+      {
+        "id": "edu-02",
+        "path": "/giao-duc/bai/edu-02",
+        "title": "Chọn ngành học: bắt đầu từ sự hiểu mình",
+        "summary": "Một buổi trò chuyện hướng nghiệp giúp học sinh nhận diện sở thích và tìm hiểu những lựa chọn sau phổ thông.",
+        "section": "Tuyển sinh",
+        "publishedAt": "2026-11-03T08:15:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        },
+        "content": [
+          "Một tờ giấy chia ba cột có thể mở đầu buổi hướng nghiệp: việc em thích làm, việc em muốn học thêm và điều em còn băn khoăn. Khi nhìn lại các việc cụ thể như sửa một món đồ, viết bài cho câu lạc bộ hay hướng dẫn bạn làm bài, học sinh có thêm căn cứ để nói về sở thích của mình.",
+          "Bước tiếp theo là đọc phần mô tả học phần của vài chương trình và thử một nhiệm vụ nhỏ liên quan. Người thích vẽ có thể thử làm sơ đồ chỉ đường cho một sự kiện, rồi tự hỏi mình hứng thú hơn với cách sắp xếp thông tin hay phần minh họa.",
+          "Ghi lại điều đã thử và một câu hỏi còn mở giúp buổi trao đổi với gia đình hoặc người đi trước cụ thể hơn. Danh sách ngành quan tâm cũng có thể thay đổi khi học sinh hiểu rõ hơn công việc hằng ngày của từng lĩnh vực."
+        ]
+      },
+      {
+        "id": "edu-03",
+        "path": "/giao-duc/bai/edu-03",
+        "title": "Một góc thư viện, nhiều thế giới để khám phá",
+        "summary": "Những giờ đọc sách cùng bạn bè nuôi dưỡng thói quen đặt câu hỏi và chia sẻ điều vừa học được.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-03T08:00:00+07:00",
+        "image": {
+          "src": "/images/education/reading.jpg",
+          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
+        },
+        "content": [
+          "Một góc thư viện có thể dành một kệ nhỏ cho chủ đề thay đổi theo tuần. Với chủ đề thành phố, kệ có thể đặt cạnh nhau một truyện ngắn, một tập bản đồ và sách ảnh. Bạn đọc chọn cuốn mình muốn xem trước theo câu hỏi đang quan tâm.",
+          "Trong giờ đọc chung, mỗi người ghi lại một chi tiết khiến mình dừng lại. Một nhóm có thể đối chiếu con đường trong truyện với bản đồ, rồi thử giải thích vì sao hai cuốn sách mô tả cùng một nơi theo hai cách khác nhau.",
+          "Những tấm thẻ giới thiệu sách ngắn ở cạnh kệ giúp người đến sau tiếp tục cuộc trò chuyện. Một câu hỏi còn bỏ ngỏ trên thẻ cũng có thể gợi ý cuốn tiếp theo để tìm đọc."
+        ]
+      },
+      {
+        "id": "edu-04",
+        "path": "/giao-duc/bai/edu-04",
+        "title": "Người thầy kiên nhẫn với từng câu hỏi",
+        "summary": "Không chỉ giảng bài, thầy cô còn là người khích lệ học trò thử lại sau mỗi lần chưa thành công.",
+        "section": "Chân dung nhà giáo",
+        "publishedAt": "2026-11-03T07:45:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        },
+        "content": [
+          "Trong tình huống minh họa, một học sinh nói rằng em hiểu đề bài nhưng mắc kẹt ở bước đầu. Giáo viên mời em vẽ lại dữ kiện và chỉ ra phần đã biết. Nhìn vào hình, cả hai phát hiện một mối liên hệ em từng dùng trong bài tập trước.",
+          "Lời gợi ý chỉ dừng ở mối liên hệ đó. Học sinh được thử tiếp, rồi giải thích vì sao lần này em chọn cách khác. Những chỗ còn vướng được đánh dấu để hai thầy trò quay lại sau giờ học.",
+          "Một tờ giấy nhỏ để học sinh ghi câu hỏi cuối tiết giúp giáo viên nhận ra các vướng mắc mà lớp chưa kịp nói thành lời. Có câu hỏi được trả lời bằng ví dụ ngắn ở buổi sau, có câu được dành cho một cuộc trao đổi riêng."
+        ]
+      },
+      {
+        "id": "edu-05",
+        "path": "/giao-duc/bai/edu-05",
+        "title": "Chuẩn bị hồ sơ học tập: từng bước nhỏ để tự tin hơn",
+        "summary": "Sắp xếp giấy tờ, ghi lại hoạt động và đọc kỹ yêu cầu là những bước đầu cho một kế hoạch học tập có chủ đích.",
+        "section": "Tuyển sinh",
+        "publishedAt": "2026-11-02T17:00:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        },
+        "content": [
+          "Một thư mục hồ sơ dễ quản lý có thể bắt đầu bằng ba mục: giấy tờ đã có, tài liệu cần xin và bản nháp đang viết. Đặt tên tệp theo nội dung và ngày cập nhật giúp nhận ra phiên bản cần dùng khi mở lại sau vài tuần.",
+          "Với hoạt động học tập, hãy ghi rõ mình phụ trách phần nào, đã làm được gì và còn muốn cải thiện điều gì. Chẳng hạn, nếu từng làm việc nhóm để thiết kế một mô hình, người viết có thể mô tả bản phác thảo mình thực hiện và một lần sửa theo góp ý.",
+          "Trước lúc gửi, đối chiếu từng mục với hướng dẫn của chương trình đang quan tâm. Một lượt tự mở lại tệp kiểm tra chữ có đọc được và thông tin cá nhân có đúng giúp tránh những lỗi dễ bỏ qua."
+        ]
+      },
+      {
+        "id": "edu-06",
+        "path": "/giao-duc/bai/edu-06",
+        "title": "Câu lạc bộ đọc sách kết nối những người bạn mới",
+        "summary": "Một cuốn sách có thể trở thành điểm khởi đầu cho cuộc trò chuyện giữa những học sinh chưa từng quen biết.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-02T16:30:00+07:00",
+        "image": {
+          "src": "/images/education/reading.jpg",
+          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
+        },
+        "content": [
+          "Buổi gặp đầu có thể bắt đầu bằng việc mỗi người chọn một đoạn ngắn và giải thích vì sao muốn đọc nó cho cả nhóm. Một người nhớ đến nhân vật, người khác để ý cách câu chuyện chuyển cảnh. Những điểm khác nhau cho các bạn đề tài để hỏi nhau ngay cả khi mới gặp.",
+          "Để người ít nói dễ tham gia, nhóm có thể chia cặp trong vài phút trước khi chia sẻ chung. Câu hỏi như tình tiết nào khiến bạn đổi ý về một nhân vật thường mở ra cuộc trao đổi cụ thể hơn việc chấm điểm cuốn sách.",
+          "Cuối buổi, nhóm đổi cho nhau một lời giới thiệu sách viết tay. Khi gặp lại, mỗi bạn có thể kể mình đã đọc đến đâu hoặc đề nghị thêm một cuốn cùng chủ đề."
+        ]
+      },
+      {
+        "id": "edu-07",
+        "path": "/giao-duc/bai/edu-07",
+        "title": "Hành trang du học không chỉ có ngoại ngữ",
+        "summary": "Kỹ năng tự chăm sóc, quản lý chi tiêu và tìm kiếm hỗ trợ cũng cần được chuẩn bị trước một hành trình xa nhà.",
+        "section": "Du học",
+        "publishedAt": "2026-11-02T15:20:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        },
+        "content": [
+          "Trước khi sống xa nhà, người học có thể thử tự lên kế hoạch cho một tuần: đi chợ, giặt đồ, chuẩn bị bữa ăn và dành thời gian nghỉ. Lần thử này giúp hình dung khoản nào cần dự trù và việc nào dễ bị quên khi lịch học dày lên.",
+          "Một bảng chi tiêu đơn giản nên có chỗ cho khoản cố định, khoản thay đổi và một phần dành cho phát sinh. Thử tính trước vài tình huống như đổi chỗ ở hoặc mua dụng cụ học tập sẽ giúp nhìn rõ các khoản có thể điều chỉnh.",
+          "Danh sách liên hệ hỗ trợ cũng nên được chuẩn bị trước. Người học có thể lưu thông tin bộ phận sinh viên, người phụ trách chỗ ở và một người thân để biết sẽ hỏi ai khi gặp khó khăn."
+        ]
+      },
+      {
+        "id": "edu-08",
+        "path": "/giao-duc/bai/edu-08",
+        "title": "Để mỗi học sinh đều có cơ hội lên tiếng",
+        "summary": "Những hoạt động nhóm nhỏ tạo thêm không gian cho học sinh chia sẻ ý tưởng theo cách riêng của mình.",
+        "section": "Câu chuyện giáo dục",
+        "publishedAt": "2026-11-02T14:00:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        },
+        "content": [
+          "Trong một hoạt động thảo luận minh họa, giáo viên cho cả lớp thời gian viết ý kiến trước khi trao đổi. Một số em chọn phác sơ đồ, số khác chỉ ghi một câu. Khi chuyển sang nhóm nhỏ, mọi người đã có điều cụ thể để chia sẻ.",
+          "Để việc phân vai công bằng hơn, nhóm có thể luân phiên người ghi chép, người theo dõi thời gian và người trình bày. Bạn chưa muốn nói trước lớp vẫn có thể đóng góp bằng cách viết các ý chính để nhóm dùng khi báo cáo.",
+          "Sau buổi học, giáo viên hỏi riêng cả lớp hình thức nào giúp mỗi em tham gia dễ hơn. Câu trả lời có thể gợi ý thêm thời gian chuẩn bị, đổi cách lập nhóm hoặc mở một kênh viết ý kiến sau giờ học."
+        ]
+      },
+      {
+        "id": "edu-09",
+        "path": "/giao-duc/bai/edu-09",
+        "title": "Cô giáo và những buổi học từ khu vườn nhỏ",
+        "summary": "Quan sát một chiếc lá, ghi lại sự thay đổi của cây giúp kiến thức khoa học trở nên sinh động.",
+        "section": "Chân dung nhà giáo",
+        "publishedAt": "2026-11-02T11:30:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        },
+        "content": [
+          "Trong câu chuyện minh họa, cô giáo chọn hai chậu cây cùng loại cho lớp làm quen với nhật ký quan sát. Học sinh tự phác hình chiếc lá đầu tiên, ghi vị trí đặt chậu và mô tả góc có nắng bằng lời của mình.",
+          "Mỗi buổi quan sát, các nhóm trở lại đúng chậu đã chọn và ghi điều mình thấy trước khi giải thích nguyên nhân. Có nhóm ban đầu đo chiều cao từ thành chậu, sau đó đổi sang cùng một mốc ở mặt đất để các lần đo dễ đối chiếu.",
+          "Khi mang nhật ký ra trao đổi, lớp tìm được những câu hỏi thú vị chỉ từ các mô tả nhỏ. Nếu một lá đổi màu hoặc một chậu nghiêng đi, học sinh có thể đề xuất quan sát thêm vào buổi tiếp theo."
+        ]
+      },
+      {
+        "id": "edu-10",
+        "path": "/giao-duc/bai/edu-10",
+        "title": "Tìm học bổng với một kế hoạch vừa sức",
+        "summary": "Thay vì gửi hồ sơ vội vàng, người học có thể bắt đầu bằng danh sách tiêu chí và lịch chuẩn bị phù hợp.",
+        "section": "Du học",
+        "publishedAt": "2026-11-02T10:15:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        },
+        "content": [
+          "Người tìm học bổng có thể lập bảng theo dõi gồm điều kiện, hạn nộp, giấy tờ và đường dẫn đến thông báo của từng chương trình. Bắt đầu với vài lựa chọn phù hợp giúp dành thời gian đọc kỹ yêu cầu và kiểm tra các khoản được hỗ trợ.",
+          "Từ hạn cuối, hãy tính ngược thời gian cho những bước phụ thuộc vào người khác, chẳng hạn xin nhận xét hoặc xin bản sao hồ sơ. Chừa một khoảng để đọc lại và mở từng tệp đính kèm giúp việc nộp hồ sơ bớt gấp gáp.",
+          "Với bài giới thiệu bản thân, có thể chọn một trải nghiệm mình hiểu rõ và kể về quyết định đã đưa ra. Góp ý từ người đọc thử nên giúp đoạn viết sáng rõ hơn mà vẫn giữ được lời kể của chính người nộp."
+        ]
+      },
+      {
+        "id": "edu-11",
+        "path": "/giao-duc/bai/edu-11",
+        "title": "Học cách kiểm chứng thông tin ngay từ lớp học",
+        "summary": "So sánh nhiều nguồn và đặt câu hỏi về bằng chứng giúp học sinh xây dựng thói quen tiếp nhận thông tin cẩn trọng.",
+        "section": "Câu chuyện giáo dục",
+        "publishedAt": "2026-11-02T09:00:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        },
+        "content": [
+          "Một bài tập minh họa có thể đưa ra hai bản tin giả định về cùng một hoạt động của lớp. Học sinh gạch chân những chi tiết giống nhau, đánh dấu điểm mâu thuẫn và tìm trong mỗi bản tin chỗ nào cho biết thông tin đến từ đâu.",
+          "Khi gặp một bức ảnh, nhóm thử hỏi bức ảnh được chụp ở đâu, vào lúc nào và phần chú thích có cung cấp đủ ngữ cảnh hay không. Nếu dữ kiện còn thiếu, nhóm ghi rõ câu hỏi cần kiểm tra thêm trước khi dùng ảnh để kết luận.",
+          "Sản phẩm cuối giờ có thể là một tờ ghi chú ngắn gồm điều đã đối chiếu được và điều còn chưa rõ. Việc viết lại nguồn bên cạnh từng nhận định giúp người khác lần theo quá trình kiểm tra."
+        ]
+      },
+      {
+        "id": "edu-12",
+        "path": "/giao-duc/bai/edu-12",
+        "title": "Ngày hội hướng nghiệp: thử trước khi chọn",
+        "summary": "Trải nghiệm công việc qua dự án nhỏ là một cách để học sinh hiểu rõ hơn điều mình muốn theo đuổi.",
+        "section": "Tuyển sinh",
+        "publishedAt": "2026-11-01T16:45:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        },
+        "content": [
+          "Một ngày hội hướng nghiệp minh họa có thể chia thành các trạm với nhiệm vụ ngắn. Ở trạm thiết kế, nhóm thử dựng bố cục cho một bảng chỉ dẫn. Ở trạm tổ chức sự kiện, nhóm sắp thứ tự công việc khi địa điểm bất ngờ thay đổi.",
+          "Sau mỗi lượt, học sinh ghi lại phần việc mình muốn thử thêm và phần khiến mình mất nhiều thời gian. Người hướng dẫn có thể giải thích trong thực tế các công việc tương tự thường được chia cho ai và cần phối hợp như thế nào.",
+          "Khi ra về, mỗi bạn chọn một bước tìm hiểu tiếp, chẳng hạn đọc mô tả một chương trình học hoặc hỏi người làm nghề về một ngày làm việc điển hình. Trải nghiệm của buổi thử trở thành tư liệu để đặt những câu hỏi sát với sở thích của mình."
+        ]
+      },
+      {
+        "id": "edu-13",
+        "path": "/giao-duc/bai/edu-13",
+        "title": "Bữa trưa ở trường và những câu chuyện sẻ chia",
+        "summary": "Những cuộc trò chuyện giản dị trong giờ nghỉ góp phần tạo nên một môi trường học tập thân thiện.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-01T14:30:00+07:00",
+        "image": {
+          "src": "/images/education/reading.jpg",
+          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
+        },
+        "content": [
+          "Ở bàn ăn trong câu chuyện minh họa, một bạn mới chuyển lớp chưa biết ngồi đâu. Nhóm bạn bên cạnh chủ động để trống một chỗ và bắt chuyện bằng một câu hỏi về món ăn hôm đó. Chuyện nhỏ ấy giúp bạn mới có người để chào khi gặp lại vào giờ ra chơi.",
+          "Giờ trưa cũng là lúc cả nhóm học cách để ý đến thói quen của nhau. Có bạn muốn nói chuyện, có bạn cần vài phút nghỉ yên tĩnh. Việc hỏi trước khi rủ thêm người hoặc chia đồ ăn giúp mọi người tham gia theo cách mình thấy thoải mái.",
+          "Trước khi quay lại lớp, các bạn thay phiên dọn chỗ ngồi. Từ một bàn ăn dùng chung, học sinh có thêm dịp tập những việc nhỏ như mời bạn vào nhóm và để lại không gian gọn gàng cho lượt sau."
+        ]
+      },
+      {
+        "id": "edu-14",
+        "path": "/giao-duc/bai/edu-14",
+        "title": "Thầy cô cùng học với công nghệ mới",
+        "summary": "Một nhóm giáo viên chia sẻ cách lựa chọn công cụ số phù hợp, giữ sự tương tác với học sinh ở trung tâm.",
+        "section": "Chân dung nhà giáo",
+        "publishedAt": "2026-11-01T10:00:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        },
+        "content": [
+          "Trong buổi trao đổi minh họa, một nhóm giáo viên chọn việc thu câu hỏi cuối tiết để thử công cụ số. Một người soạn biểu mẫu ngắn, người khác đóng vai học sinh và mở thử bằng điện thoại. Cả nhóm cùng ghi lại những thao tác dễ vướng.",
+          "Tiêu chí thử nghiệm là học sinh có thể gửi câu hỏi nhanh và giáo viên đọc được trước tiết sau. Nhóm chuẩn bị thêm phiếu giấy cho người không thuận tiện dùng thiết bị, rồi thử tổng hợp cả hai nguồn phản hồi vào cùng một danh sách.",
+          "Sau buổi dạy, các thầy cô có thể so sánh câu hỏi thu được với mục tiêu của tiết học. Nếu biểu mẫu làm mất nhiều thời gian, họ có thể rút bớt bước hoặc đưa hoạt động trở lại một cuộc trao đổi trực tiếp."
+        ]
+      },
+      {
+        "id": "edu-15",
+        "path": "/giao-duc/bai/edu-15",
+        "title": "Làm quen môi trường học tập đa văn hóa",
+        "summary": "Lắng nghe, tôn trọng khác biệt và chủ động hỏi giúp người học kết nối tốt hơn trong một cộng đồng mới.",
+        "section": "Du học",
+        "publishedAt": "2026-10-31T15:00:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        },
+        "content": [
+          "Ngày đầu làm bài nhóm ở một môi trường mới, người học có thể gặp những cách khác nhau để góp ý hoặc chia phần việc. Một câu hỏi mở về cách cả nhóm muốn phối hợp thường giúp làm rõ kỳ vọng, nhất là khi thành viên chưa quen cách làm của nhau.",
+          "Sau khi phân công, nhóm có thể viết lại việc của mỗi người, thời điểm trao đổi bản nháp và chỗ lưu tài liệu chung. Khi cách diễn đạt còn mơ hồ, thử nhắc lại điều mình hiểu giúp cả nhóm sớm nhận ra chỗ cần điều chỉnh.",
+          "Ngoài lớp học, một buổi sinh hoạt câu lạc bộ hoặc cuộc trò chuyện với bạn cùng lớp có thể tạo cơ hội để hỏi về những tập quán chưa quen. Kể lại một thói quen của mình cũng là một cách để việc làm quen diễn ra từ hai phía."
+        ]
+      },
+      {
+        "id": "edu-16",
+        "path": "/giao-duc/bai/edu-16",
+        "title": "Một lời động viên có thể thay đổi buổi học",
+        "summary": "Nhìn nhận nỗ lực thay vì chỉ nhìn điểm số giúp học sinh mạnh dạn tiếp tục thử sức với điều mới.",
+        "section": "Câu chuyện giáo dục",
+        "publishedAt": "2026-10-31T09:30:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        },
+        "content": [
+          "Trong bài tập làm cầu giấy minh họa, mô hình của một nhóm bị gập ở giữa. Giáo viên chỉ ra rằng nhóm đã thử đặt vật nặng ở nhiều vị trí để tìm chỗ yếu. Ghi nhận cụ thể ấy giúp cả nhóm thấy dữ liệu mình vừa thu được có thể dùng cho lần thử tiếp theo.",
+          "Một học sinh đề xuất gấp mép giấy, bạn khác muốn đổi khoảng cách giữa hai điểm tựa. Nhóm quyết định thử từng thay đổi một để quan sát tác động. Sau lần thử mới, các em quay lại giải thích dự đoán nào của mình đã thay đổi.",
+          "Khi tổng kết, giáo viên mời học sinh kể một việc muốn thử thêm thay vì chỉ ghi kết quả. Một lời động viên gắn với lựa chọn hoặc cách làm cụ thể có thể giúp các em hình dung được bước tiếp theo."
+        ]
+      }
+    ],
     "thoi-su": [
       {
         "id": "ts-01",
@@ -2296,6 +2570,972 @@
           "Khám chữa bệnh từ xa đang được nhiều cơ sở y tế triển khai để giảm thời gian đi lại cho người bệnh, đặc biệt ở vùng xa. Bác sĩ có thể tư vấn qua video, theo dõi đơn thuốc và hẹn tái khám trên một nền tảng chung.",
           "Hồ sơ bệnh án điện tử giúp người bệnh không phải mang theo nhiều giấy tờ khi khám ở các cơ sở khác nhau. Dữ liệu được mã hóa và chỉ những người được ủy quyền mới truy cập được, theo quy định về bảo mật thông tin y tế.",
           "Các chuyên gia lưu ý khám từ xa không thay thế cho khám trực tiếp trong những trường hợp cần thăm khám và xét nghiệm. Người dân nên cung cấp thông tin trung thực và làm theo hướng dẫn của bác sĩ. Đây là nội dung minh họa, không phải tư vấn y tế."
+        ]
+      }
+    ],
+    "nha-dat": [
+      {
+        "id": "nd-01",
+        "path": "/nha-dat/bai/nd-01",
+        "title": "Tìm chốn an cư: nhìn xa hơn diện tích một căn nhà",
+        "summary": "Kết nối giao thông, tiện ích và khoảng xanh là những góc nhìn trong câu chuyện lựa chọn nơi ở của bản demo.",
+        "section": "Thị trường",
+        "image": {
+          "src": "/images/real-estate/city.svg",
+          "alt": "Minh họa các tòa nhà bên tuyến đường và dải cây xanh đô thị"
+        },
+        "publishedAt": "2026-11-06T08:59:00+07:00",
+        "content": [
+          "Trong tình huống minh họa, một gia đình so sánh hai khu ở bằng lịch sinh hoạt mỗi ngày: đường đi làm, thời gian đưa trẻ đến trường và khoảng cách đến công viên. Bảng so sánh giúp họ mô tả nhu cầu trước khi xem từng căn nhà.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-02",
+        "path": "/nha-dat/bai/nd-02",
+        "title": "Mua căn hộ lần đầu: lập bảng chi phí trước khi quyết định",
+        "summary": "Không chỉ có giá mua, kế hoạch an cư còn cần tính đến chi phí hoàn thiện, quản lý và khoản dự phòng.",
+        "section": "Hỏi đáp",
+        "image": {
+          "src": "/images/real-estate/apartments.svg",
+          "alt": "Minh họa khu căn hộ với ban công và không gian chung"
+        },
+        "publishedAt": "2026-11-06T08:58:00+07:00",
+        "content": [
+          "Ví dụ học tập chia ngân sách thành các nhóm: khoản mua nhà, nội thất, chi phí sinh hoạt và tiền dự phòng. Không có giá bán, lãi suất hay lời mời giao dịch nào được đưa ra trong tình huống này.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-03",
+        "path": "/nha-dat/bai/nd-03",
+        "title": "Đọc thông tin quy hoạch: cần phân biệt bản đồ và lời giới thiệu",
+        "summary": "Một bản vẽ quảng bá chưa đủ để xác định thông tin quy hoạch của khu đất mà người mua đang tìm hiểu.",
+        "section": "Chính sách",
+        "image": {
+          "src": "/images/real-estate/planning.svg",
+          "alt": "Minh họa bản vẽ mặt bằng nhà ở và dụng cụ đo đạc"
+        },
+        "publishedAt": "2026-11-06T08:57:00+07:00",
+        "content": [
+          "Bài minh họa đặt hai tài liệu cạnh nhau để người đọc nhận ra sự khác biệt về đơn vị phát hành, ngày cập nhật và phạm vi thông tin. Khi có nhu cầu thực tế, người đọc cần đối chiếu tại cơ quan có thẩm quyền.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-04",
+        "path": "/nha-dat/bai/nd-04",
+        "title": "Khoảng xanh trong khu ở: từ bản vẽ đến trải nghiệm hằng ngày",
+        "summary": "Mô hình khu ở giả định đặt lối đi bộ, bóng mát và sân sinh hoạt ở trung tâm thiết kế.",
+        "section": "Dự án",
+        "image": {
+          "src": "/images/real-estate/home.svg",
+          "alt": "Minh họa ngôi nhà có sân vườn và ban công đón ánh sáng"
+        },
+        "publishedAt": "2026-11-06T08:56:00+07:00",
+        "content": [
+          "Đồ án minh họa một khu ở không có địa chỉ thương mại hay chủ đầu tư thật. Các ý tưởng được dùng để thảo luận cách bố trí đường đi, ghế nghỉ và khoảng cách giữa nhà ở với không gian công cộng.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-05",
+        "path": "/nha-dat/bai/nd-05",
+        "title": "Đi xem nhà thuê: ghi lại những gì ngoài mức giá",
+        "summary": "Ánh sáng, thông gió, tiếng ồn và đường đi là các tiêu chí để so sánh những lựa chọn thuê nhà.",
+        "section": "Thị trường",
+        "image": {
+          "src": "/images/real-estate/home.svg",
+          "alt": "Minh họa ngôi nhà có sân vườn và ban công đón ánh sáng"
+        },
+        "publishedAt": "2026-11-06T08:55:00+07:00",
+        "content": [
+          "Nhân vật giả định trong bài thử đi từ căn nhà đến nơi làm việc vào nhiều khung giờ. Họ ghi nhận hiện trạng phòng và các khoản chi được trao đổi, thay vì chỉ lưu mức thuê trên tin giới thiệu.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-06",
+        "path": "/nha-dat/bai/nd-06",
+        "title": "Đọc bản vẽ mặt bằng căn hộ từ đâu?",
+        "summary": "Bắt đầu từ cửa vào, hướng mở cửa và cách kết nối các phòng để hình dung một ngày sinh hoạt.",
+        "section": "Hỏi đáp",
+        "image": {
+          "src": "/images/real-estate/planning.svg",
+          "alt": "Minh họa bản vẽ mặt bằng nhà ở và dụng cụ đo đạc"
+        },
+        "publishedAt": "2026-11-06T08:54:00+07:00",
+        "content": [
+          "Với mặt bằng giả định, người đọc có thể đánh dấu lối di chuyển từ bếp đến bàn ăn và từ phòng ngủ đến ban công. Đây là bài tập đọc không gian, không phải bản vẽ thi công hay hồ sơ pháp lý.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-07",
+        "path": "/nha-dat/bai/nd-07",
+        "title": "Thông tin nhà ở xã hội: kiểm tra nguồn trước khi chia sẻ",
+        "summary": "Tình huống demo nhắc người đọc tìm thông báo chính thức thay vì chuyển tiếp thông tin chưa rõ nguồn.",
+        "section": "Chính sách",
+        "image": {
+          "src": "/images/real-estate/apartments.svg",
+          "alt": "Minh họa khu căn hộ với ban công và không gian chung"
+        },
+        "publishedAt": "2026-11-06T08:53:00+07:00",
+        "content": [
+          "Ví dụ không đưa ra điều kiện hưởng chính sách, thời hạn nộp hay danh sách dự án. Với hồ sơ thực tế, người đọc cần xem thông báo đang có hiệu lực của cơ quan phụ trách và đơn vị tiếp nhận.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-08",
+        "path": "/nha-dat/bai/nd-08",
+        "title": "Một khu căn hộ giả định ưu tiên đường đi bộ",
+        "summary": "Lối đi liên tục và điểm nghỉ có mái che giúp phác họa một không gian chung dễ tiếp cận.",
+        "section": "Dự án",
+        "image": {
+          "src": "/images/real-estate/apartments.svg",
+          "alt": "Minh họa khu căn hộ với ban công và không gian chung"
+        },
+        "publishedAt": "2026-11-06T08:52:00+07:00",
+        "content": [
+          "Mô hình học tập tách đường đi bộ khỏi vị trí xe ra vào và nối sân chơi với sảnh căn hộ. Bài viết chỉ giới thiệu ý tưởng thiết kế, không mô tả một dự án đang mở bán.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-09",
+        "path": "/nha-dat/bai/nd-09",
+        "title": "So sánh nơi ở bằng thời gian di chuyển",
+        "summary": "Khoảng cách trên bản đồ chỉ là bước đầu; trải nghiệm đi lại giúp bổ sung bức tranh sinh hoạt.",
+        "section": "Thị trường",
+        "image": {
+          "src": "/images/real-estate/city.svg",
+          "alt": "Minh họa các tòa nhà bên tuyến đường và dải cây xanh đô thị"
+        },
+        "publishedAt": "2026-11-06T08:51:00+07:00",
+        "content": [
+          "Bảng so sánh của hộ gia đình giả định có thêm cột thời gian di chuyển, phương tiện và khả năng tiếp cận dịch vụ. Không có số liệu thị trường hay dự báo giá nào được suy ra từ ví dụ.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-10",
+        "path": "/nha-dat/bai/nd-10",
+        "title": "Bàn giao căn hộ: chuẩn bị danh sách ghi nhận hiện trạng",
+        "summary": "Ghi chép theo từng phòng giúp buổi kiểm tra hiện trạng có trình tự và dễ đối chiếu hơn.",
+        "section": "Hỏi đáp",
+        "image": {
+          "src": "/images/real-estate/apartments.svg",
+          "alt": "Minh họa khu căn hộ với ban công và không gian chung"
+        },
+        "publishedAt": "2026-11-06T08:50:00+07:00",
+        "content": [
+          "Trong bài tập, người xem lần lượt ghi nhận bề mặt tường, cửa, thiết bị và tài liệu được cung cấp. Nếu phát sinh vấn đề thực tế, nội dung cần được đối chiếu với thỏa thuận và hướng dẫn chuyên môn phù hợp.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-11",
+        "path": "/nha-dat/bai/nd-11",
+        "title": "Phân biệt thông tin dự thảo và quy định đã ban hành",
+        "summary": "Ngày công bố, cơ quan ban hành và tình trạng hiệu lực là những chi tiết cần đọc trong tài liệu.",
+        "section": "Chính sách",
+        "image": {
+          "src": "/images/real-estate/planning.svg",
+          "alt": "Minh họa bản vẽ mặt bằng nhà ở và dụng cụ đo đạc"
+        },
+        "publishedAt": "2026-11-06T08:49:00+07:00",
+        "content": [
+          "Hai văn bản hư cấu được dùng trong ví dụ: một bản lấy ý kiến và một tài liệu hướng dẫn đã công bố. Bài không trích dẫn hay khẳng định hiệu lực của bất kỳ quy định nhà đất cụ thể nào.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-12",
+        "path": "/nha-dat/bai/nd-12",
+        "title": "Cải tạo khu ở cũ: lắng nghe nhu cầu của cư dân",
+        "summary": "Tình huống thiết kế tập trung vào chiếu sáng, sân chung và các lối tiếp cận trong khu dân cư.",
+        "section": "Dự án",
+        "image": {
+          "src": "/images/real-estate/city.svg",
+          "alt": "Minh họa các tòa nhà bên tuyến đường và dải cây xanh đô thị"
+        },
+        "publishedAt": "2026-11-06T08:48:00+07:00",
+        "content": [
+          "Nhóm thiết kế giả định thu thập mong muốn về chỗ nghỉ chân và lối đi thông thoáng trước khi phác thảo phương án. Ví dụ không liên quan đến quyết định cải tạo hay di dời tại địa phương cụ thể.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-13",
+        "path": "/nha-dat/bai/nd-13",
+        "title": "Nhà nhỏ và bài toán dành chỗ cho ánh sáng",
+        "summary": "Một không gian vừa đủ có thể được nhìn từ cách tổ chức sinh hoạt và khả năng thông gió.",
+        "section": "Thị trường",
+        "image": {
+          "src": "/images/real-estate/home.svg",
+          "alt": "Minh họa ngôi nhà có sân vườn và ban công đón ánh sáng"
+        },
+        "publishedAt": "2026-11-06T08:47:00+07:00",
+        "content": [
+          "Căn nhà trong hình chỉ là minh họa. Câu chuyện gợi mở việc xem xét vị trí đồ dùng, khoảng mở và nhu cầu riêng của từng người khi lập danh sách tiêu chí về nơi ở.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-14",
+        "path": "/nha-dat/bai/nd-14",
+        "title": "Thuê nhà chung: trao đổi trước về không gian và chi phí",
+        "summary": "Thống nhất cách dùng khu vực chung và ghi rõ các khoản chi giúp việc trao đổi dễ theo dõi.",
+        "section": "Hỏi đáp",
+        "image": {
+          "src": "/images/real-estate/home.svg",
+          "alt": "Minh họa ngôi nhà có sân vườn và ban công đón ánh sáng"
+        },
+        "publishedAt": "2026-11-06T08:46:00+07:00",
+        "content": [
+          "Nhóm bạn giả định lập một danh sách câu hỏi về giờ sinh hoạt, thiết bị dùng chung và cách ghi nhận thanh toán. Ví dụ không thay thế hợp đồng hoặc ý kiến tư vấn cho một giao dịch thật.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-15",
+        "path": "/nha-dat/bai/nd-15",
+        "title": "Hồ sơ đất đai: sắp xếp bản sao và ghi chú để dễ đối chiếu",
+        "summary": "Phân loại tài liệu theo nguồn và ngày nhận là cách tổ chức thông tin trong tình huống học tập.",
+        "section": "Chính sách",
+        "image": {
+          "src": "/images/real-estate/planning.svg",
+          "alt": "Minh họa bản vẽ mặt bằng nhà ở và dụng cụ đo đạc"
+        },
+        "publishedAt": "2026-11-06T08:45:00+07:00",
+        "content": [
+          "Bài demo không xác định bộ hồ sơ bắt buộc cho một thủ tục cụ thể. Người đọc có thể dùng ví dụ để hình dung cách lưu thông tin, sau đó tra cứu yêu cầu thực tế ở cơ quan tiếp nhận.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-16",
+        "path": "/nha-dat/bai/nd-16",
+        "title": "Thiết kế khu ở gắn với điểm dừng giao thông công cộng",
+        "summary": "Đồ án giả định kết nối sảnh nhà, vỉa hè và điểm dừng bằng một tuyến đi bộ ngắn, dễ nhận biết.",
+        "section": "Dự án",
+        "image": {
+          "src": "/images/real-estate/city.svg",
+          "alt": "Minh họa các tòa nhà bên tuyến đường và dải cây xanh đô thị"
+        },
+        "publishedAt": "2026-11-06T08:44:00+07:00",
+        "content": [
+          "Sơ đồ được xây dựng để thảo luận cách tiếp cận giao thông trong khu ở. Không có tuyến đường, mốc tiến độ, quyết định đầu tư hay thông tin quy hoạch thực tế được công bố trong bài.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-17",
+        "path": "/nha-dat/bai/nd-17",
+        "title": "Khi nhu cầu ở thay đổi theo từng giai đoạn cuộc sống",
+        "summary": "Nơi ở cho một người, gia đình có trẻ nhỏ hay người lớn tuổi có thể cần những tiêu chí khác nhau.",
+        "section": "Thị trường",
+        "image": {
+          "src": "/images/real-estate/apartments.svg",
+          "alt": "Minh họa khu căn hộ với ban công và không gian chung"
+        },
+        "publishedAt": "2026-11-06T08:43:00+07:00",
+        "content": [
+          "Ba nhân vật hư cấu cùng xem một căn hộ nhưng sắp xếp mức ưu tiên khác nhau. Câu chuyện nhấn mạnh việc mô tả nhu cầu cá nhân, không xếp hạng hay quảng bá một sản phẩm bất động sản.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-18",
+        "path": "/nha-dat/bai/nd-18",
+        "title": "Xem ảnh nhà trực tuyến: nên hỏi thêm điều gì?",
+        "summary": "Ảnh giúp hình dung ban đầu, còn hiện trạng và thông tin đầy đủ cần được kiểm tra qua trao đổi cụ thể.",
+        "section": "Hỏi đáp",
+        "image": {
+          "src": "/images/real-estate/home.svg",
+          "alt": "Minh họa ngôi nhà có sân vườn và ban công đón ánh sáng"
+        },
+        "publishedAt": "2026-11-06T08:42:00+07:00",
+        "content": [
+          "Tình huống học tập gợi ý ghi lại câu hỏi về thời điểm chụp, góc chụp và phần không gian chưa xuất hiện. Hình ảnh trên website này là minh họa tự tạo, không phải ảnh của một căn nhà có thật.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-19",
+        "path": "/nha-dat/bai/nd-19",
+        "title": "Tra cứu thủ tục nhà đất: lưu cả ngày cập nhật thông tin",
+        "summary": "Một đường dẫn đi kèm tên cơ quan và ngày tra cứu giúp người đọc quay lại kiểm chứng khi cần.",
+        "section": "Chính sách",
+        "image": {
+          "src": "/images/real-estate/planning.svg",
+          "alt": "Minh họa bản vẽ mặt bằng nhà ở và dụng cụ đo đạc"
+        },
+        "publishedAt": "2026-11-06T08:41:00+07:00",
+        "content": [
+          "Ví dụ dùng phiếu ghi chú trống, không đưa mức phí, thời hạn giải quyết hay điều kiện pháp lý. Thông tin thủ tục thật cần được xác nhận trên kênh chính thức vào thời điểm thực hiện.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      },
+      {
+        "id": "nd-20",
+        "path": "/nha-dat/bai/nd-20",
+        "title": "Sân chung đa thế hệ trong mô hình khu dân cư",
+        "summary": "Một khoảng sân có thể gợi mở nhiều cách sử dụng khi thiết kế quan tâm đến các nhóm cư dân.",
+        "section": "Dự án",
+        "image": {
+          "src": "/images/real-estate/apartments.svg",
+          "alt": "Minh họa khu căn hộ với ban công và không gian chung"
+        },
+        "publishedAt": "2026-11-06T08:40:00+07:00",
+        "content": [
+          "Phương án minh họa bố trí chỗ ngồi có bóng mát gần lối đi và khoảng sinh hoạt mở. Đây là ý tưởng trong đồ án, không phải tiện ích đã xây dựng hay cam kết của chủ đầu tư.",
+          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+        ]
+      }
+    ],
+    "suc-khoe": [
+      {
+        "id": "sk-01",
+        "path": "/suc-khoe/bai/sk-01",
+        "title": "Bữa cơm gia đình: dành thời gian cho những điều giản dị",
+        "summary": "Từ việc cùng lên thực đơn đến dọn bàn ăn, một gia đình giả định tìm lại khoảng thời gian trò chuyện trong ngày.",
+        "section": "Dinh dưỡng",
+        "publishedAt": "2026-11-09T08:30:00+07:00",
+        "image": {
+          "src": "/images/health/nutrition.svg",
+          "alt": "Tranh minh họa bàn ăn với rau củ và sổ ghi chép"
+        },
+        "content": [
+          "Trong câu chuyện minh họa này, các thành viên cùng viết ra những món mình thích và chia nhau việc chuẩn bị. Cuốn sổ trên bàn bếp lưu lại sở thích, lịch sinh hoạt và những nguyên liệu còn sẵn trong nhà.",
+          "Bữa ăn được kể như một sinh hoạt gia đình, không phải thực đơn có tác dụng chữa bệnh. Bài demo không đưa ra khẩu phần, chế độ ăn riêng hay lời khuyên dinh dưỡng cho tình trạng sức khỏe cụ thể."
+        ]
+      },
+      {
+        "id": "sk-02",
+        "path": "/suc-khoe/bai/sk-02",
+        "title": "Một cuốn sổ nhỏ lưu những câu hỏi của cha mẹ",
+        "summary": "Những băn khoăn về sinh hoạt của con được ghi lại để cuộc trao đổi trong buổi hẹn trở nên rõ ràng hơn.",
+        "section": "Mẹ & Bé",
+        "publishedAt": "2026-11-09T08:00:00+07:00",
+        "image": {
+          "src": "/images/health/family.svg",
+          "alt": "Tranh minh họa người lớn và em bé cùng đọc sách"
+        },
+        "content": [
+          "Gia đình trong tình huống giả định dành một trang sổ cho lịch hẹn và một trang cho những điều muốn hỏi. Mỗi người ghi bằng lời của mình, để không bỏ quên câu hỏi khi trò chuyện với nhân viên y tế.",
+          "Đây là mô tả cách sắp xếp thông tin trong bản demo. Không có biểu đồ phát triển, đánh giá triệu chứng hay hướng dẫn dùng thuốc cho trẻ trong bài viết."
+        ]
+      },
+      {
+        "id": "sk-03",
+        "path": "/suc-khoe/bai/sk-03",
+        "title": "Một cuộc trò chuyện bắt đầu từ sự tôn trọng",
+        "summary": "Góc nhìn minh họa về lắng nghe, quyền riêng tư và cách đặt câu hỏi khi trao đổi chủ đề sức khỏe giới tính.",
+        "section": "Giới tính",
+        "publishedAt": "2026-11-09T07:30:00+07:00",
+        "image": {
+          "src": "/images/health/conversation.svg",
+          "alt": "Tranh minh họa hai người trò chuyện trong không gian riêng tư"
+        },
+        "content": [
+          "Hai nhân vật giả định thống nhất dành thời gian cho một cuộc trò chuyện riêng. Họ hỏi xem người kia có sẵn sàng chia sẻ, thay vì tự suy đoán hoặc kể lại câu chuyện cho người khác.",
+          "Nội dung minh họa tập trung vào cách giao tiếp tôn trọng. Bài viết không đánh giá tình trạng sinh sản, đưa ra chẩn đoán hoặc mô tả một cuộc tư vấn chuyên môn có thật."
+        ]
+      },
+      {
+        "id": "sk-04",
+        "path": "/suc-khoe/bai/sk-04",
+        "title": "Trước một buổi hẹn: sắp xếp thông tin cần trao đổi",
+        "summary": "Một tình huống phòng mạch giả định với giấy hẹn, danh sách câu hỏi và những ghi chép cá nhân.",
+        "section": "Phòng mạch",
+        "publishedAt": "2026-11-08T16:00:00+07:00",
+        "image": {
+          "src": "/images/health/clinic.svg",
+          "alt": "Tranh minh họa sổ hẹn và góc tiếp đón phòng khám"
+        },
+        "content": [
+          "Nhân vật trong bài đặt giấy hẹn và những tài liệu sẵn có vào cùng một túi hồ sơ. Trên tờ giấy riêng là các câu hỏi muốn được giải thích trong cuộc hẹn, được viết bằng ngôn ngữ dễ hiểu với chính mình.",
+          "Phòng khám và nhân vật đều là minh họa. Bài viết không giới thiệu dịch vụ, cam kết kết quả khám hay đưa ra quy trình áp dụng cho mọi cơ sở y tế."
+        ]
+      },
+      {
+        "id": "sk-05",
+        "path": "/suc-khoe/bai/sk-05",
+        "title": "Đọc một tin sức khỏe: nhìn lại nguồn trước khi chia sẻ",
+        "summary": "Góc đọc tin trong bản demo đặt cạnh nhau tên nguồn, ngày đăng và ngữ cảnh của một thông tin.",
+        "section": "Biết để khỏe",
+        "publishedAt": "2026-11-08T14:30:00+07:00",
+        "image": {
+          "src": "/images/health/balance.svg",
+          "alt": "Tranh minh họa góc nghỉ với cây xanh và ánh sáng tự nhiên"
+        },
+        "content": [
+          "Trong bài tập minh họa, một nhóm bạn nhận được ảnh chụp tiêu đề nhưng không có đường dẫn. Họ tìm lại nơi xuất bản và đọc nội dung đầy đủ trước khi quyết định có chuyển tiếp hay không.",
+          "Không có phát hiện y khoa hay số liệu điều trị được khẳng định trong tình huống này. Mục đích của câu chuyện là làm rõ sự khác nhau giữa một tiêu đề, một nội dung quảng cáo và một bản tin có nguồn."
+        ]
+      },
+      {
+        "id": "sk-06",
+        "path": "/suc-khoe/bai/sk-06",
+        "title": "Góc bếp gọn hơn từ một danh sách mua sắm",
+        "summary": "Một tuần sinh hoạt được kể qua việc xem lại nguyên liệu, ghi nhu cầu và thống nhất việc đi chợ.",
+        "section": "Dinh dưỡng",
+        "publishedAt": "2026-11-08T10:00:00+07:00",
+        "image": {
+          "src": "/images/health/nutrition.svg",
+          "alt": "Tranh minh họa bàn ăn với rau củ và sổ ghi chép"
+        },
+        "content": [
+          "Các nhân vật giả định chia danh sách thành những thứ đang có và những thứ dự định mua. Mỗi người bổ sung nhu cầu cho bữa ăn chung, rồi xem lại lịch để tránh chuẩn bị quá nhiều.",
+          "Danh sách trong câu chuyện là công cụ sắp xếp sinh hoạt. Nó không phải chế độ ăn được thiết kế cho bệnh lý, độ tuổi hay nhu cầu dinh dưỡng của một người cụ thể."
+        ]
+      },
+      {
+        "id": "sk-07",
+        "path": "/suc-khoe/bai/sk-07",
+        "title": "Cùng con kể lại một ngày bằng những bức tranh",
+        "summary": "Một buổi tối gia đình trong bản demo dành chỗ cho những câu chuyện nhỏ qua màu sắc và nét vẽ.",
+        "section": "Mẹ & Bé",
+        "publishedAt": "2026-11-08T09:00:00+07:00",
+        "image": {
+          "src": "/images/health/family.svg",
+          "alt": "Tranh minh họa người lớn và em bé cùng đọc sách"
+        },
+        "content": [
+          "Em bé trong câu chuyện chọn vẽ chiếc bàn ăn, còn người lớn vẽ góc đọc sách. Mỗi bức tranh trở thành một lời mời kể chuyện, không có chấm điểm hay so sánh với bạn khác.",
+          "Hoạt động này được viết như một cảnh sinh hoạt gia đình giả định. Bản demo không dùng tranh vẽ để đánh giá tâm lý, khả năng phát triển hoặc tình trạng sức khỏe của trẻ."
+        ]
+      },
+      {
+        "id": "sk-08",
+        "path": "/suc-khoe/bai/sk-08",
+        "title": "Không gian riêng tư trong những câu chuyện cá nhân",
+        "summary": "Một tình huống minh họa về việc hỏi ý kiến trước khi chia sẻ thông tin nhạy cảm của người khác.",
+        "section": "Giới tính",
+        "publishedAt": "2026-11-07T16:30:00+07:00",
+        "image": {
+          "src": "/images/health/conversation.svg",
+          "alt": "Tranh minh họa hai người trò chuyện trong không gian riêng tư"
+        },
+        "content": [
+          "Nhóm bạn trong bài cân nhắc trước khi đưa một cuộc trò chuyện riêng lên nhóm chung. Họ thống nhất rằng sự thuận tiện của người kể không thay thế cho ý kiến của người có thông tin được nhắc tới.",
+          "Bài viết không sử dụng hồ sơ, hình ảnh hay trải nghiệm sức khỏe của người thật. Các nhân vật được tạo cho giao diện đọc tin của đồ án."
+        ]
+      },
+      {
+        "id": "sk-09",
+        "path": "/suc-khoe/bai/sk-09",
+        "title": "Ghi lại điều chưa rõ sau một cuộc trao đổi",
+        "summary": "Cuốn sổ hẹn trong câu chuyện giả định có thêm một cột dành cho những từ ngữ người đọc muốn được giải thích.",
+        "section": "Phòng mạch",
+        "publishedAt": "2026-11-07T14:00:00+07:00",
+        "image": {
+          "src": "/images/health/clinic.svg",
+          "alt": "Tranh minh họa sổ hẹn và góc tiếp đón phòng khám"
+        },
+        "content": [
+          "Nhân vật ghi lại những từ chưa hiểu bằng đúng cách mình nghe được, rồi để trống phần diễn giải. Thay vì tự điền một kết luận, họ giữ chúng như câu hỏi cần làm rõ trong lần trao đổi tiếp theo.",
+          "Tình huống không kèm lời dặn điều trị hay hướng dẫn thay đổi đơn thuốc. Tất cả tài liệu xuất hiện trong tranh và câu chuyện đều là dữ liệu minh họa."
+        ]
+      },
+      {
+        "id": "sk-10",
+        "path": "/suc-khoe/bai/sk-10",
+        "title": "Một khoảng nghỉ giữa ngày làm việc",
+        "summary": "Góc sinh hoạt giả định với cửa sổ, cây xanh và vài phút tạm rời lịch công việc dày đặc.",
+        "section": "Biết để khỏe",
+        "publishedAt": "2026-11-07T10:30:00+07:00",
+        "image": {
+          "src": "/images/health/balance.svg",
+          "alt": "Tranh minh họa góc nghỉ với cây xanh và ánh sáng tự nhiên"
+        },
+        "content": [
+          "Trong câu chuyện, một nhóm đồng nghiệp để trống một khoảng thời gian giữa các cuộc họp. Người đọc sách, người ngồi bên cửa sổ; không ai cần biến khoảng nghỉ thành một nhiệm vụ phải hoàn thành.",
+          "Đây là một cảnh sinh hoạt tự biên soạn. Bài demo không khẳng định thời lượng nghỉ có tác dụng phòng hoặc điều trị một vấn đề sức khỏe."
+        ]
+      },
+      {
+        "id": "sk-11",
+        "path": "/suc-khoe/bai/sk-11",
+        "title": "Đằng sau một tấm nhãn thực phẩm",
+        "summary": "Bài tập đọc nhãn bao bì giả định giúp phân biệt thông tin sản phẩm với câu chữ quảng cáo.",
+        "section": "Dinh dưỡng",
+        "publishedAt": "2026-11-07T08:00:00+07:00",
+        "image": {
+          "src": "/images/health/nutrition.svg",
+          "alt": "Tranh minh họa bàn ăn với rau củ và sổ ghi chép"
+        },
+        "content": [
+          "Một nhóm học tập tự vẽ bao bì không có thương hiệu rồi chia các dòng chữ thành tên sản phẩm, thành phần và thông điệp giới thiệu. Họ nhận ra mỗi phần cung cấp một loại thông tin khác nhau.",
+          "Bao bì không đại diện cho hàng hóa thật và không có số liệu dinh dưỡng. Nội dung không xếp hạng thực phẩm hay khẳng định công dụng đối với sức khỏe."
+        ]
+      },
+      {
+        "id": "sk-12",
+        "path": "/suc-khoe/bai/sk-12",
+        "title": "Chia sẻ việc nhà khi gia đình có thêm thành viên",
+        "summary": "Một lịch sinh hoạt minh họa dành chỗ cho người chăm sóc được nói về thời gian và nhu cầu của mình.",
+        "section": "Mẹ & Bé",
+        "publishedAt": "2026-11-06T17:00:00+07:00",
+        "image": {
+          "src": "/images/health/family.svg",
+          "alt": "Tranh minh họa người lớn và em bé cùng đọc sách"
+        },
+        "content": [
+          "Gia đình giả định ghi việc nhà lên các tấm thẻ rồi cùng bàn xem ai có thể đảm nhận. Những việc nhỏ như chuẩn bị đồ dùng và dọn góc đọc sách được nhìn nhận như phần đóng góp cho sinh hoạt chung.",
+          "Lịch minh họa không đưa ra thời gian biểu chăm sóc trẻ hoặc hướng dẫn cho giai đoạn sau sinh. Mỗi gia đình thật có hoàn cảnh và nhu cầu khác nhau."
+        ]
+      },
+      {
+        "id": "sk-13",
+        "path": "/suc-khoe/bai/sk-13",
+        "title": "Đặt câu hỏi mà không gán nhãn người đối diện",
+        "summary": "Một tình huống trò chuyện về cơ thể và sự khác biệt được kể bằng ngôn ngữ tôn trọng.",
+        "section": "Giới tính",
+        "publishedAt": "2026-11-06T15:00:00+07:00",
+        "image": {
+          "src": "/images/health/conversation.svg",
+          "alt": "Tranh minh họa hai người trò chuyện trong không gian riêng tư"
+        },
+        "content": [
+          "Trong buổi trao đổi giả định, các nhân vật thử viết lại câu hỏi sao cho không chứa kết luận sẵn về người khác. Người được hỏi có thể lựa chọn trả lời, để dịp khác hoặc giữ riêng câu chuyện của mình.",
+          "Nội dung mô phỏng một cách giao tiếp, không phải lời khuyên tâm lý cá nhân hay tiêu chí đánh giá cơ thể. Không có phát ngôn của bác sĩ hoặc chuyên gia được dựng lên trong bài."
+        ]
+      },
+      {
+        "id": "sk-14",
+        "path": "/suc-khoe/bai/sk-14",
+        "title": "Một tờ giấy hẹn dễ tìm trong túi hồ sơ",
+        "summary": "Câu chuyện nhỏ về việc sắp xếp lịch hẹn và tài liệu cá nhân trong bản demo phòng mạch.",
+        "section": "Phòng mạch",
+        "publishedAt": "2026-11-06T11:00:00+07:00",
+        "image": {
+          "src": "/images/health/clinic.svg",
+          "alt": "Tranh minh họa sổ hẹn và góc tiếp đón phòng khám"
+        },
+        "content": [
+          "Nhân vật chia túi hồ sơ thành phần lịch hẹn và phần giấy tờ đã nhận. Tên, số liên hệ và thông tin cá nhân trong bản phác thảo đều để trống để tranh không chứa dữ liệu của người thật.",
+          "Bài viết chỉ mô tả một cách tổ chức vật dụng. Không có yêu cầu thủ tục, mức phí hoặc thông tin đặt khám tại một cơ sở y tế cụ thể."
+        ]
+      },
+      {
+        "id": "sk-15",
+        "path": "/suc-khoe/bai/sk-15",
+        "title": "Ảnh chụp màn hình chưa kể hết một câu chuyện",
+        "summary": "Một bài tập đọc tin minh họa đặt lại câu hỏi về phần nội dung đã bị cắt khỏi bức ảnh.",
+        "section": "Biết để khỏe",
+        "publishedAt": "2026-11-06T09:00:00+07:00",
+        "image": {
+          "src": "/images/health/balance.svg",
+          "alt": "Tranh minh họa góc nghỉ với cây xanh và ánh sáng tự nhiên"
+        },
+        "content": [
+          "Tấm ảnh được dùng trong bài tập chỉ còn tiêu đề và một dòng chữ. Nhóm đọc tin đánh dấu những điều chưa biết: thời điểm xuất bản, nguồn ban đầu và phần giải thích ở bên dưới.",
+          "Câu chuyện không kiểm chứng một tin y khoa cụ thể và không tạo ra kết luận chuyên môn. Nó minh họa lý do một đoạn trích ngắn có thể chưa đủ ngữ cảnh để chia sẻ."
+        ]
+      },
+      {
+        "id": "sk-16",
+        "path": "/suc-khoe/bai/sk-16",
+        "title": "Cùng chuẩn bị một bữa ăn, mỗi người một phần việc",
+        "summary": "Bàn bếp của gia đình giả định trở thành nơi chia sẻ sở thích và trách nhiệm trong sinh hoạt.",
+        "section": "Dinh dưỡng",
+        "publishedAt": "2026-11-05T16:00:00+07:00",
+        "image": {
+          "src": "/images/health/nutrition.svg",
+          "alt": "Tranh minh họa bàn ăn với rau củ và sổ ghi chép"
+        },
+        "content": [
+          "Người lên danh sách, người chuẩn bị bàn và người dọn sau bữa ăn cùng tham gia vào câu chuyện. Gia đình thử phân chia lại công việc để một người không phải đảm nhận toàn bộ.",
+          "Bản demo kể về sự phối hợp trong sinh hoạt, không hướng dẫn chế biến hay bảo quản thực phẩm theo tiêu chuẩn y tế. Tranh không quảng bá sản phẩm hoặc thực phẩm bổ sung."
+        ]
+      },
+      {
+        "id": "sk-17",
+        "path": "/suc-khoe/bai/sk-17",
+        "title": "Góc đọc sách có cả tiếng nói của con",
+        "summary": "Một gia đình minh họa cùng chọn sách và dành chỗ cho những câu hỏi ngây ngô trong giờ đọc.",
+        "section": "Mẹ & Bé",
+        "publishedAt": "2026-11-05T14:00:00+07:00",
+        "image": {
+          "src": "/images/health/family.svg",
+          "alt": "Tranh minh họa người lớn và em bé cùng đọc sách"
+        },
+        "content": [
+          "Em bé trong bài chọn cuốn có bức tranh mình thích rồi kể một câu chuyện khác với dòng chữ. Người lớn lắng nghe và cùng đặt tên cho các nhân vật do con tưởng tượng ra.",
+          "Đây là cảnh sinh hoạt sáng tác cho đồ án. Bài không đặt mốc phát triển, đo khả năng đọc hoặc hứa hẹn tác dụng đối với sức khỏe trẻ em."
+        ]
+      },
+      {
+        "id": "sk-18",
+        "path": "/suc-khoe/bai/sk-18",
+        "title": "Khi một câu hỏi được giữ lại cho cuộc trao đổi riêng",
+        "summary": "Một nhân vật giả định chọn cách ghi câu hỏi thay vì chia sẻ điều khó nói trước đám đông.",
+        "section": "Giới tính",
+        "publishedAt": "2026-11-05T11:00:00+07:00",
+        "image": {
+          "src": "/images/health/conversation.svg",
+          "alt": "Tranh minh họa hai người trò chuyện trong không gian riêng tư"
+        },
+        "content": [
+          "Nhân vật có một câu hỏi cá nhân nhưng chưa muốn kể trong nhóm. Việc ghi lại giúp họ tự chọn thời điểm và người mình muốn trao đổi, thay vì bị thúc ép phải nói ngay.",
+          "Bài viết giữ chủ đề ở mức giao tiếp và quyền riêng tư. Không có chẩn đoán, nội dung điều trị hay lời kể được gán cho một bệnh nhân thật."
+        ]
+      },
+      {
+        "id": "sk-19",
+        "path": "/suc-khoe/bai/sk-19",
+        "title": "Góc tiếp đón được kể qua một sơ đồ minh họa",
+        "summary": "Bản vẽ giả định về nơi nhận thông tin, chỗ ngồi và bảng hướng dẫn trong một không gian phòng mạch.",
+        "section": "Phòng mạch",
+        "publishedAt": "2026-11-05T09:00:00+07:00",
+        "image": {
+          "src": "/images/health/clinic.svg",
+          "alt": "Tranh minh họa sổ hẹn và góc tiếp đón phòng khám"
+        },
+        "content": [
+          "Bản phác thảo của nhóm thiết kế đặt quầy tiếp đón cạnh bảng hướng dẫn và một hàng ghế. Các vị trí chỉ giúp kể câu chuyện về trải nghiệm tìm đường trong một không gian giả định.",
+          "Không có địa chỉ, số điện thoại hoặc dịch vụ khám thật gắn với sơ đồ. Bài demo không phải hướng dẫn vận hành hay thiết kế cơ sở khám chữa bệnh."
+        ]
+      },
+      {
+        "id": "sk-20",
+        "path": "/suc-khoe/bai/sk-20",
+        "title": "Tách nội dung quảng cáo khỏi câu chuyện sức khỏe",
+        "summary": "Một trang đọc tin giả định dành nhãn rõ ràng cho nội dung giới thiệu sản phẩm và nội dung biên tập.",
+        "section": "Biết để khỏe",
+        "publishedAt": "2026-11-04T16:00:00+07:00",
+        "image": {
+          "src": "/images/health/balance.svg",
+          "alt": "Tranh minh họa góc nghỉ với cây xanh và ánh sáng tự nhiên"
+        },
+        "content": [
+          "Trong bài tập thiết kế trang tin, nhóm đặt nhãn cho một khối quảng cáo giả định rồi so sánh với khối bài viết. Các dòng chữ được sáng tác để xem người đọc có nhận ra mục đích của từng vùng hay không.",
+          "Không có sản phẩm, công dụng điều trị hay lời chứng thực nào được giới thiệu. Toàn bộ ví dụ nhằm thể hiện cách trình bày nội dung minh bạch trong giao diện của đồ án."
+        ]
+      }
+    ],
+    "gia-that": [
+      {
+        "id": "gt-01",
+        "path": "/gia-that/bai/gt-01",
+        "title": "Một email thúc giục hành động: dừng lại để đọc kỹ",
+        "summary": "Trong tình huống giả định, người nhận chưa mở đường dẫn mà ghi lại những điểm cần đối chiếu trong thư.",
+        "section": "Chống tin giả, tin lừa đảo",
+        "publishedAt": "2026-11-10T09:00:00+07:00",
+        "image": {
+          "src": "/images/fact-check/email.svg",
+          "alt": "Tranh minh họa phong thư, đường dẫn và kính lúp trên bàn"
+        },
+        "content": [
+          "Một hộp thư giả lập nhận lời nhắc phải cập nhật thông tin ngay trong ngày. Người nhận đọc cả tên hiển thị, địa chỉ gửi và phần yêu cầu, rồi đánh dấu chỗ chưa hiểu thay vì làm theo vì bị thúc giục.",
+          "Bài tập không xác nhận email cụ thể nào là lừa đảo. Nhân vật chọn mở kênh liên hệ đã biết từ trước để hỏi lại, không dùng số điện thoại hoặc đường dẫn được cung cấp trong chính thư đang nghi vấn."
+        ]
+      },
+      {
+        "id": "gt-02",
+        "path": "/gia-that/bai/gt-02",
+        "title": "Ảnh chụp màn hình có kể đủ câu chuyện?",
+        "summary": "Một lớp học hư cấu thử đọc cùng một đoạn thông tin ở dạng ảnh cắt và dạng đầy đủ để nhận ra phần ngữ cảnh bị thiếu.",
+        "section": "Tin giả",
+        "publishedAt": "2026-11-10T08:30:00+07:00",
+        "image": {
+          "src": "/images/fact-check/context.svg",
+          "alt": "Tranh minh họa hai khung hình và dòng thời gian để đối chiếu ngữ cảnh"
+        },
+        "content": [
+          "Giáo viên trong câu chuyện tự viết một thông báo giả định, sau đó chỉ cho lớp xem phần giữa. Khi mở toàn bộ trang, học sinh thấy còn điều kiện áp dụng và thời điểm mà bức ảnh nhỏ không thể hiện.",
+          "Việc thiếu ngữ cảnh chưa tự chứng minh ảnh bị làm giả. Cả lớp ghi câu hỏi về bản gốc, thời gian và phần bị cắt; khi chưa có tài liệu để đối chiếu, bài tập giữ trạng thái chưa đủ thông tin."
+        ]
+      },
+      {
+        "id": "gt-03",
+        "path": "/gia-that/bai/gt-03",
+        "title": "Đọc địa chỉ website trước khi điền biểu mẫu",
+        "summary": "Bản demo đặt một trang mô phỏng cạnh cuốn sổ địa chỉ để thực hành việc tìm đúng điểm đến.",
+        "section": "Chống tin giả, tin lừa đảo",
+        "publishedAt": "2026-11-10T08:00:00+07:00",
+        "image": {
+          "src": "/images/fact-check/website.svg",
+          "alt": "Tranh minh họa cửa sổ trình duyệt và sổ ghi địa chỉ"
+        },
+        "content": [
+          "Nhân vật trong tình huống giả định gặp một biểu mẫu được chuyển tiếp qua tin nhắn. Trang có hình thức quen mắt nhưng người đọc chưa có thông tin về người vận hành hoặc mục đích thu thập dữ liệu.",
+          "Nhân vật không điền thông tin cá nhân và tìm địa chỉ từ nguồn liên hệ độc lập đã biết. Giao diện đẹp hoặc biểu tượng ổ khóa không được dùng làm bằng chứng rằng nội dung hay người vận hành đáng tin cậy."
+        ]
+      },
+      {
+        "id": "gt-04",
+        "path": "/gia-that/bai/gt-04",
+        "title": "Một tiêu đề nhiều cảm xúc, một lần đọc trọn bài",
+        "summary": "Tình huống đọc tin minh họa gợi ý tách điều tiêu đề nói với dữ kiện thật sự được trình bày trong phần nội dung.",
+        "section": "Tin giả",
+        "publishedAt": "2026-11-10T07:30:00+07:00",
+        "image": {
+          "src": "/images/fact-check/reading.svg",
+          "alt": "Tranh minh họa các trang tài liệu, ghi chú và dấu hỏi"
+        },
+        "content": [
+          "Nhóm đọc trong câu chuyện hư cấu nhận một tiêu đề do người hướng dẫn tự đặt. Mỗi người viết lại điều mình hiểu trước khi đọc đoạn văn đầy đủ, rồi đối chiếu xem ý nào thực sự có trong văn bản.",
+          "Bài tập không gắn với tờ báo hoặc sự kiện có thật. Tiêu đề gây cảm xúc không đủ để kết luận một bài là sai; người đọc cần tìm dữ kiện, nguồn và giới hạn của thông tin trước khi chia sẻ nhận định."
+        ]
+      },
+      {
+        "id": "gt-05",
+        "path": "/gia-that/bai/gt-05",
+        "title": "Lời mời nhận quà trong nhóm chat giả định",
+        "summary": "Một yêu cầu cung cấp dữ liệu để nhận quà được dùng làm bài tập đặt câu hỏi, không mô tả chương trình có thật.",
+        "section": "Chống tin giả, tin lừa đảo",
+        "publishedAt": "2026-11-09T16:00:00+07:00",
+        "image": {
+          "src": "/images/fact-check/email.svg",
+          "alt": "Tranh minh họa phong thư, đường dẫn và kính lúp trên bàn"
+        },
+        "content": [
+          "Trong nhóm chat hư cấu, một tài khoản gửi lời mời nhận quà nhưng không nêu rõ đơn vị tổ chức hoặc điều kiện. Người đọc lưu câu hỏi về người gửi và mục đích sử dụng thông tin thay vì chuyển tiếp ngay.",
+          "Nhân vật không gửi giấy tờ hoặc mã xác thực vào biểu mẫu. Câu chuyện chỉ là minh họa cách thận trọng với yêu cầu chưa rõ nguồn, không cáo buộc cá nhân hay chương trình khuyến mại cụ thể."
+        ]
+      },
+      {
+        "id": "gt-06",
+        "path": "/gia-that/bai/gt-06",
+        "title": "Bức ảnh cũ trong một lời kể mới",
+        "summary": "Bài tập dùng tranh tự tạo ở hai mốc thời gian để thảo luận vì sao cần tìm ngày và bối cảnh của hình ảnh.",
+        "section": "Tin giả",
+        "publishedAt": "2026-11-09T15:30:00+07:00",
+        "image": {
+          "src": "/images/fact-check/context.svg",
+          "alt": "Tranh minh họa hai khung hình và dòng thời gian để đối chiếu ngữ cảnh"
+        },
+        "content": [
+          "Người hướng dẫn đặt cùng một tranh minh họa cạnh hai chú thích giả định khác ngày. Người học thử tìm những chi tiết mà hình ảnh có thể cho biết và những điều chỉ xuất hiện trong lời kể đi kèm.",
+          "Không có sự kiện thật được xác minh trong bài này. Ngày đăng lại và ngày tạo ảnh có thể khác nhau; khi không tìm được bản gốc, nhóm ghi rõ chưa xác định bối cảnh thay vì tự chọn một lời giải thích."
+        ]
+      },
+      {
+        "id": "gt-07",
+        "path": "/gia-that/bai/gt-07",
+        "title": "Mã QR trên tờ rơi: biết điểm đến trước khi tiếp tục",
+        "summary": "Một tờ rơi không có thật giúp minh họa cách xem đường dẫn thay vì mặc định mã QR là dấu hiệu bảo đảm.",
+        "section": "Chống tin giả, tin lừa đảo",
+        "publishedAt": "2026-11-09T15:00:00+07:00",
+        "image": {
+          "src": "/images/fact-check/website.svg",
+          "alt": "Tranh minh họa cửa sổ trình duyệt và sổ ghi địa chỉ"
+        },
+        "content": [
+          "Tờ rơi do nhóm học tự thiết kế chứa ô minh họa mã QR, không có mã quét hoạt động. Nhóm bàn về việc xem địa chỉ đích và mục đích của trang trước khi nhập dữ liệu hoặc chấp nhận một yêu cầu.",
+          "Mã QR chỉ là cách chuyển thông tin, không tự chứng minh ai đứng sau trang đích. Bài demo không hướng người đọc tới một website thu thập dữ liệu và không kết luận về tờ rơi của tổ chức có thật."
+        ]
+      },
+      {
+        "id": "gt-08",
+        "path": "/gia-that/bai/gt-08",
+        "title": "Nhiều nơi đăng lại có phải nhiều nguồn độc lập?",
+        "summary": "Sơ đồ đọc tin minh họa theo dấu một đoạn văn hư cấu được chia sẻ qua nhiều trang.",
+        "section": "Tin giả",
+        "publishedAt": "2026-11-09T14:30:00+07:00",
+        "image": {
+          "src": "/images/fact-check/reading.svg",
+          "alt": "Tranh minh họa các trang tài liệu, ghi chú và dấu hỏi"
+        },
+        "content": [
+          "Một đoạn văn do nhóm tự viết xuất hiện ở ba thẻ giấy tượng trưng cho ba lần chia sẻ. Khi lần ngược các mũi tên, người học nhận ra cả ba thẻ đều dựa vào cùng một nội dung ban đầu.",
+          "Số lần xuất hiện không thay thế bằng chứng về độ chính xác. Nhóm phân biệt nguồn tự thu thập thông tin với bản đăng lại, đồng thời để trống kết luận khi chưa tìm được tài liệu hỗ trợ độc lập."
+        ]
+      },
+      {
+        "id": "gt-09",
+        "path": "/gia-that/bai/gt-09",
+        "title": "Tin nhắn nhờ giúp gấp: xác nhận qua một kênh khác",
+        "summary": "Câu chuyện hoàn toàn giả định đặt ra tình huống một tài khoản quen gửi yêu cầu bất thường.",
+        "section": "Chống tin giả, tin lừa đảo",
+        "publishedAt": "2026-11-09T14:00:00+07:00",
+        "image": {
+          "src": "/images/fact-check/email.svg",
+          "alt": "Tranh minh họa phong thư, đường dẫn và kính lúp trên bàn"
+        },
+        "content": [
+          "Nhân vật nhận tin nhắn nhờ thực hiện việc gấp từ một tài khoản quen. Thay vì dựa vào ảnh đại diện và cách xưng hô, nhân vật liên hệ lại bằng kênh đã sử dụng trước đó để hỏi rõ yêu cầu.",
+          "Không có tài khoản thật, giao dịch thật hoặc kết luận chiếm đoạt nào trong bài. Mục đích minh họa là tạo khoảng dừng trước một yêu cầu bất thường và tránh chia sẻ mã xác thực qua cuộc trò chuyện chưa được xác nhận."
+        ]
+      },
+      {
+        "id": "gt-10",
+        "path": "/gia-that/bai/gt-10",
+        "title": "Hình ảnh AI: ghi rõ cách tạo và điều chưa biết",
+        "summary": "Một buổi thảo luận hư cấu tách câu hỏi về nguồn gốc hình ảnh khỏi suy đoán chỉ dựa trên vài chi tiết thị giác.",
+        "section": "Tin giả",
+        "publishedAt": "2026-11-09T13:30:00+07:00",
+        "image": {
+          "src": "/images/fact-check/context.svg",
+          "alt": "Tranh minh họa hai khung hình và dòng thời gian để đối chiếu ngữ cảnh"
+        },
+        "content": [
+          "Người học thảo luận cách ghi nhãn cho một hình minh họa tổng hợp trong tài liệu giả định. Họ đề xuất lưu thông tin người cung cấp, cách tạo được công bố và mục đích sử dụng thay vì trình bày hình như ảnh hiện trường.",
+          "Bài viết không cung cấp công cụ phát hiện AI và không kết luận nguồn gốc một ảnh thật. Chi tiết trông lạ chỉ tạo câu hỏi để tìm hiểu thêm; tranh SVG trên trang này được tự vẽ bằng mã cho đồ án."
+        ]
+      },
+      {
+        "id": "gt-11",
+        "path": "/gia-that/bai/gt-11",
+        "title": "Biểu mẫu xin quá nhiều thông tin trong bài tập mô phỏng",
+        "summary": "Một form chỉ tồn tại trong câu chuyện đặt ra câu hỏi: dữ liệu được xin có phù hợp với mục đích đã nêu?",
+        "section": "Chống tin giả, tin lừa đảo",
+        "publishedAt": "2026-11-08T16:00:00+07:00",
+        "image": {
+          "src": "/images/fact-check/website.svg",
+          "alt": "Tranh minh họa cửa sổ trình duyệt và sổ ghi địa chỉ"
+        },
+        "content": [
+          "Nhóm thiết kế một biểu mẫu trên giấy cho hoạt động đọc sách hư cấu. Các ô hỏi được rà lại để nhận ra thông tin nào phục vụ hoạt động, ô nào chưa có lý do rõ ràng và ai có thể xem dữ liệu.",
+          "Không có biểu mẫu thu thập dữ liệu hoạt động trên trang demo. Khi chưa rõ người nhận và cách sử dụng thông tin, nhân vật dừng điền và hỏi qua kênh độc lập; bài không đánh giá một dịch vụ có thật."
+        ]
+      },
+      {
+        "id": "gt-12",
+        "path": "/gia-that/bai/gt-12",
+        "title": "Con số thiếu đơn vị trong một biểu đồ giả định",
+        "summary": "Những cột màu tự vẽ giúp lớp học đặt câu hỏi về đơn vị, mẫu và khoảng thời gian trước khi diễn giải.",
+        "section": "Tin giả",
+        "publishedAt": "2026-11-08T15:30:00+07:00",
+        "image": {
+          "src": "/images/fact-check/reading.svg",
+          "alt": "Tranh minh họa các trang tài liệu, ghi chú và dấu hỏi"
+        },
+        "content": [
+          "Trong bài tập, các cột chỉ được đặt tên A, B và C, không đại diện dữ liệu đời thật. Khi thiếu đơn vị và thời gian, nhóm không thể xác định biểu đồ đang so sánh điều gì hoặc có thể rút ra kết luận đến đâu.",
+          "Người học viết danh sách thông tin cần bổ sung: nguồn dữ liệu, phạm vi, cách thu thập và cách tính. Một biểu đồ thiếu thông tin được ghi là chưa đủ để diễn giải, không tự động bị gắn nhãn giả mạo."
+        ]
+      },
+      {
+        "id": "gt-13",
+        "path": "/gia-that/bai/gt-13",
+        "title": "Lời mời cài ứng dụng từ một tin nhắn lạ",
+        "summary": "Tình huống mô phỏng về một yêu cầu cài phần mềm chưa rõ nguồn, không kèm tệp hoặc đường dẫn tải.",
+        "section": "Chống tin giả, tin lừa đảo",
+        "publishedAt": "2026-11-08T15:00:00+07:00",
+        "image": {
+          "src": "/images/fact-check/email.svg",
+          "alt": "Tranh minh họa phong thư, đường dẫn và kính lúp trên bàn"
+        },
+        "content": [
+          "Nhân vật nhận lời mời cài một ứng dụng không có tên thật để hoàn tất thủ tục giả định. Người nhận chưa biết nhà phát hành hoặc lý do cần những quyền truy cập được mô tả trong tin nhắn.",
+          "Trong câu chuyện, nhân vật không cài từ tin nhắn mà tìm lại kênh hướng dẫn đã biết. Bài không phát tán tệp, hướng dẫn phân tích mã độc hoặc cáo buộc một ứng dụng đang hoạt động."
+        ]
+      },
+      {
+        "id": "gt-14",
+        "path": "/gia-that/bai/gt-14",
+        "title": "Một câu trích dẫn cần cả phần trước và sau",
+        "summary": "Đoạn hội thoại tự biên soạn được dùng để tập đọc câu trích trong toàn bộ bối cảnh.",
+        "section": "Tin giả",
+        "publishedAt": "2026-11-08T14:30:00+07:00",
+        "image": {
+          "src": "/images/fact-check/reading.svg",
+          "alt": "Tranh minh họa các trang tài liệu, ghi chú và dấu hỏi"
+        },
+        "content": [
+          "Hai nhân vật hư cấu nói chuyện về kế hoạch cho thư viện tưởng tượng. Nhóm đọc thử một câu được tách riêng, rồi mở đoạn hội thoại để tìm điều kiện và chủ đề mà câu đó đang đề cập.",
+          "Câu chuyện không trích lời chuyên gia hoặc người nổi tiếng. Khi đối chiếu phát ngôn, nhóm đề nghị tìm bản đầy đủ và người công bố; nếu chưa có, họ ghi giới hạn thay vì gán ý định cho người nói."
+        ]
+      },
+      {
+        "id": "gt-15",
+        "path": "/gia-that/bai/gt-15",
+        "title": "Trang có giao diện quen mắt vẫn cần đọc nguồn",
+        "summary": "Hai khung trình duyệt minh họa cùng màu sắc cho thấy thiết kế không đủ để xác định người vận hành.",
+        "section": "Chống tin giả, tin lừa đảo",
+        "publishedAt": "2026-11-08T14:00:00+07:00",
+        "image": {
+          "src": "/images/fact-check/website.svg",
+          "alt": "Tranh minh họa cửa sổ trình duyệt và sổ ghi địa chỉ"
+        },
+        "content": [
+          "Người hướng dẫn tự dựng hai tấm thẻ website không dùng thương hiệu thật. Các tấm thẻ có cùng bố cục nhưng phần mô tả người quản lý và mục đích lại khác nhau, giúp lớp tách hình thức khỏi nguồn gốc.",
+          "Bài demo không mô phỏng trang đăng nhập của doanh nghiệp thật. Người học chỉ ghi các điểm cần đối chiếu qua địa chỉ đã biết, không lấy logo hay màu sắc làm bảo đảm cho một yêu cầu cung cấp thông tin."
+        ]
+      },
+      {
+        "id": "gt-16",
+        "path": "/gia-that/bai/gt-16",
+        "title": "Thông tin chưa kiểm chứng: nói rõ phần chưa biết",
+        "summary": "Một nhóm đọc giả định thử viết lại lời chia sẻ sao cho không biến câu hỏi thành khẳng định.",
+        "section": "Tin giả",
+        "publishedAt": "2026-11-08T13:30:00+07:00",
+        "image": {
+          "src": "/images/fact-check/context.svg",
+          "alt": "Tranh minh họa hai khung hình và dòng thời gian để đối chiếu ngữ cảnh"
+        },
+        "content": [
+          "Nhóm nhận một mẩu thông tin do người hướng dẫn tự soạn, chưa có nguồn hỗ trợ. Họ phân biệt điều đã có trong tài liệu với suy đoán của mình, đồng thời bỏ lời kêu gọi lan truyền khi chưa rõ bối cảnh.",
+          "Chưa đủ thông tin không đồng nghĩa với thật hoặc giả. Bài tập giữ câu hỏi ở dạng trung lập, tránh đặt tên người thật hoặc đưa chi tiết khiến tình huống giả định bị hiểu nhầm thành sự kiện đang diễn ra."
+        ]
+      },
+      {
+        "id": "gt-17",
+        "path": "/gia-that/bai/gt-17",
+        "title": "Lời hứa hoàn tiền trong cuộc trò chuyện mô phỏng",
+        "summary": "Một yêu cầu trả trước để được hoàn lại được dùng làm tình huống thảo luận, không phải mô tả vụ việc thật.",
+        "section": "Chống tin giả, tin lừa đảo",
+        "publishedAt": "2026-11-07T16:00:00+07:00",
+        "image": {
+          "src": "/images/fact-check/email.svg",
+          "alt": "Tranh minh họa phong thư, đường dẫn và kính lúp trên bàn"
+        },
+        "content": [
+          "Cuộc trò chuyện hư cấu đưa ra lời hứa hoàn lại một khoản không nêu số tiền và yêu cầu thực hiện bước khác trước. Nhân vật chưa có tài liệu độc lập để xác định ai đang liên hệ hoặc điều kiện của lời hứa.",
+          "Câu chuyện dừng trước mọi giao dịch. Nhân vật tìm kênh hỗ trợ đã biết để hỏi lại, không coi một tin nhắn xác nhận là bằng chứng tiền đã được hoàn và không chuyển thêm chỉ để làm theo lời thúc giục."
+        ]
+      },
+      {
+        "id": "gt-18",
+        "path": "/gia-that/bai/gt-18",
+        "title": "Video cắt ngắn và phần diễn biến còn thiếu",
+        "summary": "Một chuỗi tranh do nhóm tự vẽ thay cho video thật để thực hành đọc thứ tự sự việc.",
+        "section": "Tin giả",
+        "publishedAt": "2026-11-07T15:30:00+07:00",
+        "image": {
+          "src": "/images/fact-check/context.svg",
+          "alt": "Tranh minh họa hai khung hình và dòng thời gian để đối chiếu ngữ cảnh"
+        },
+        "content": [
+          "Ba khung tranh mô tả việc sắp xếp sách trong căn phòng tưởng tượng. Khi chỉ thấy khung giữa, người đọc có nhiều cách đoán phần trước và sau nhưng không cách nào được xem là đã có bằng chứng.",
+          "Bài tập không phân tích người hoặc sự kiện thật. Nhóm tìm chuỗi đầy đủ và nguồn đăng ban đầu trước khi kể lại diễn biến; nếu chưa tìm thấy, họ giữ phần còn thiếu như một giới hạn rõ ràng."
+        ]
+      },
+      {
+        "id": "gt-19",
+        "path": "/gia-that/bai/gt-19",
+        "title": "Yêu cầu gửi mã xác thực trong tình huống giả định",
+        "summary": "Nhân vật trong bài tập dừng cuộc trao đổi khi người gửi chưa rõ danh tính yêu cầu một mã riêng tư.",
+        "section": "Chống tin giả, tin lừa đảo",
+        "publishedAt": "2026-11-07T15:00:00+07:00",
+        "image": {
+          "src": "/images/fact-check/website.svg",
+          "alt": "Tranh minh họa cửa sổ trình duyệt và sổ ghi địa chỉ"
+        },
+        "content": [
+          "Một cuộc hội thoại trên giấy dùng ký hiệu thay cho mã thật. Nhân vật nhận yêu cầu gửi lại ký hiệu đó nhưng chưa xác định được người liên hệ hoặc mục đích của yêu cầu, nên không tiếp tục chia sẻ.",
+          "Trang demo không có ô nhập mã hay chức năng xác thực. Câu chuyện minh họa việc giữ mã riêng tư và kiểm tra qua kênh đã biết, không tái hiện quy trình của một ngân hàng hoặc dịch vụ cụ thể."
+        ]
+      },
+      {
+        "id": "gt-20",
+        "path": "/gia-that/bai/gt-20",
+        "title": "Đính chính trong nhóm đọc: sửa cả lời chia sẻ cũ",
+        "summary": "Sau khi đọc đủ tài liệu giả định, nhóm học tập thực hành cập nhật một ghi chú từng thiếu ngữ cảnh.",
+        "section": "Tin giả",
+        "publishedAt": "2026-11-07T14:30:00+07:00",
+        "image": {
+          "src": "/images/fact-check/reading.svg",
+          "alt": "Tranh minh họa các trang tài liệu, ghi chú và dấu hỏi"
+        },
+        "content": [
+          "Nhóm học từng ghi nhầm thời gian của một hoạt động tưởng tượng vì chỉ đọc tờ giấy rút gọn. Khi có bản đầy đủ do người hướng dẫn cung cấp, họ sửa ghi chú và nói rõ thông tin nào đã thay đổi cùng lý do.",
+          "Đây là diễn biến do tác giả tự xây dựng, không phải bản đính chính của tòa soạn có thật. Bài nhấn mạnh trách nhiệm cập nhật lời đã chia sẻ trong phạm vi tài liệu của bài tập, không cấp nhãn đã xác minh cho nội dung bên ngoài."
         ]
       }
     ]

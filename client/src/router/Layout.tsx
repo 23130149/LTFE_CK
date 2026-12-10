@@ -1,7 +1,7 @@
 import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 import Header from '../components/Header.tsx'
 import Footer from '../components/Footer.tsx'
-import { getScrollKey } from '../routing/educationNavigation.ts'
+import { getScrollKey } from '../routing/categoryNavigation.ts'
 
 export default function Layout() {
     const { pathname } = useLocation()

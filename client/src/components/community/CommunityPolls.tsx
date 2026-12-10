@@ -30,8 +30,9 @@ function Poll({ poll }: { poll: CommunityPoll }) {
     function submit(event: FormEvent<HTMLFormElement>) {
         event.preventDefault();
         if (!choice) { setError({ message: 'Vui lòng chọn một đáp án trước khi bình chọn.' }); return; }
-        focusResults.current = dispatch(voteInCommunityPoll(poll.id, choice));
-        if (focusResults.current) setError(null);
+        if (!dispatch(voteInCommunityPoll(poll.id, choice))) return;
+        focusResults.current = true;
+        setError(null);
     }
     return <form className="community-poll" onSubmit={submit} noValidate aria-label={poll.question}>
         <fieldset disabled={Boolean(voted)} aria-describedby={error ? `${poll.id}-error` : undefined}><legend>{poll.question}</legend>

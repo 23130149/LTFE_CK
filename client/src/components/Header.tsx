@@ -1,51 +1,168 @@
-import { useLayoutEffect, useRef } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { useEffect, useRef, useState } from 'react'
+import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { headerLinks, menu, sectionLinks } from '../data/menu.ts'
-import { routes } from '../routing/routes.ts'
+import { newsArticlePath, routes } from '../routing/routes.ts'
+import type { Article } from '../types/Article.ts'
+
+function UtilityIcon({ kind }: { kind: string }) {
+    if (kind === 'podcast') {
+        return (
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                <line x1="12" y1="19" x2="12" y2="23" />
+            </svg>
+        )
+    }
+    if (kind === 'youtube') {
+        return (
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="4" />
+                <polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none" />
+            </svg>
+        )
+    }
+    if (kind === 'pin') {
+        return (
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                <path d="M12 21s-6-5.33-6-11a6 6 0 1 1 12 0c0 5.67-6 11-6 11z" />
+                <circle cx="12" cy="10" r="2.2" />
+            </svg>
+        )
+    }
+    return (
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+            <path d="M3 11l14-6v14L3 13v-2z" />
+            <path d="M11 16l1.5 4.5" />
+        </svg>
+    )
+}
 
 export default function Header() {
     const directory = useRef<HTMLDivElement>(null)
-    const navigation = useRef<HTMLElement>(null)
+    const searchInput = useRef<HTMLInputElement>(null)
+    const [searchOpen, setSearchOpen] = useState(false)
+    const [query, setQuery] = useState('')
+    const [articles, setArticles] = useState<Article[]>([])
+    const { pathname, search } = useLocation()
+    const navigate = useNavigate()
 
-    useLayoutEffect(() => {
-        const nav = navigation.current
-        if (!nav) return
+    useEffect(() => {
+        if (!searchOpen) return
+        searchInput.current?.focus()
+        if (articles.length > 0) return
+        let active = true
+        fetch('/api/news?withContent=true')
+            .then((res) => (res.ok ? res.json() : []))
+            .then((data: unknown) => {
+                if (active && Array.isArray(data)) setArticles(data as Article[])
+            })
+            .catch(() => {})
+        return () => { active = false }
+    }, [searchOpen, articles.length])
 
-        const root = document.documentElement
-        const updateScrollOffset = () => root.style.setProperty('--site-nav-height', `${nav.offsetHeight}px`)
-        updateScrollOffset()
-
-        const observer = new ResizeObserver(updateScrollOffset)
-        observer.observe(nav, { box: 'border-box' })
-        return () => {
-            observer.disconnect()
-            root.style.removeProperty('--site-nav-height')
-        }
-    }, [])
+    const trimmed = query.trim().toLowerCase()
+    const matches = trimmed
+        ? articles.filter((a) => a.title.toLowerCase().includes(trimmed) || a.zone.toLowerCase().includes(trimmed)).slice(0, 6)
+        : []
 
     return (
         <>
             <header className="site-masthead" id="site-top" tabIndex={-1}>
                 <div className="container site-masthead__inner">
-                    <Link to={routes.home} className="site-wordmark" aria-label="Tuổi Trẻ · Trang chủ">TUỔI TRẺ</Link>
+                    <Link to={routes.home} className="site-wordmark" aria-label="Tuổi Trẻ · Trang chủ">
+                        <img src="/tuoi-tre-logo.svg" alt="Tuổi Trẻ" />
+                        <span className="site-wordmark__tagline">CƠ QUAN BÁO VÀ PHÁT THANH, TRUYỀN HÌNH TP.HCM</span>
+                    </Link>
+
                     <nav aria-label="Tiện ích" className="site-masthead__utilities">
-                        {headerLinks.map(({ title, href, external }) => external
-                            ? <a key={href} href={href}>{title}</a>
-                            : <NavLink key={href} to={href}>{title}</NavLink>
-                        )}
+                        {headerLinks.map(({ title, href, external }) => {
+                            const icon = title === 'Podcast' ? 'podcast' : title === 'YouTube' ? 'youtube' : 'default'
+                            return external
+                                ? <a key={title} href={href} className="site-masthead__util-link"><UtilityIcon kind={icon} /><span>{title}</span></a>
+                                : <NavLink key={title} to={href} className="site-masthead__util-link"><UtilityIcon kind={icon} /><span>{title}</span></NavLink>
+                        })}
+                        <button
+                            type="button"
+                            className="site-masthead__icon-btn"
+                            aria-label="Tìm kiếm tin tức"
+                            aria-expanded={searchOpen}
+                            onClick={() => setSearchOpen((v) => !v)}
+                        >
+                            <span className="search-icon" aria-hidden="true" />
+                        </button>
+                        <Link className="site-masthead__icon-btn" to={routes.community} aria-label="Bạn đọc & Cộng đồng" title="Bạn đọc">
+                            <span className="account-icon" aria-hidden="true" />
+                        </Link>
+                        <Link className="site-masthead__subscribe" to={routes.guides}>Đăng ký Tuổi Trẻ Sao</Link>
                     </nav>
                 </div>
+
+                {searchOpen && (
+                    <div className="site-search-bar">
+                        <div className="container site-search-bar__inner">
+                            <form
+                                className="site-search-bar__form"
+                                onSubmit={(e) => {
+                                    e.preventDefault()
+                                    if (matches[0]) {
+                                        setSearchOpen(false)
+                                        setQuery('')
+                                        navigate(newsArticlePath(matches[0].id))
+                                    }
+                                }}
+                            >
+                                <input
+                                    ref={searchInput}
+                                    type="search"
+                                    value={query}
+                                    onChange={(e) => setQuery(e.target.value)}
+                                    placeholder="Nhập từ khóa tìm kiếm tin tức, chuyên mục..."
+                                    aria-label="Tìm kiếm tin tức"
+                                />
+                                <button type="button" onClick={() => setSearchOpen(false)} aria-label="Đóng tìm kiếm">Đóng</button>
+                            </form>
+                            {trimmed && (
+                                <ul className="site-search-bar__results">
+                                    {matches.length > 0 ? matches.map((item) => (
+                                        <li key={item.id}>
+                                            <Link
+                                                to={newsArticlePath(item.id)}
+                                                onClick={() => { setSearchOpen(false); setQuery('') }}
+                                            >
+                                                <span className="site-search-bar__zone">{item.zone}</span>
+                                                <span>{item.title}</span>
+                                            </Link>
+                                        </li>
+                                    )) : <li className="site-search-bar__empty">Không tìm thấy bài viết phù hợp với “{query.trim()}”.</li>}
+                                </ul>
+                            )}
+                        </div>
+                    </div>
+                )}
             </header>
 
-            <nav ref={navigation} className="site-nav" aria-label="Chuyên mục chính">
+            <nav className="site-nav" aria-label="Chuyên mục chính">
                 <div className="container site-nav__inner">
                     <NavLink className="site-nav__home" to={routes.home} end aria-label="Trang chủ">
                         <span aria-hidden="true" className="site-nav__home-icon" />
                     </NavLink>
                     <ul className="site-nav__list">
-                        {menu.map(({ title, href }) => (
-                            <li key={href}><NavLink to={href}>{title}</NavLink></li>
-                        ))}
+                        {menu.map(({ title, href }) => {
+                            const isZoom = title === 'Zoom'
+                            const isActiveZoom = isZoom && pathname === routes.video && search.includes('tab=zoom')
+                            return (
+                                <li key={title}>
+                                    <NavLink
+                                        to={href}
+                                        className={isZoom ? 'site-nav__zoom' : undefined}
+                                        aria-current={isActiveZoom ? 'page' : undefined}
+                                    >
+                                        {title}
+                                    </NavLink>
+                                </li>
+                            )
+                        })}
                     </ul>
                     <button
                         type="button"

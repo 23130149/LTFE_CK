@@ -2,13 +2,16 @@ import { useEffect, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import CategoryArticleCard from '../components/category/CategoryArticleCard.tsx';
 import CategoryImage from '../components/category/CategoryImage.tsx';
-import type { EditorialArticle, EditorialSection } from '../data/editorialSections.ts';
-import { useAppSelector } from '../store/hooks.ts';
+import type { EditorialSection } from '../data/editorialSections.ts';
+import type { CategoryArticle } from '../types/category.ts';
+import { useCategoryNews } from '../hooks/useCategoryNews.ts';
+import { loadCategoryNews } from '../services/categoryDataService.ts';
+import CategoryStates from '../components/category/CategoryStates.tsx';
 import { categoryTopicPath, editorialArticlePath } from '../routing/routes.ts';
 
 const dateFormatter = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', day: '2-digit', month: '2-digit', year: 'numeric' });
 
-function ArticleCard({ article, path, lead = false }: { article: EditorialArticle; path: string; lead?: boolean }) {
+function ArticleCard({ article, path, lead = false }: { article: CategoryArticle; path: string; lead?: boolean }) {
     return (
         <article className={`editorial-card${lead ? ' editorial-card--lead' : ''}`}>
             <Link to={path} className="editorial-card__image" aria-label={`Đọc: ${article.title}`}>
@@ -27,7 +30,7 @@ function ArticleCard({ article, path, lead = false }: { article: EditorialArticl
 }
 
 export default function EditorialSectionPage({ section }: { section: EditorialSection }) {
-    const articles = useAppSelector(state => state.editorial).filter(article => article.slug === section.slug);
+    const { status, articles, error, retry } = useCategoryNews(section.slug, loadCategoryNews);
     const [params, setParams] = useSearchParams();
     const topic = params.get('muc') ?? '';
     const [visibleCount, setVisibleCount] = useState(4);
@@ -44,6 +47,12 @@ export default function EditorialSectionPage({ section }: { section: EditorialSe
     function selectTopic(next: string) {
         setVisibleCount(4);
         setParams(next ? { muc: next } : {}, { preventScrollReset: true });
+    }
+
+    if (status !== 'ready') {
+        return <main className="category-page editorial-page" id="main-content" tabIndex={-1}>
+            <CategoryStates status={status} error={error} onRetry={retry} />
+        </main>;
     }
 
     return (
@@ -109,7 +118,7 @@ export default function EditorialSectionPage({ section }: { section: EditorialSe
 export function EditorialArticleDetail({ section }: { section: EditorialSection }) {
     const { id } = useParams();
     const [params] = useSearchParams();
-    const articles = useAppSelector(state => state.editorial).filter(item => item.slug === section.slug);
+    const { status, articles, error, retry } = useCategoryNews(section.slug, loadCategoryNews);
     const article = articles.find((item) => item.id === id);
     const topic = params.get('muc') ?? '';
     const backPath = categoryTopicPath(section.path, section.topics.includes(topic) ? topic : '');
@@ -120,6 +129,12 @@ export function EditorialArticleDetail({ section }: { section: EditorialSection 
         document.title = article ? `${article.title} - ${section.title} - Tuổi Trẻ Online` : section.title;
         return () => { document.title = previous; };
     }, [article, section.title]);
+
+    if (status !== 'ready') {
+        return <main className="category-page editorial-detail" id="main-content" tabIndex={-1}>
+            <CategoryStates status={status} error={error} onRetry={retry} />
+        </main>;
+    }
 
     return (
         <main className="category-page editorial-detail" id="main-content" tabIndex={-1}>
@@ -136,7 +151,7 @@ export function EditorialArticleDetail({ section }: { section: EditorialSection 
                         {article.publishedAt && <time dateTime={article.publishedAt}>{dateFormatter.format(new Date(article.publishedAt))}</time>}
                         <p className="editorial-detail__summary">{article.summary}</p>
                         <figure><CategoryImage image={article.image} priority /></figure>
-                        {article.content.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+                        {(article.content ?? []).map((paragraph, index) => <p key={index}>{paragraph}</p>)}
                         <Link className="editorial-detail__back" to={backPath}>← Về chuyên mục {section.title}</Link>
                     </article>
                     {related.length > 0 && (

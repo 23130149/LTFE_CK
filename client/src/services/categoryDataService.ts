@@ -1,5 +1,6 @@
 import { categoryMessages, educationConfig, realEstateConfig, healthConfig, factCheckConfig, thoiSuConfig, theGioiConfig, phapLuatConfig, kinhDoanhConfig, congNgheConfig } from '../config/categoryConfig.ts';
 import type { CategoryArticle, CategoryLoadOptions, CategorySources } from '../types/category.ts';
+import { EDITORIAL_API_SLUGS } from '../data/editorialSections.ts';
 
 export class CategoryDataError extends Error {
     constructor() { super(categoryMessages.invalidData); this.name = 'CategoryDataError'; }
@@ -58,6 +59,7 @@ const fetchCategoryFromApi = async (slug: string, signal?: AbortSignal): Promise
 export const API_CATEGORY_SLUGS: readonly string[] = [
     thoiSuConfig.slug, theGioiConfig.slug, phapLuatConfig.slug, kinhDoanhConfig.slug, congNgheConfig.slug, educationConfig.slug,
     realEstateConfig.slug, healthConfig.slug, factCheckConfig.slug,
+    ...EDITORIAL_API_SLUGS,
 ];
 
 export const loadCategoryNews = createCategoryDataService(

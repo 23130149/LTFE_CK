@@ -42,3 +42,8 @@ export interface CommunityBrowserState {
 }
 
 export type CommunityPostInput = Pick<CommunityPost, 'title' | 'content' | 'author' | 'topicId'>;
+
+export type CommunityFeedState = { visibleCount: number; scrollY?: number };
+export type CommunityDetailState = {
+    communityFeed?: { search: string; hash: string; state: CommunityFeedState };
+};

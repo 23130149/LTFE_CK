@@ -1,18 +1,17 @@
-import { useEffect, useRef, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { useEffect, useLayoutEffect, useRef } from 'react';
+import { Link, useLocation, useNavigate, useNavigationType, useSearchParams } from 'react-router-dom';
 import CommunityComposer from '../components/community/CommunityComposer.tsx';
 import CommunityGroups from '../components/community/CommunityGroups.tsx';
 import CommunityPostCard from '../components/community/CommunityPostCard.tsx';
 import CommunitySidebar from '../components/community/CommunitySidebar.tsx';
 import { useAppSelector } from '../store/hooks.ts';
-import { selectCommunityFeed, selectCommunityPosts, selectCommunityTopicById, selectCommunityWarning } from '../store/communitySelectors.ts';
+import { selectCommunityFeed, selectCommunityTopicById, selectCommunityWarning } from '../store/communitySelectors.ts';
 import { routes } from '../routing/routes.ts';
-import type { CommunityPost } from '../types/community.ts';
+import type { CommunityFeedState, CommunityPost } from '../types/community.ts';
 
 const tabs = [{ id: 'moi-nhat', label: 'Mới nhất' }, { id: 'thinh-hanh', label: 'Thịnh hành' }, { id: 'da-tham-gia', label: 'Đã tham gia' }] as const;
 
 export default function CommunityPage() {
-    const posts = useAppSelector(selectCommunityPosts);
     const warning = useAppSelector(selectCommunityWarning);
     const [params, setParams] = useSearchParams();
     const topicId = params.get('muc') || '';
@@ -46,16 +45,27 @@ export default function CommunityPage() {
                 <nav className="community-tabs" aria-label="Sắp xếp thảo luận">{tabs.map(item => <button key={item.id} type="button" aria-pressed={tab === item.id} onClick={() => change('tab', item.id === 'moi-nhat' ? '' : item.id)}>{item.label}</button>)}</nav>
                 <p className="community-muted community-sort-note">{tab === 'thinh-hanh' ? 'Xếp theo điểm demo: đồng cảm + 2 × bình luận; cùng điểm ưu tiên bài mới.' : tab === 'da-tham-gia' ? 'Các bài bạn đã đồng cảm, bình luận hoặc tự đăng trong demo trên trình duyệt này.' : 'Sắp xếp theo thời gian đăng trong fixture và bài bạn tự tạo.'}</p>
                 <div className="community-filter-summary"><p role="status">{sorted.length} thảo luận{topicId ? ` · ${topic?.name || 'Chủ đề không tồn tại'}` : ' · Tất cả chủ đề'}</p>{topicId && <button type="button" onClick={() => change('muc', '')}>Bỏ lọc chủ đề</button>}</div>
-                <DiscussionList key={`${topicId}:${tab}:${posts.length}`} posts={sorted} onReset={() => { const next = new URLSearchParams(params); next.delete('muc'); next.delete('tab'); setParams(next); }} />
+                <DiscussionList posts={sorted} onReset={() => { const next = new URLSearchParams(params); next.delete('muc'); next.delete('tab'); setParams(next); }} />
             </section>
         </div><CommunitySidebar topicId={topicId} onTopic={id => change('muc', id)} /></div>
     </main>;
 }
 
 function DiscussionList({ posts, onReset }: { posts: readonly CommunityPost[]; onReset: () => void }) {
-    const [visible, setVisible] = useState(5);
+    const location = useLocation();
+    const navigate = useNavigate();
+    const navigationType = useNavigationType();
+    const feedState = location.state as CommunityFeedState | null;
+    const visible = feedState?.visibleCount ?? 5;
     const items = useRef<HTMLDivElement>(null);
     const focusIndex = useRef<number | null>(null);
+    useLayoutEffect(() => {
+        const y = feedState?.scrollY;
+        // The shared router restores POP entries using their own scroll positions.
+        if (navigationType !== 'PUSH' || y === undefined) return;
+        const frame = requestAnimationFrame(() => window.scrollTo({ top: y, behavior: 'instant' }));
+        return () => cancelAnimationFrame(frame);
+    }, [feedState, navigationType]);
     useEffect(() => {
         if (focusIndex.current === null) return;
         const link = items.current?.children.item(focusIndex.current)?.querySelector<HTMLAnchorElement>('h3 a');
@@ -64,8 +74,12 @@ function DiscussionList({ posts, onReset }: { posts: readonly CommunityPost[]; o
     }, [visible]);
 
     if (!posts.length) return <div className="community-empty"><h3>Chưa có thảo luận phù hợp</h3><p>Thử chủ đề khác hoặc đồng cảm, bình luận, đăng bài demo để tạo hoạt động của bạn.</p><button type="button" onClick={onReset}>Xem tất cả thảo luận</button></div>;
-    return <><div ref={items} className="community-post-list">{posts.slice(0, visible).map(post => <CommunityPostCard key={post.id} post={post} />)}</div><div className="community-more"><p className="community-muted" role="status">Đang hiển thị {Math.min(visible, posts.length)}/{posts.length} thảo luận</p>{visible < posts.length ? <button type="button" onClick={event => {
+    return <><div ref={items} className="community-post-list">{posts.slice(0, visible).map(post => <CommunityPostCard key={post.id} post={post} visibleCount={visible} />)}</div><div className="community-more"><p className="community-muted" role="status">Đang hiển thị {Math.min(visible, posts.length)}/{posts.length} thảo luận</p>{visible < posts.length ? <button type="button" onClick={event => {
         if (event.detail === 0) focusIndex.current = visible;
-        setVisible(count => count + 5);
+        const { pathname, search, hash } = location;
+        void navigate({ pathname, search, hash }, {
+            replace: true, preventScrollReset: true,
+            state: { visibleCount: Math.min(visible + 5, posts.length) } satisfies CommunityFeedState,
+        });
     }}>Xem thêm thảo luận ↓</button> : <p>Bạn đã xem hết thảo luận phù hợp.</p>}</div></>;
 }

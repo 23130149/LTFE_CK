@@ -20,7 +20,9 @@ createServer(async (request, response) => {
             return;
         }
         const zone = url.searchParams.get('zone');
-        const result = url.pathname === '/api/articles' ? data.articles : zone ? data.news.filter(item => item.zone === zone) : data.news;
+        const withContent = url.searchParams.get('withContent') === 'true';
+        const result = url.pathname === '/api/articles' ? data.articles : (zone ? data.news.filter(item => item.zone === zone) : data.news)
+            .map(item => withContent ? { ...item, content: Array.isArray(item.content) ? item.content : item.sapo ? [item.sapo] : [] } : item);
         response.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' }).end(JSON.stringify(result));
     } catch {
         response.writeHead(500).end();

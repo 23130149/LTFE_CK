@@ -9,7 +9,7 @@ import ArticleDetail from '../pages/ArticleDetail.tsx'
 import VideoPage from '../pages/VideoPage.tsx'
 import { store } from '../store/Store.ts'
 import { load } from '../store/slice/NewsSlice.ts'
-import { mockNews } from '../data/mock.ts'
+import { fetchNews } from '../services/newsDataService.ts'
 import CategoryPage from '../pages/CategoryPage.tsx'
 import { ApiArticleDetail } from '../pages/CategoryArticleDetail.tsx'
 import NotFoundPage from '../pages/NotFoundPage.tsx'
@@ -28,14 +28,20 @@ import CommunityProvider from '../components/community/CommunityProvider.tsx'
 import CommunityPage from '../pages/CommunityPage.tsx'
 import CommunityDetail from '../pages/CommunityDetail.tsx'
 
-const newsLoader = () => {
-    store.dispatch(load(mockNews))
-    return null
+const newsLoader = async () => {
+    try {
+        store.dispatch(load(await fetchNews()))
+        return { newsError: '' }
+    } catch (error) {
+        store.dispatch(load([]))
+        return { newsError: error instanceof Error ? error.message : 'Không tải được tin tức.' }
+    }
 }
 
 export const appRoutes: RouteObject[] = [
     {
         path: '/',
+        id: 'root',
         element: <CommunityProvider><Layout /></CommunityProvider>,
         errorElement: <ErrorPage />,
         loader: newsLoader,

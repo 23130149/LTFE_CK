@@ -1,49 +1,35 @@
-# React + Vite
+# Báo Tuổi Trẻ — React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Ứng dụng React Router dùng Redux Toolkit để chia sẻ dữ liệu tin tức giữa trang chủ, tìm kiếm, danh sách tin và trang chi tiết. Dữ liệu HTTP được phục vụ bởi fake API trong `fake-api/`.
 
-Currently, two official plugins are available:
+## Chạy ứng dụng
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-# Báo Tuổi Trẻ - Giao diện (React + Vite)
-
-Frontend chạy độc lập với dữ liệu mock trong `src/data/` và `fake-api/db.json`.
-
-## Chạy
-
-Yêu cầu Node.js 20.19 trở lên.
+Yêu cầu Node.js 20.19 trở lên. Mở hai terminal trong thư mục `client`:
 
 ```bash
-npm install
+npm run api
 npm run dev
 ```
 
-Chạy các lệnh trên trong thư mục `client`, rồi mở http://localhost:5173. Các trang chuyên mục lấy dữ liệu mock từ Redux.
+Vite chạy tại `http://localhost:5173` và chuyển tiếp `/api` tới fake API ở `http://127.0.0.1:4000`.
 
-## Cấu trúc
+## API
 
-- `src/App.jsx`: trang chủ, ghép các phần lại
-- `src/components/`: Header, HomeFocus, HotTags, NewsList, ArticleCard, Footer
-- `src/data/mock.js`: tin giả, sẽ thay bằng API sau
-- `src/data/menu.js`: menu và chủ đề nổi bật
-- `src/styles/home.css`: toàn bộ CSS
+- `GET /api/news` — danh sách tin; hỗ trợ `?zone=Thế%20giới` để lọc theo chuyên mục.
+- `GET /api/news?withContent=true` — danh sách tin kèm nội dung để tìm kiếm và mở trang chi tiết.
+- `GET /api/articles` — toàn bộ bài biên tập (endpoint tổng hợp); giao diện chuyên mục hiện tải theo slug qua `/api/categories/:slug`.
+- `GET /api/categories/:slug` — bài viết cho chuyên mục, gồm `giao-duc`, `thoi-su`, `the-gioi`, `phap-luat`, `kinh-doanh`, `cong-nghe`, `nha-dat`, `suc-khoe`, `gia-that`, `xe`, `du-lich`, `van-hoa`, `giai-tri`, `the-thao`.
 
-## Scripts
+Trang chủ tải tin qua React Router loader, kiểm tra dữ liệu rồi đưa vào Redux. Header tìm kiếm, trang chủ và chi tiết bài dùng chung danh sách đó. Các trang chuyên mục tải dữ liệu bằng hook `useCategoryNews`, có trạng thái tải, lỗi và thử lại.
 
-- `npm run dev`: chạy môi trường phát triển
-- `npm run api`: chạy fake API ở cổng 4000
-- `npm run build`: build bản production vào `dist/`
-- `npm run lint`: kiểm tra lỗi code
+## Phạm vi dữ liệu demo
 
-## Fake API
+Fake API đọc dữ liệu từ `fake-api/db.json`; đây là backend giả lập cho đồ án, không phải API sản xuất. Tính năng Cộng đồng hiện dùng fixture và `localStorage` trên trình duyệt hiện tại, chưa đồng bộ qua API. Các lượt xem bài cũng được lưu cục bộ.
 
-Dữ liệu nằm trong `fake-api/db.json`. Chạy `npm run api` để mở API ở cổng 4000. Các đường dẫn `/api/articles` và `/api/news` lần lượt trả dữ liệu cho năm chuyên mục và danh sách tin mẫu; `/api/news?zone=Thế giới` lọc tin theo chuyên mục. API đọc lại file khi có yêu cầu.
+## Lệnh
+
+- `npm run dev` — chạy giao diện.
+- `npm run api` — chạy fake API.
+- `npm run typecheck` — kiểm tra TypeScript.
+- `npm run build` — tạo bản production.
+- `npm run lint` — kiểm tra lint.

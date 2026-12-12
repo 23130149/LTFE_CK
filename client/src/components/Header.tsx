@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { headerLinks, menu, sectionLinks } from '../data/menu.ts'
 import { newsArticlePath, routes } from '../routing/routes.ts'
-import type { Article } from '../types/Article.ts'
+import { useAppSelector } from '../store/hooks.ts'
+import { selectNewsArticles } from '../store/slice/NewsSlice.ts'
 
 function UtilityIcon({ kind }: { kind: string }) {
     if (kind === 'podcast') {
@@ -43,27 +44,18 @@ export default function Header() {
     const searchInput = useRef<HTMLInputElement>(null)
     const [searchOpen, setSearchOpen] = useState(false)
     const [query, setQuery] = useState('')
-    const [articles, setArticles] = useState<Article[]>([])
+    const articles = useAppSelector(selectNewsArticles)
     const { pathname, search } = useLocation()
     const navigate = useNavigate()
 
-    useEffect(() => {
-        if (!searchOpen) return
-        searchInput.current?.focus()
-        if (articles.length > 0) return
-        let active = true
-        fetch('/api/news?withContent=true')
-            .then((res) => (res.ok ? res.json() : []))
-            .then((data: unknown) => {
-                if (active && Array.isArray(data)) setArticles(data as Article[])
-            })
-            .catch(() => {})
-        return () => { active = false }
-    }, [searchOpen, articles.length])
+    useEffect(() => { if (searchOpen) searchInput.current?.focus() }, [searchOpen])
 
     const trimmed = query.trim().toLowerCase()
     const matches = trimmed
-        ? articles.filter((a) => a.title.toLowerCase().includes(trimmed) || a.zone.toLowerCase().includes(trimmed)).slice(0, 6)
+        ? articles.filter((a) => a.title.toLowerCase().includes(trimmed)
+            || a.zone.toLowerCase().includes(trimmed)
+            || a.sapo.toLowerCase().includes(trimmed)
+            || a.content?.some((paragraph) => paragraph.toLowerCase().includes(trimmed))).slice(0, 6)
         : []
 
     return (

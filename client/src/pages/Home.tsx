@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link, useRouteLoaderData } from 'react-router-dom'
 import { useAppSelector } from '../store/hooks.ts'
 import HomeFocus from '../components/HomeFocus.tsx'
 import HomeEditorialSections from '../components/HomeEditorialSections.tsx'
@@ -8,6 +8,7 @@ import { newsArticlePath, routes } from '../routing/routes.ts'
 import { selectNewsArticles, selectPopularNews } from '../store/slice/NewsSlice.ts'
 
 export default function Home() {
+    const loaderData = useRouteLoaderData('root') as { newsError?: string } | undefined
     const news = useAppSelector(selectNewsArticles)
     const popular = useAppSelector(selectPopularNews)
     const otherNews = news.slice(9)
@@ -17,6 +18,7 @@ export default function Home() {
 
     return (
         <>
+            {loaderData?.newsError && <div className="container" role="alert" style={{ color: '#ed1c24', marginBottom: 16 }}>Không tải được tin tức: {loaderData.newsError}. Hãy kiểm tra fake API đang chạy.</div>}
             <HomeFocus articles={news.slice(0, 4)} sideList={news.slice(4, 10)} recommended={recommended} />
             <HotTags />
             <HomeEditorialSections />

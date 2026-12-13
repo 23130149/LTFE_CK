@@ -14,6 +14,8 @@ const tabs = [{ id: 'moi-nhat', label: 'Mới nhất' }, { id: 'thinh-hanh', lab
 export default function CommunityPage() {
     const warning = useAppSelector(selectCommunityWarning);
     const [params, setParams] = useSearchParams();
+    const feedState = useLocation().state as CommunityFeedState | null;
+    const visibleCount = feedState?.visibleCount ?? 5;
     const topicId = params.get('muc') || '';
     const tab = tabs.find(item => item.id === params.get('tab'))?.id || 'moi-nhat';
     const topic = useAppSelector(state => selectCommunityTopicById(state, topicId));
@@ -45,18 +47,16 @@ export default function CommunityPage() {
                 <nav className="community-tabs" aria-label="Sắp xếp thảo luận">{tabs.map(item => <button key={item.id} type="button" aria-pressed={tab === item.id} onClick={() => change('tab', item.id === 'moi-nhat' ? '' : item.id)}>{item.label}</button>)}</nav>
                 <p className="community-muted community-sort-note">{tab === 'thinh-hanh' ? 'Xếp theo điểm demo: đồng cảm + 2 × bình luận; cùng điểm ưu tiên bài mới.' : tab === 'da-tham-gia' ? 'Các bài bạn đã đồng cảm, bình luận hoặc tự đăng trong demo trên trình duyệt này.' : 'Sắp xếp theo thời gian đăng trong fixture và bài bạn tự tạo.'}</p>
                 <div className="community-filter-summary"><p role="status">{sorted.length} thảo luận{topicId ? ` · ${topic?.name || 'Chủ đề không tồn tại'}` : ' · Tất cả chủ đề'}</p>{topicId && <button type="button" onClick={() => change('muc', '')}>Bỏ lọc chủ đề</button>}</div>
-                <DiscussionList posts={sorted} onReset={() => { const next = new URLSearchParams(params); next.delete('muc'); next.delete('tab'); setParams(next); }} />
+                <DiscussionList posts={sorted} feedState={feedState} visible={visibleCount} onReset={() => { const next = new URLSearchParams(params); next.delete('muc'); next.delete('tab'); setParams(next); }} />
             </section>
-        </div><CommunitySidebar topicId={topicId} onTopic={id => change('muc', id)} /></div>
+        </div><CommunitySidebar topicId={topicId} onTopic={id => change('muc', id)} visibleCount={visibleCount} /></div>
     </main>;
 }
 
-function DiscussionList({ posts, onReset }: { posts: readonly CommunityPost[]; onReset: () => void }) {
+function DiscussionList({ posts, feedState, visible, onReset }: { posts: readonly CommunityPost[]; feedState: CommunityFeedState | null; visible: number; onReset: () => void }) {
     const location = useLocation();
     const navigate = useNavigate();
     const navigationType = useNavigationType();
-    const feedState = location.state as CommunityFeedState | null;
-    const visible = feedState?.visibleCount ?? 5;
     const items = useRef<HTMLDivElement>(null);
     const focusIndex = useRef<number | null>(null);
     useLayoutEffect(() => {

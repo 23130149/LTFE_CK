@@ -24,6 +24,12 @@ const initialState: CommunityState = {
     persistence: 'ready',
 };
 
+export function matchesCommunityPost(state: CommunityState, expected: CommunityPost) {
+    const post = [...state.local.posts, ...state.fixturePosts].find(item => item.id === expected.id);
+    return post && post.title === expected.title && post.content === expected.content
+        && post.author === expected.author && post.topicId === expected.topicId && post.publishedAt === expected.publishedAt;
+}
+
 const communitySlice = createSlice({
     name: 'community',
     initialState,
@@ -34,40 +40,43 @@ const communitySlice = createSlice({
                 || [...state.local.posts, ...state.fixturePosts].some(item => item.id === post.id)) return;
             state.local.posts.unshift(post);
         },
-        commentAdded(state, { payload: comment }: PayloadAction<CommunityComment>) {
+        commentAdded(state, { payload: { comment, post } }: PayloadAction<{ comment: CommunityComment; post: CommunityPost }>) {
             if (!comment.content.trim() || comment.content.length > communityLimits.comment
                 || !comment.author.trim() || comment.author.length > communityLimits.author
                 || state.local.comments.length >= communityLimits.comments || !comment.id.startsWith('local-comment-')
                 || [...state.local.comments, ...state.fixtureComments].some(item => item.id === comment.id)
-                || ![...state.local.posts, ...state.fixturePosts].some(post => post.id === comment.postId)) return;
+                || post.id !== comment.postId || !matchesCommunityPost(state, post)) return;
             state.local.comments.push(comment);
         },
-        commentRemoved(state, { payload: id }: PayloadAction<string>) {
-            const index = state.local.comments.findIndex(comment => comment.id === id);
+        commentRemoved(state, { payload }: PayloadAction<CommunityComment>) {
+            const index = state.local.comments.findIndex(comment => comment.id === payload.id && comment.postId === payload.postId
+                && comment.author === payload.author && comment.content === payload.content && comment.createdAt === payload.createdAt);
             if (index !== -1) state.local.comments.splice(index, 1);
         },
-        membershipToggled(state, { payload: id }: PayloadAction<string>) {
+        membershipSet(state, { payload: { id, joined } }: PayloadAction<{ id: string; joined: boolean }>) {
             if (!state.topics.some(topic => topic.id === id)) return;
             const index = state.local.memberships.indexOf(id);
-            if (index === -1) state.local.memberships.push(id);
-            else state.local.memberships.splice(index, 1);
+            if (joined && index === -1) state.local.memberships.push(id);
+            if (!joined && index !== -1) state.local.memberships.splice(index, 1);
         },
-        likeToggled(state, { payload: id }: PayloadAction<string>) {
-            if (![...state.local.posts, ...state.fixturePosts].some(post => post.id === id)) return;
-            const index = state.local.likes.indexOf(id);
-            if (index === -1) state.local.likes.push(id);
-            else state.local.likes.splice(index, 1);
+        likeSet(state, { payload: { post, liked } }: PayloadAction<{ post: CommunityPost; liked: boolean }>) {
+            if (!matchesCommunityPost(state, post)) return;
+            const index = state.local.likes.indexOf(post.id);
+            if (liked && index === -1) state.local.likes.push(post.id);
+            if (!liked && index !== -1) state.local.likes.splice(index, 1);
         },
         pollVoted(state, { payload: { pollId, optionId } }: PayloadAction<{ pollId: string; optionId: string }>) {
             if (state.local.votes[pollId] || !state.polls.some(poll => poll.id === pollId && poll.options.some(option => option.id === optionId))) return;
             state.local.votes[pollId] = optionId;
         },
-        persistenceChanged(state, { payload }: PayloadAction<Pick<CommunityState, 'persistence' | 'warning'>>) {
+        persistenceChanged(state, { payload }: PayloadAction<Pick<CommunityState, 'local' | 'persistence' | 'warning'>>) {
+            state.local = payload.local;
             state.persistence = payload.persistence;
             state.warning = payload.warning;
         },
     },
 });
 
-export const { postPublished, commentAdded, commentRemoved, membershipToggled, likeToggled, pollVoted, persistenceChanged } = communitySlice.actions;
+export const { postPublished, commentAdded, commentRemoved, membershipSet, likeSet, pollVoted, persistenceChanged } = communitySlice.actions;
+export type CommunityMutation = ReturnType<typeof postPublished | typeof commentAdded | typeof commentRemoved | typeof membershipSet | typeof likeSet | typeof pollVoted>;
 export default communitySlice.reducer;

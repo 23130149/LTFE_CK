@@ -6,12 +6,12 @@ export interface CommunityContextValue {
     posts: readonly CommunityPost[];
     comments: readonly CommunityComment[];
     warning: string;
-    toggleMembership: (id: string) => void;
-    toggleLike: (id: string) => void;
-    vote: (pollId: string, optionId: string) => boolean;
-    publish: (input: CommunityPostInput) => { error: string; persisted: boolean; id?: string };
-    comment: (postId: string, author: string, content: string) => string;
-    removeComment: (id: string) => void;
+    toggleMembership: (id: string) => Promise<void>;
+    toggleLike: (id: string) => Promise<void>;
+    vote: (pollId: string, optionId: string) => Promise<boolean>;
+    publish: (input: CommunityPostInput) => Promise<{ error: string; persisted: boolean; id?: string }>;
+    comment: (postId: string, author: string, content: string) => Promise<string>;
+    removeComment: (id: string) => Promise<void>;
 }
 
 export const CommunityContext = createContext<CommunityContextValue | null>(null);

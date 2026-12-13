@@ -20,7 +20,7 @@ Vite chạy tại `http://localhost:5173` và chuyển tiếp `/api` tới fake 
 - `GET /api/articles` — toàn bộ bài biên tập (endpoint tổng hợp); giao diện chuyên mục hiện tải theo slug qua `/api/categories/:slug`.
 - `GET /api/categories/:slug` — bài viết cho chuyên mục, gồm `giao-duc`, `thoi-su`, `the-gioi`, `phap-luat`, `kinh-doanh`, `cong-nghe`, `nha-dat`, `suc-khoe`, `gia-that`, `xe`, `du-lich`, `van-hoa`, `giai-tri`, `the-thao`.
 
-Trang chủ tải tin qua React Router loader, kiểm tra dữ liệu rồi đưa vào Redux. Header tìm kiếm, trang chủ và chi tiết bài dùng chung danh sách đó. Các trang chuyên mục tải dữ liệu bằng hook `useCategoryNews`, có trạng thái tải, lỗi và thử lại.
+Trang chủ tải tin qua React Router loader, kiểm tra dữ liệu rồi đưa vào Redux. Header tìm kiếm, trang chủ và chi tiết bài dùng chung danh sách đó. Các khối tin biên tập ở trang chủ và các trang chuyên mục dùng chung hook `useCategoryNews`, gọi `/api/categories/:slug`, rồi lưu kết quả vào Redux để dùng lại ở trang danh sách và chi tiết. Hook hiển thị trạng thái tải/lỗi và hỗ trợ thử lại.
 
 ## Phạm vi dữ liệu demo
 

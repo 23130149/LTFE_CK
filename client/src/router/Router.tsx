@@ -1,5 +1,5 @@
 import { createBrowserRouter, Outlet } from 'react-router-dom'
-import type { RouteObject } from 'react-router-dom'
+import type { LoaderFunctionArgs, RouteObject } from 'react-router-dom'
 import Layout from './Layout.tsx'
 import EducationAlias from './EducationAlias.tsx'
 import ErrorPage from './Error.tsx'
@@ -28,11 +28,14 @@ import CommunityProvider from '../components/community/CommunityProvider.tsx'
 import CommunityPage from '../pages/CommunityPage.tsx'
 import CommunityDetail from '../pages/CommunityDetail.tsx'
 
-const newsLoader = async () => {
+const newsLoader = async ({ request }: LoaderFunctionArgs) => {
     try {
-        store.dispatch(load(await fetchNews()))
+        const news = await fetchNews(request.signal)
+        request.signal.throwIfAborted()
+        store.dispatch(load(news))
         return { newsError: '' }
     } catch (error) {
+        request.signal.throwIfAborted()
         store.dispatch(load([]))
         return { newsError: error instanceof Error ? error.message : 'Không tải được tin tức.' }
     }
@@ -45,6 +48,7 @@ export const appRoutes: RouteObject[] = [
         element: <CommunityProvider><Layout /></CommunityProvider>,
         errorElement: <ErrorPage />,
         loader: newsLoader,
+        hydrateFallbackElement: <p role="status">Đang tải tin…</p>,
         children: [
             {
                 element: <main className="main" id="main-content" tabIndex={-1}><Outlet /></main>,

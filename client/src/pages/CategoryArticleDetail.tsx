@@ -1,3 +1,4 @@
+import { usePageTitle } from '../hooks/usePageTitle.ts';
 import { useEffect } from 'react';
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom';
 import type { CategoryArticle, CategoryConfig } from '../types/category.ts';
@@ -21,8 +22,9 @@ export default function CategoryArticleDetail({ config }: { config: CategoryConf
 
 export function ApiArticleDetail({ config }: { config: CategoryConfig }) {
     const { status, articles, error, retry } = useCategoryNews(config.slug, loadCategoryNews);
+    usePageTitle(status === 'error' ? 'Không thể tải bài | ' + config.title : undefined);
     if (status !== 'ready') {
-        return <main id="main-content" tabIndex={-1} className="category-page category-detail">
+        return <main id="main-content" tabIndex={-1} data-desk={hasCategorySourceNotice(config.path) ? config.slug : undefined} className="category-page category-detail">
             <CategoryStates status={status} error={getCategoryLoadError(config.path, error)} onRetry={retry} />
         </main>;
     }
@@ -36,7 +38,7 @@ function ArticleDetailContent({ config, articles }: { config: CategoryConfig; ar
     const article = articles.find((item) => item.id === id);
     const related = selectRelatedCategoryArticles(articles, article);
     const showSourceNotice = hasCategorySourceNotice(config.path);
-    const title = article ? `${article.title} | ${config.title}${showSourceNotice ? '' : ' — Demo'}` : config.pageTitle;
+    const title = article ? `${article.title} | ${config.title}` : 'Bài viết không tồn tại | ' + config.title;
     useEffect(() => {
         const previousTitle = document.title;
         document.title = title;
@@ -49,18 +51,18 @@ function ArticleDetailContent({ config, articles }: { config: CategoryConfig; ar
     const list = restoreScroll ? getCategoryListEntry(location) : undefined;
     const backPath = list || isEducation
         ? { pathname: config.path, search: list?.search ?? location.search, hash: list?.hash }
-        : categoryTopicPath(config.path, config.filterSections && config.subcategories.includes(topic) ? topic : '');
+        : categoryTopicPath(config.path, (config.filterSections || config.layout !== 'classic') && config.subcategories.includes(topic) ? topic : '');
     const sectionPath = categoryTopicPath(config.path, article?.section ?? '');
 
-    return <main id="main-content" tabIndex={-1} className="category-page category-page--filterable category-detail">
+    return <main id="main-content" tabIndex={-1} data-desk={showSourceNotice ? config.slug : undefined} className="category-page category-page--filterable category-detail">
         <nav aria-label="Đường dẫn trang" className="category-breadcrumb"><Link to={routes.home}>Trang chủ</Link><span aria-hidden="true">/</span><Link to={backPath} state={list?.state}>{config.title}</Link>{article && <>{!isEducation && <><span aria-hidden="true">/</span><Link to={sectionPath}>{article.section}</Link></>}<span aria-hidden="true">/</span><span aria-current="page">Bài viết</span></>}</nav>
         {!article ? <section className="category-state"><h1>Bài viết không tồn tại</h1><p>Hãy chọn bài khác trong chuyên mục {config.title}.</p><Link to={backPath} state={list?.state}>← Về {config.title}</Link></section> : <>
             <article>
                 <header>{isEducation ? <span className="category-detail__section">{article.section}</span> : <Link className="category-detail__section" to={sectionPath}>{article.section}</Link>}<h1>{article.title}</h1>{article.publishedAt && <time dateTime={article.publishedAt}>{dateFormatter.format(new Date(article.publishedAt))}{showSourceNotice ? ' · Mốc thời gian giả định' : ' · Ngày đăng minh họa'}</time>}</header>
-                <div className="category-demo"><strong>{showSourceNotice ? categorySourceNoticeTitle : categoryMessages.demo}</strong><p>{config.demoDescription}</p></div>
+                <div className="category-demo"><strong>{showSourceNotice ? categorySourceNoticeTitle : categoryMessages.demo}</strong><p>{config.demoDescription || categoryMessages.demoDescription}</p></div>
                 <p className="category-detail__summary">{getCategorySummary(config.path, article.summary)}</p>
-                <figure><CategoryImage image={article.image} priority /><figcaption>{config.imageCaption || 'Hình minh họa tự tạo cho đồ án, không mô tả bất động sản có thật.'}</figcaption></figure>
-                <div className="category-detail__body">{article.content?.length ? article.content.map((paragraph, index) => <p key={`${article.id}-${index}`}>{paragraph}</p>) : <p>{showSourceNotice ? 'Chưa có nội dung chi tiết.' : 'Nội dung chi tiết minh họa chưa được bổ sung.'}</p>}</div>
+                <figure><CategoryImage image={article.image} priority /><figcaption>{config.imageCaption || 'Ảnh minh họa, không mô tả sự kiện trong bài.'}</figcaption></figure>
+                <div className="category-detail__body">{article.content?.length ? article.content.map((paragraph, index) => <p key={`${article.id}-${index}`}>{paragraph}</p>) : <p>Chưa có nội dung chi tiết.</p>}</div>
                 <Link className="category-detail__back" to={backPath} state={list?.state}>← Về chuyên mục {config.title}</Link>
             </article>
             {related.length > 0 && <section className="category-detail__related" aria-labelledby="related-title"><h2 id="related-title">Cùng chủ đề {article.section}</h2><div>{related.map((item) => (

@@ -1,13 +1,20 @@
-import { useState } from 'react'
+import { useState, type Dispatch, type SetStateAction } from 'react'
 import type { SectionArticle } from '../../types/Article.ts'
 import ArticleLink from '../../components/section/ArticleLink.tsx'
 import Thumb from './Thumb.tsx'
 
 const pad = (n: number) => String(n).padStart(2, '0')
 
-export default function ThoiSuLayout({ articles, hot }: { articles: SectionArticle[]; hot: SectionArticle[] }) {
+type SavedIds = Set<string | number>
+interface Props {
+    articles: SectionArticle[]
+    hot: SectionArticle[]
+    savedIds: SavedIds
+    setSavedIds: Dispatch<SetStateAction<SavedIds>>
+}
+
+export default function ThoiSuLayout({ articles, hot, savedIds, setSavedIds }: Props) {
     const [showAll, setShowAll] = useState(false)
-    const [savedIds, setSavedIds] = useState<Set<string | number>>(() => new Set())
     const [hero, ...rest] = articles
     const topRight = rest.slice(0, 2)
     const ranked = rest.slice(2, 4)

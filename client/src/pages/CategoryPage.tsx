@@ -12,7 +12,7 @@ import SectionHeader from '../components/section/SectionHeader.tsx';
 import ThoiSuLayout from '../components/section/ThoiSuLayout.tsx';
 import MagazineLayout from '../components/section/MagazineLayout.tsx';
 import { toSectionArticle } from '../components/section/toSectionArticle.ts';
-import { categoryMessages } from '../config/categoryConfig.ts';
+import { categoryMessages, categorySourceNoticeTitle, getCategoryLoadError, getCategorySummary, hasCategorySourceNotice } from '../config/categoryConfig.ts';
 import { useAppSelector } from '../store/hooks.ts';
 import { selectCategoryArticles, selectCategoryPage } from '../store/categorySelectors.ts';
 import { useCategoryNews } from '../hooks/useCategoryNews.ts';
@@ -49,14 +49,16 @@ function CategoryView({ config, articles }: ViewProps) {
 function ApiCategory({ config }: { config: CategoryConfig }) {
     const { status, articles, error, retry } = useCategoryNews(config.slug, loadCategoryNews);
     const classic = config.layout === 'classic';
-    const viewArticles = useMemo(() => classic ? articles.map((article) => article.path ? article : {
-        ...article, path: categoryArticlePath(config.path, article.id),
-    }) : articles, [articles, classic, config.path]);
+    const viewArticles = useMemo(() => classic ? articles.map((article) => ({
+        ...article,
+        path: article.path || categoryArticlePath(config.path, article.id),
+        summary: getCategorySummary(config.path, article.summary),
+    })) : articles, [articles, classic, config.path]);
     if (status !== 'ready') {
         if (classic) {
             return <ClassicCategory config={config}>
                 <div className="category-layout">
-                    <div className="category-layout__main"><CategoryStates status={status} error={error} onRetry={retry} /></div>
+                    <div className="category-layout__main"><CategoryStates status={status} error={getCategoryLoadError(config.path, error)} onRetry={retry} /></div>
                     <CategorySidebar config={config} />
                 </div>
             </ClassicCategory>;
@@ -75,7 +77,7 @@ function ClassicCategory({ config, ...content }: { config: CategoryConfig } & (
     const activeSection = config.filterSections ? searchParams.get('muc') || '' : '';
     return <main id="main-content" tabIndex={-1} className={`category-page${config.filterSections ? ' category-page--filterable' : ''}`}>
         <CategoryHeader config={config} /><CategoryNavigation config={config} activeSection={activeSection} />
-        <div className="category-demo"><strong>{categoryMessages.demo}</strong><p>{config.demoDescription || categoryMessages.demoDescription}</p></div>
+        <div className="category-demo"><strong>{hasCategorySourceNotice(config.path) ? categorySourceNoticeTitle : categoryMessages.demo}</strong><p>{config.demoDescription || categoryMessages.demoDescription}</p></div>
         {'children' in content ? content.children
             : <ClassicContent key={activeSection} config={config} articles={content.articles} activeSection={activeSection} />}
     </main>;

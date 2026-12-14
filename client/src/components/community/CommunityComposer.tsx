@@ -63,7 +63,7 @@ export default function CommunityComposer({ onPublished }: { onPublished: () => 
         onPublished();
     }
     return <section className="community-composer">
-        <div className="community-composer__intro"><span className="community-avatar" aria-hidden="true">✎</span><div><h2>Chia sẻ câu chuyện của bạn</h2><p>Một ý kiến nhỏ có thể mở ra cuộc trò chuyện lớn.</p></div><button type="button" className="community-primary" ref={trigger} aria-expanded={open} aria-controls="community-compose-fields" disabled={submitting} onClick={() => {
+        <div className="community-composer__intro"><div><h2>Viết bài</h2><p>Bài chỉ lưu trên trình duyệt này.</p></div><button type="button" className="community-primary" ref={trigger} aria-expanded={open} aria-controls="community-compose-fields" disabled={submitting} onClick={() => {
             if (open) { close(); return; }
             submitted.current = false;
             setSuccess(null);

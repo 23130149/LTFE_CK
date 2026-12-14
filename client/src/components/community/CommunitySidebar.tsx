@@ -2,15 +2,24 @@ import { Link } from 'react-router-dom';
 import { useAppSelector } from '../../store/hooks.ts';
 import { selectCommunityHotPosts, selectCommunityTopics } from '../../store/communitySelectors.ts';
 import { communityArticlePath } from '../../routing/routes.ts';
+import CommunityGroups from './CommunityGroups.tsx';
 import CommunityPolls from './CommunityPolls.tsx';
 import { useCommunityPostNavigation } from './useCommunityPostNavigation.ts';
 
-export default function CommunitySidebar({ topicId, onTopic, visibleCount }: { topicId: string; onTopic: (id: string) => void; visibleCount: number }) {
+export function CommunityTopics({ topicId, onTopic }: { topicId: string; onTopic: (id: string) => void }) {
+    const topics = useAppSelector(selectCommunityTopics);
+    return <nav aria-label="Lọc thảo luận theo chủ đề" className="community-tags">
+        <button type="button" aria-pressed={!topicId} onClick={() => onTopic('')}>Tất cả</button>
+        {topics.map(topic => <button type="button" key={topic.id} aria-pressed={topicId === topic.id} onClick={() => onTopic(topic.id)}>{topic.name}</button>)}
+    </nav>;
+}
+
+export default function CommunitySidebar({ visibleCount }: { visibleCount: number }) {
     const communityTopics = useAppSelector(selectCommunityTopics);
     const hot = useAppSelector(selectCommunityHotPosts);
     const openPost = useCommunityPostNavigation(visibleCount);
     return <aside className="community-sidebar" aria-label="Khám phá và bình chọn">
-        <section className="community-panel community-trends"><h2>XU HƯỚNG THẢO LUẬN</h2><p className="community-muted">Chọn chủ đề bạn quan tâm.</p><div className="community-tags"><button type="button" aria-pressed={!topicId} onClick={() => onTopic('')}>Tất cả</button>{communityTopics.map(topic => <button type="button" key={topic.id} aria-pressed={topicId === topic.id} onClick={() => onTopic(topic.id)}># {topic.name}</button>)}</div></section>
+        <CommunityGroups />
         <CommunityPolls />
         <section className="community-panel community-hot"><h2>ĐIỂM NÓNG CỘNG ĐỒNG</h2><p className="community-muted">Xếp theo điểm tương tác, có thể gồm số liệu giả định.</p><ol>{hot.map(post => {
             const path = communityArticlePath(post.id);

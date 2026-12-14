@@ -42,7 +42,7 @@ function Poll({ poll }: { poll: CommunityPoll }) {
         if (!accepted) focusResults.current = false;
         setError(accepted ? null : { message: 'Không thể ghi nhận lựa chọn mới. Mỗi bình chọn chỉ nhận một lựa chọn trên trình duyệt này.' });
     }
-    const question = poll.id === 'di-lai' ? 'Bạn chọn cách nào để đến trường?' : poll.question;
+    const { question } = poll;
     return <form className="community-poll" onSubmit={submit} noValidate aria-busy={submitting} aria-label={question}>
         <fieldset disabled={Boolean(voted) || submitting} aria-describedby={error ? `${poll.id}-error` : undefined}><legend>{question}</legend>
             {voted ? <div ref={results} className="community-poll__results" role="status" tabIndex={-1}>{poll.options.map((option, index) => <div key={option.id} className="community-poll__result"><div><span>{option.label}{voted === option.id ? ' · Bạn đã chọn' : ''}</span><strong>{percentages[index]}%</strong></div><progress value={percentages[index]} max={100} aria-label={`${option.label}: ${counts[index]} lượt trong kết quả tham khảo, ${percentages[index]}%`} /></div>)}<p className="community-muted">Tổng tham khảo gồm {total - 1} lượt giả định và lựa chọn của bạn.</p></div>

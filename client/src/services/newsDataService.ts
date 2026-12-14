@@ -15,6 +15,7 @@ export function normalizeNews(value: unknown): Article[] {
         ids.add(Number(item.id));
         return {
             id: Number(item.id), title, zone, sapo, time: text(item.time), image: text(item.image),
+            canonicalPath: /^\/[a-z-]+\/bai\/[\w%-]+$/.test(text(item.canonicalPath)) ? text(item.canonicalPath) : undefined,
             publishedAt: text(item.publishedAt) || undefined,
             content: Array.isArray(item.content) ? item.content.map(text).filter(Boolean) : [],
             demoViews: Number.isSafeInteger(item.demoViews) && Number(item.demoViews) >= 0 ? Number(item.demoViews) : 0,

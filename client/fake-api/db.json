@@ -14,7 +14,8 @@
       "sapo": "Nhiều dịch vụ công đã được đưa lên nền tảng trực tuyến, rút ngắn thời gian chờ.",
       "zone": "Thời sự",
       "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news2/480/300"
+      "image": "https://picsum.photos/seed/news2/480/300",
+      "topics": ["Thủ tục hành chính", "Chuyển đổi số"]
     },
     {
       "id": 3,
@@ -54,7 +55,8 @@
       "sapo": "Bộ phận một cửa được nâng cấp để người dân nộp hồ sơ thuận tiện hơn.",
       "zone": "Thời sự",
       "time": "07:18 01/11/2026",
-      "image": "https://picsum.photos/seed/news7/480/300"
+      "image": "https://picsum.photos/seed/news7/480/300",
+      "topics": ["Thủ tục hành chính"]
     },
     {
       "id": 8,
@@ -86,7 +88,8 @@
       "sapo": "Thị trường Mỹ giảm mạnh trong phiên giao dịch đầu tuần sau kết quả bầu cử.",
       "zone": "Thế giới",
       "time": "09:26 03/11/2026",
-      "image": "https://picsum.photos/seed/news11/480/300"
+      "image": "https://picsum.photos/seed/news11/480/300",
+      "topics": ["Chứng khoán"]
     },
     {
       "id": 12,
@@ -134,7 +137,8 @@
       "sapo": "Xe đã bán nhưng chưa hoàn tất thủ tục thu hồi đăng ký, người đứng tên vẫn nhận thông báo.",
       "zone": "Pháp luật",
       "time": "07:00 01/11/2026",
-      "image": "https://picsum.photos/seed/news17/480/300"
+      "image": "https://picsum.photos/seed/news17/480/300",
+      "topics": ["An toàn giao thông"]
     },
     {
       "id": 18,
@@ -142,7 +146,8 @@
       "sapo": "Cơ quan công an đang làm rõ hành vi chèn ép trên phố.",
       "zone": "Pháp luật",
       "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news18/480/300"
+      "image": "https://picsum.photos/seed/news18/480/300",
+      "topics": ["An toàn giao thông"]
     },
     {
       "id": 19,
@@ -174,7 +179,8 @@
       "sapo": "Gia đình được yêu cầu có mặt để làm việc với cơ quan chức năng.",
       "zone": "Pháp luật",
       "time": "09:05 06/11/2026",
-      "image": "https://picsum.photos/seed/news22/480/300"
+      "image": "https://picsum.photos/seed/news22/480/300",
+      "topics": ["An toàn giao thông"]
     },
     {
       "id": 23,
@@ -238,7 +244,8 @@
       "sapo": "Thanh khoản tăng và nhiều mã vốn hóa lớn đồng loạt đi lên.",
       "zone": "Kinh doanh",
       "time": "09:05 06/11/2026",
-      "image": "https://picsum.photos/seed/news30/480/300"
+      "image": "https://picsum.photos/seed/news30/480/300",
+      "topics": ["Chứng khoán"]
     },
     {
       "id": 31,
@@ -262,7 +269,8 @@
       "sapo": "Nhiều trường thử nghiệm công cụ AI hỗ trợ học tập và chấm bài.",
       "zone": "Công nghệ",
       "time": "07:00 01/11/2026",
-      "image": "https://picsum.photos/seed/news33/480/300"
+      "image": "https://picsum.photos/seed/news33/480/300",
+      "topics": ["Trí tuệ nhân tạo"]
     },
     {
       "id": 34,
@@ -270,7 +278,9 @@
       "sapo": "Người dùng có thể xác thực nhanh hơn trên thiết bị di động.",
       "zone": "Công nghệ",
       "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news34/480/300"
+      "image": "https://picsum.photos/seed/news34/480/300",
+      "guide": true,
+      "topics": ["Chuyển đổi số"]
     },
     {
       "id": 35,
@@ -294,7 +304,9 @@
       "sapo": "Người dân nên kiểm tra kỹ đường dẫn trước khi nhập thông tin.",
       "zone": "Công nghệ",
       "time": "08:52 05/11/2026",
-      "image": "https://picsum.photos/seed/news37/480/300"
+      "image": "https://picsum.photos/seed/news37/480/300",
+      "guide": true,
+      "topics": ["Lừa đảo ngân hàng"]
     },
     {
       "id": 38,
@@ -318,7 +330,9 @@
       "sapo": "Hồ sơ bệnh án điện tử giúp bệnh nhân không phải mang giấy tờ.",
       "zone": "Công nghệ",
       "time": "08:31 02/11/2026",
-      "image": "https://picsum.photos/seed/news40/480/300"
+      "image": "https://picsum.photos/seed/news40/480/300",
+      "guide": true,
+      "topics": ["Chuyển đổi số"]
     },
     {
       "id": 41,
@@ -2408,7 +2422,12 @@
         "image": {
           "src": "https://picsum.photos/seed/kd06/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        }
+        },
+        "content": [
+          "Phiên giao dịch đầu tuần ghi nhận thanh khoản tăng so với phiên trước. Nhóm cổ phiếu ngân hàng là điểm sáng khi nhiều mã vốn hóa lớn cùng đi lên, kéo chỉ số chung tăng điểm.",
+          "Nhà đầu tư cho biết dòng tiền tập trung vào các cổ phiếu có nền tảng tài chính ổn định và kết quả kinh doanh được cải thiện. Một số mã có biến động mạnh do khối lượng giao dịch lớn trong thời gian ngắn.",
+          "Các chuyên gia khuyến nghị nhà đầu tư theo dõi thông tin công bố từ doanh nghiệp và cân nhắc rủi ro trước khi ra quyết định. Đây là nội dung minh họa, không phải khuyến nghị đầu tư."
+        ]
       },
       {
         "id": "kd-07",
@@ -2419,7 +2438,12 @@
         "image": {
           "src": "https://picsum.photos/seed/kd07/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        }
+        },
+        "content": [
+          "Nhiều doanh nghiệp xuất khẩu đang điều chỉnh chiến lược sau những biến động trong thương mại quốc tế. Thay vì phụ thuộc vào một vài thị trường lớn, họ tìm kiếm khách hàng mới ở các khu vực khác nhau.",
+          "Việc đa dạng hóa thị trường đòi hỏi doanh nghiệp đầu tư thêm vào chứng nhận chất lượng, đóng gói và tiếp thị. Một số công ty hợp tác với hiệp hội ngành để chia sẻ thông tin và giảm chi phí tìm hiểu thị trường.",
+          "Lãnh đạo nhiều doanh nghiệp cho rằng việc chuẩn bị sớm giúp giảm rủi ro khi có thay đổi chính sách. Họ cũng nhấn mạnh tầm quan trọng của việc theo dõi thường xuyên các quy định của nước nhập khẩu."
+        ]
       },
       {
         "id": "kd-08",
@@ -2430,7 +2454,12 @@
         "image": {
           "src": "https://picsum.photos/seed/kd08/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        }
+        },
+        "content": [
+          "Các cụm kho bãi và trung tâm phân phối mới đang được quy hoạch ở nhiều địa phương. Mục tiêu là rút ngắn thời gian vận chuyển và giảm chi phí logistics cho hàng hóa đi và đến khu vực.",
+          "Với doanh nghiệp địa phương, hạ tầng này mở ra cơ hội kết nối với chuỗi cung ứng lớn hơn. Tuy nhiên, nhiều đơn vị nhỏ vẫn cần hỗ trợ về vốn, công nghệ quản lý kho và đào tạo nhân lực.",
+          "Chính quyền địa phương cho biết sẽ phối hợp với cơ quan chức năng để công khai quỹ đất và điều kiện đầu tư. Đây là tình huống minh họa."
+        ]
       }
     ],
     "cong-nghe": [
@@ -2537,7 +2566,7 @@
         "content": [
           "Một trung tâm dữ liệu mới đang được xây dựng tại khu vực miền Nam, với mục tiêu cung cấp hạ tầng điện toán đám mây cho doanh nghiệp và cơ quan trong vùng. Dự án được triển khai theo từng giai đoạn để đảm bảo tiến độ.",
           "Theo kế hoạch, trung tâm sẽ có hệ thống làm mát tiết kiệm năng lượng, đường truyền dự phòng và khả năng mở rộng khi nhu cầu lưu trữ tăng. Các doanh nghiệp nhỏ được kỳ vọng sử dụng dịch vụ với chi phí thấp hơn so với tự đầu tư máy chủ.",
-          "Chủ đầu tư cho biết sẽ công bố lộ trình và tiêu chuẩn an toàn dữ liệu trước khi đưa vào vận hành. Đây là nội dung minh họa dành cho bản demo học tập."
+          "Chủ đầu tư cho biết sẽ công bố lộ trình và tiêu chuẩn an toàn dữ liệu trước khi đưa vào vận hành. Đây là tình huống giả định."
         ]
       },
       {

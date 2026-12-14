@@ -3,6 +3,20 @@ import type { Article } from '../types/Article.ts';
 const record = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value);
 const text = (value: unknown): string => typeof value === 'string' ? value.trim() : '';
 
+function validTimestamp(value: string) {
+    const date = /^(\d{4}-\d{2}-\d{2})T(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2})$/.exec(value);
+    return date && Number.isFinite(Date.parse(value)) && new Date(date[1]).toISOString().startsWith(date[1]);
+}
+
+function publicationTime(item: Record<string, unknown>) {
+    const iso = text(item.publishedAt);
+    if (validTimestamp(iso)) return iso;
+    const parts = text(item.time).match(/^(\d{2}:\d{2}) (\d{2})\/(\d{2})\/(\d{4})$/);
+    if (!parts) return undefined;
+    const date = `${parts[4]}-${parts[3]}-${parts[2]}T${parts[1]}:00+07:00`;
+    return validTimestamp(date) ? date : undefined;
+}
+
 export function normalizeNews(value: unknown): Article[] {
     if (!Array.isArray(value)) throw new Error('Dữ liệu tin tức không hợp lệ.');
     const ids = new Set<number>();
@@ -16,7 +30,7 @@ export function normalizeNews(value: unknown): Article[] {
         return {
             id: Number(item.id), title, zone, sapo, time: text(item.time), image: text(item.image),
             canonicalPath: /^\/[a-z-]+\/bai\/[\w%-]+$/.test(text(item.canonicalPath)) ? text(item.canonicalPath) : undefined,
-            publishedAt: text(item.publishedAt) || undefined,
+            publishedAt: publicationTime(item),
             content: Array.isArray(item.content) ? item.content.map(text).filter(Boolean) : [],
             demoViews: Number.isSafeInteger(item.demoViews) && Number(item.demoViews) >= 0 ? Number(item.demoViews) : 0,
             guide: item.guide === true,

@@ -10,8 +10,8 @@ export const categoryMessages = Object.freeze({
     invalidData: 'Dữ liệu chuyên mục chưa đúng định dạng. Vui lòng thử lại.',
     cancelled: 'Việc tải tin đã bị hủy. Bạn có thể thử lại.',
     retry: 'Thử lại', missingSummary: 'Nội dung minh họa cho chuyên mục.',
-    missingImage: 'Ảnh minh họa chưa sẵn sàng', demo: 'Bản demo học tập',
-    demoDescription: 'Tin và thời gian dưới đây là dữ liệu minh họa, không phải tin mới từ Tuổi Trẻ. Bản demo chưa mở nội dung bài viết.',
+    missingImage: 'Ảnh minh họa chưa sẵn sàng', demo: 'Nguồn gốc nội dung',
+    demoDescription: 'Bài viết và thời gian mang tính minh họa. Vui lòng đối chiếu với nguồn chính thức.',
     more: 'Xem thêm bài viết', end: 'Bạn đã xem hết bài viết trong chuyên mục.',
 });
 
@@ -103,15 +103,15 @@ export const educationConfig = Object.freeze<CategoryConfig>({
 
 export const thoiSuConfig = Object.freeze<CategoryConfig>({
     slug: 'thoi-su', path: routes.thoiSu, title: 'Thời sự',
-    pageTitle: 'Thời sự | Tuổi Trẻ — Demo học tập',
-    description: 'Dòng chảy tin tức thời sự, cập nhật liên tục.',
+    pageTitle: 'Thời sự | Tuổi Trẻ',
+    description: 'Tin thời sự, xã hội và phóng sự.',
     layout: 'thoi-su',
     subcategories: ['Mới nhất', 'Nổi bật', 'Xã hội', 'Phóng sự'],
 });
 
 export const theGioiConfig = Object.freeze<CategoryConfig>({
     slug: 'the-gioi', path: routes.theGioi, title: 'Thế giới',
-    pageTitle: 'Thế giới | Tuổi Trẻ — Demo học tập',
+    pageTitle: 'Thế giới | Tuổi Trẻ',
     description: 'Tin tức quốc tế, bình luận và góc nhìn từ nhiều khu vực.',
     layout: 'magazine',
     subcategories: ['Bình luận', 'Kiều bào', 'Muôn màu', 'Hồ sơ'],
@@ -119,7 +119,7 @@ export const theGioiConfig = Object.freeze<CategoryConfig>({
 
 export const phapLuatConfig = Object.freeze<CategoryConfig>({
     slug: 'phap-luat', path: routes.phapLuat, title: 'Pháp luật',
-    pageTitle: 'Pháp luật | Tuổi Trẻ — Demo học tập',
+    pageTitle: 'Pháp luật | Tuổi Trẻ',
     description: 'Tin pháp luật, chuyện pháp đình và giải đáp thắc mắc thường gặp.',
     layout: 'magazine',
     subcategories: ['Chuyện pháp đình', 'Tư vấn', 'Pháp lý'],
@@ -127,7 +127,7 @@ export const phapLuatConfig = Object.freeze<CategoryConfig>({
 
 export const kinhDoanhConfig = Object.freeze<CategoryConfig>({
     slug: 'kinh-doanh', path: routes.kinhDoanh, title: 'Kinh doanh',
-    pageTitle: 'Kinh doanh | Tuổi Trẻ — Demo học tập',
+    pageTitle: 'Kinh doanh | Tuổi Trẻ',
     description: 'Thị trường, doanh nghiệp và các chính sách tác động đến đời sống kinh tế.',
     layout: 'magazine',
     subcategories: ['Thị trường', 'Doanh nghiệp', 'Tài chính', 'Chính sách'],
@@ -135,7 +135,7 @@ export const kinhDoanhConfig = Object.freeze<CategoryConfig>({
 
 export const congNgheConfig = Object.freeze<CategoryConfig>({
     slug: 'cong-nghe', path: routes.congNghe, title: 'Công nghệ',
-    pageTitle: 'Công nghệ | Tuổi Trẻ — Demo học tập',
+    pageTitle: 'Công nghệ | Tuổi Trẻ',
     description: 'Sản phẩm mới, trí tuệ nhân tạo và chuyển đổi số trong đời sống.',
     layout: 'magazine',
     subcategories: ['Sản phẩm mới', 'Trí tuệ nhân tạo', 'An toàn thông tin', 'Chuyển đổi số'],

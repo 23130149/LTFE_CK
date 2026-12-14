@@ -77,7 +77,7 @@ export default function HomeFocus({ articles, sideList, recommended }: Props) {
                             <h2 id="home-recommendation-heading" className="tt-section-heading">Đáng đọc</h2>
                             <ArticleCard article={recommended} />
                         </div>
-                        <div className="hf-market-box" aria-label="Thông tin thị trường tham khảo">
+                        <div className="hf-market-box" aria-label="Số liệu thị trường tham khảo">
                             <div className="hf-market-box__head">
                                 <h3>Thị trường</h3>
                                 <span>Cập nhật</span>

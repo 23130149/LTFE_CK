@@ -71,7 +71,7 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <p className="site-footer__disclosure">© Demo học tập, không phải trang chính thức của Báo Tuổi Trẻ.</p>
+                <p className="site-footer__disclosure">Trang không thuộc hệ thống chính thức của Báo Tuổi Trẻ.</p>
             </div>
         </footer>
     )

@@ -27,13 +27,14 @@ type CommunityPersistenceStore = {
 };
 
 function canLock() {
-    return typeof navigator.locks?.request === 'function';
+    return typeof navigator.locks?.request === 'function' && typeof navigator.locks.query === 'function'
+        && typeof globalThis.crypto?.subtle?.digest === 'function';
 }
 
-function readLatest(): ReadResult {
+function readLatest(verified?: string): ReadResult {
     let raw: string | null;
     try {
-        raw = localStorage.getItem(communityStorageKey);
+        raw = verified ?? localStorage.getItem(communityStorageKey);
     } catch {
         return { persistence: 'unavailable', reason: unavailable };
     }
@@ -75,8 +76,9 @@ function isAlreadyApplied(state: CommunityState, mutation: CommunityMutation) {
     return false;
 }
 
-function synchronize(store: CommunityPersistenceStore, locked: boolean, mutation?: CommunityMutation): MutationResult {
-    const read = readLatest();
+function synchronize(store: CommunityPersistenceStore, locked: boolean, mutation?: CommunityMutation, verified?: string, rebased = false): MutationResult & { writtenRaw?: string } {
+    const read = readLatest(verified);
+    let writtenRaw: string | undefined;
     const current = store.getState().community;
     let local: CommunityBrowserState = confirmed.local;
     const accepted: CommunityMutation[] = [];
@@ -104,7 +106,11 @@ function synchronize(store: CommunityPersistenceStore, locked: boolean, mutation
     let { persistence, reason } = read;
     if (persistence === 'ready' && locked && local !== confirmed.local) {
         const written = writeCommunityState(local, confirmed);
+        if (written === 'changed') {
+            return synchronize(store, !rebased && !verified, mutation, undefined, true);
+        }
         if (written) {
+            if (written.raw && written.raw !== confirmed.raw) writtenRaw = written.raw;
             confirmed = written;
             local = written.local;
         } else {
@@ -123,7 +129,38 @@ function synchronize(store: CommunityPersistenceStore, locked: boolean, mutation
     if (local !== current.local || persistence !== current.persistence || warning !== current.warning) {
         store.dispatch(persistenceChanged({ local, persistence, warning }));
     }
-    return { status: !acceptedCurrent ? 'rejected' : persistence === 'ready' ? 'saved' : 'session', changed: changedCurrent };
+    return { status: !acceptedCurrent ? 'rejected' : persistence === 'ready' ? 'saved' : 'session', changed: changedCurrent, writtenRaw };
+}
+
+const receiptPrefix = lockName + ':write:';
+async function digest(raw: string) {
+    const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw));
+    return Array.from(new Uint8Array(bytes), byte => byte.toString(16).padStart(2, '0')).join('');
+}
+
+async function recentWrite() {
+    const { held } = await navigator.locks.query();
+    let sequence = 0, expected = '';
+    for (const { name } of held ?? []) {
+        if (!name?.startsWith(receiptPrefix)) continue;
+        const [number, hash] = name.slice(receiptPrefix.length).split(':');
+        if (Number(number) > sequence) {
+            sequence = Number(number);
+            expected = hash;
+        }
+    }
+    return { sequence, expected };
+}
+
+async function announceWrite(sequence: number, raw: string, signal: AbortSignal) {
+    const name = receiptPrefix + sequence + ':' + await digest(raw);
+    //đợi cho đến khi hoàn tất đăng ký thay cho đợi đến khi hết hạn, rồi mới bàn giao writer lock
+    await new Promise<void>((resolve, reject) => {
+        void navigator.locks.request(name, { signal }, () => {
+            resolve();
+            return new Promise<void>(release => window.setTimeout(release, 1000));
+        }).catch(reject);
+    });
 }
 
 async function runWithLock(store: CommunityPersistenceStore, mutation?: CommunityMutation): Promise<MutationResult> {
@@ -136,12 +173,32 @@ async function runWithLock(store: CommunityPersistenceStore, mutation?: Communit
     const timeout = window.setTimeout(() => controller.abort(), lockWaitMs);
     let started = false;
     try {
-        return await navigator.locks.request(lockName, { signal: controller.signal }, () => {
+        return await navigator.locks.request(lockName, { signal: controller.signal }, async () => {
+            const { sequence, expected } = await recentWrite();
+            let verified: string | undefined;
+            while (expected && !controller.signal.aborted) {
+                const raw = localStorage.getItem(communityStorageKey);
+                //sử dụng byte mà băm sẵn,nếu storage thay đổi trong khi quá trình tạo mã băm đang chạy,
+                //cấm chuyển dữ liệu đọc được vào Redux
+                if (raw && await digest(raw) === expected && localStorage.getItem(communityStorageKey) === raw) {
+                    verified = raw;
+                    break;
+                }
+                await new Promise(resolve => window.setTimeout(resolve, 10));
+            }
+            if (!pageActive) return interrupted;
+            if (controller.signal.aborted) return synchronize(store, false, mutation);
             started = true;
-            return synchronize(store, true, mutation);
+            const result = synchronize(store, true, mutation, verified);
+            //flush hàng đợi vẫn có thể ghi dù intent hiện tại bị từ chối hoặc đã áp dụng,
+            //sync chỉ đọc không cần receipt
+            if (result.writtenRaw) {
+                try { await announceWrite(sequence + 1, result.writtenRaw, controller.signal); }
+                catch {}
+            }
+            return result;
         });
     } catch (error) {
-        // The fallback is read-only with respect to persistent storage.
         if (started) throw error;
         return pageActive ? synchronize(store, false, mutation) : interrupted;
     } finally {

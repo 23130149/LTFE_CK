@@ -59,6 +59,7 @@ export function writeCommunityState(state: CommunityBrowserState, previous: { ra
     try {
         const raw = JSON.stringify(state);
         if (raw.length > communityStorageLimit) return undefined;
+        if (localStorage.getItem(communityStorageKey) !== previous.raw) return 'changed';
         if (raw === (previous.raw ?? JSON.stringify(previous.local))) return previous;
         localStorage.setItem(communityStorageKey, raw);
         return { raw, local: state };

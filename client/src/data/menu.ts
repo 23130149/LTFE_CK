@@ -36,7 +36,7 @@ export const newsTopics = {
     cityBus: 'TP.HCM miễn phí xe buýt',
 };
 
-export const hotTags: string[] = Object.values(newsTopics);
+export const hotTags = ['Thủ tục hành chính', 'Chứng khoán', 'An toàn giao thông', 'Chuyển đổi số', 'Trí tuệ nhân tạo', 'Lừa đảo ngân hàng'];
 
 export const headerLinks = [
     { title: 'Podcast', href: 'https://podcast.tuoitre.vn/', external: true },

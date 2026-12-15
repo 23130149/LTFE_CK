@@ -1,5 +1,6 @@
 import type { CategoryArticle, CategoryConfig } from '../types/category.ts';
-import { useEffect, useMemo, useState } from 'react';
+import { usePageTitle } from '../hooks/usePageTitle.ts';
+import { useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import CategoryHeader from '../components/category/CategoryHeader.tsx';
 import CategoryNavigation from '../components/category/CategoryNavigation.tsx';
@@ -12,7 +13,7 @@ import SectionHeader from '../components/section/SectionHeader.tsx';
 import ThoiSuLayout from '../components/section/ThoiSuLayout.tsx';
 import MagazineLayout from '../components/section/MagazineLayout.tsx';
 import { toSectionArticle } from '../components/section/toSectionArticle.ts';
-import { categoryMessages } from '../config/categoryConfig.ts';
+import { categoryMessages, categorySourceNoticeTitle, getCategoryLoadError, getCategorySummary, hasCategorySourceNotice } from '../config/categoryConfig.ts';
 import { useAppSelector } from '../store/hooks.ts';
 import { selectCategoryArticles, selectCategoryPage } from '../store/categorySelectors.ts';
 import { useCategoryNews } from '../hooks/useCategoryNews.ts';
@@ -21,21 +22,18 @@ import { categoryArticlePath } from '../routing/routes.ts';
 import { getScrollKey, hasCategoryScrollRestoration, useCategoryScrollRestoration } from '../routing/categoryNavigation.ts';
 import type { CategoryListState } from '../routing/categoryNavigation.ts';
 import '../styles/section.css';
+import '../styles/reading.css';
 
 const TODAY = new Date().toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 
 type ViewProps = { config: CategoryConfig; articles: CategoryArticle[] };
 
 export default function CategoryPage({ config }: { config: CategoryConfig }) {
-    useEffect(() => {
-        const previousTitle = document.title;
-        document.title = config.pageTitle;
-        return () => { document.title = previousTitle; };
-    }, [config.pageTitle]);
     return API_CATEGORY_SLUGS.includes(config.slug) ? <ApiCategory config={config} /> : <StoredCategory config={config} />;
 }
 
 function StoredCategory({ config }: { config: CategoryConfig }) {
+    usePageTitle(config.pageTitle);
     const articles = useAppSelector((state) => selectCategoryArticles(state, config.slug));
     return <CategoryView config={config} articles={articles} />;
 }
@@ -48,15 +46,18 @@ function CategoryView({ config, articles }: ViewProps) {
 
 function ApiCategory({ config }: { config: CategoryConfig }) {
     const { status, articles, error, retry } = useCategoryNews(config.slug, loadCategoryNews);
+    usePageTitle(status === 'error' ? 'Không thể tải tin | ' + config.title : config.pageTitle);
     const classic = config.layout === 'classic';
-    const viewArticles = useMemo(() => classic ? articles.map((article) => article.path ? article : {
-        ...article, path: categoryArticlePath(config.path, article.id),
-    }) : articles, [articles, classic, config.path]);
+    const viewArticles = useMemo(() => classic ? articles.map((article) => ({
+        ...article,
+        path: article.path || categoryArticlePath(config.path, article.id),
+        summary: getCategorySummary(config.path, article.summary),
+    })) : articles, [articles, classic, config.path]);
     if (status !== 'ready') {
         if (classic) {
             return <ClassicCategory config={config}>
                 <div className="category-layout">
-                    <div className="category-layout__main"><CategoryStates status={status} error={error} onRetry={retry} /></div>
+                    <div className="category-layout__main"><CategoryStates status={status} error={getCategoryLoadError(config.path, error)} onRetry={retry} /></div>
                     <CategorySidebar config={config} />
                 </div>
             </ClassicCategory>;
@@ -73,9 +74,9 @@ function ClassicCategory({ config, ...content }: { config: CategoryConfig } & (
 )) {
     const [searchParams] = useSearchParams();
     const activeSection = config.filterSections ? searchParams.get('muc') || '' : '';
-    return <main id="main-content" tabIndex={-1} className={`category-page${config.filterSections ? ' category-page--filterable' : ''}`}>
+    return <main id="main-content" tabIndex={-1} data-desk={hasCategorySourceNotice(config.path) ? config.slug : undefined} className={`category-page${config.filterSections ? ' category-page--filterable' : ''}`}>
         <CategoryHeader config={config} /><CategoryNavigation config={config} activeSection={activeSection} />
-        <div className="category-demo"><strong>{categoryMessages.demo}</strong><p>{config.demoDescription || categoryMessages.demoDescription}</p></div>
+        <div className="category-demo"><strong>{hasCategorySourceNotice(config.path) ? categorySourceNoticeTitle : categoryMessages.demo}</strong><p>{config.demoDescription || categoryMessages.demoDescription}</p></div>
         {'children' in content ? content.children
             : <ClassicContent key={activeSection} config={config} articles={content.articles} activeSection={activeSection} />}
     </main>;
@@ -119,13 +120,20 @@ function ClassicContent({ config, articles, activeSection }: ViewProps & { activ
 }
 
 function SectionCategory({ config, articles }: ViewProps) {
-    const [tab, setTab] = useState(0);
+    const [params, setParams] = useSearchParams();
+    const [savedIds, setSavedIds] = useState<Set<string | number>>(() => new Set());
     const isThoiSu = config.layout === 'thoi-su';
     const tabs = isThoiSu ? [...config.subcategories] : ['Tất cả', ...config.subcategories];
 
+    const tab = Math.max(0, tabs.indexOf(params.get('muc') ?? ''));
+    function setTab(index: number) {
+        const next = new URLSearchParams(params);
+        if (index) next.set('muc', tabs[index]);
+        else next.delete('muc');
+        setParams(next, { preventScrollReset: true });
+    }
     const selectedSection = tabs[tab];
-    const selectedArticles = tab === 0 ? articles : isThoiSu && selectedSection === 'Nổi bật'
-        ? articles.slice(0, 4) : articles.filter((article) => article.section === selectedSection);
+    const selectedArticles = tab === 0 ? articles : articles.filter((article) => article.section === selectedSection);
     const items = selectedArticles.map((article) => toSectionArticle(article, config.path));
     return <main id="main-content" tabIndex={-1} className="container sec-page">
         {isThoiSu && (
@@ -140,7 +148,7 @@ function SectionCategory({ config, articles }: ViewProps) {
         )}
         <div className="category-demo"><strong>{categoryMessages.demo}</strong><p>{categoryMessages.demoDescription}</p></div>
         {items.length === 0 ? <CategoryEmpty /> : isThoiSu
-            ? <ThoiSuLayout key={tab} articles={items} hot={items.slice(0, 4)} />
+            ? <ThoiSuLayout key={tab} savedIds={savedIds} setSavedIds={setSavedIds} articles={items} hot={items.slice(0, 4)} />
             : <MagazineLayout articles={items} />}
     </main>;
 }

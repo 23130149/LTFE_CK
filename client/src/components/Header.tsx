@@ -1,7 +1,8 @@
-import { useEffect, useRef, useState } from 'react'
-import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Link, NavLink, useLocation, useNavigate, useRevalidator, useRouteLoaderData } from 'react-router-dom'
 import { headerLinks, menu, sectionLinks } from '../data/menu.ts'
-import { newsArticlePath, routes } from '../routing/routes.ts'
+import { fetchCategoryIndex, indexArticles, searchArticles } from '../services/articleSearch.ts'
+import { routes } from '../routing/routes.ts'
 import { useAppSelector } from '../store/hooks.ts'
 import { selectNewsArticles } from '../store/slice/NewsSlice.ts'
 
@@ -41,6 +42,7 @@ function UtilityIcon({ kind }: { kind: string }) {
 
 export default function Header() {
     const directory = useRef<HTMLDivElement>(null)
+    const searchToggle = useRef<HTMLButtonElement>(null)
     const searchInput = useRef<HTMLInputElement>(null)
     const [searchOpen, setSearchOpen] = useState(false)
     const [query, setQuery] = useState('')
@@ -50,13 +52,29 @@ export default function Header() {
 
     useEffect(() => { if (searchOpen) searchInput.current?.focus() }, [searchOpen])
 
-    const trimmed = query.trim().toLowerCase()
-    const matches = trimmed
-        ? articles.filter((a) => a.title.toLowerCase().includes(trimmed)
-            || a.zone.toLowerCase().includes(trimmed)
-            || a.sapo.toLowerCase().includes(trimmed)
-            || a.content?.some((paragraph) => paragraph.toLowerCase().includes(trimmed))).slice(0, 6)
-        : []
+    const { newsError } = useRouteLoaderData('root') as { newsError: string }
+    const revalidator = useRevalidator()
+    const [catalog, setCatalog] = useState<Awaited<ReturnType<typeof fetchCategoryIndex>>>()
+    useEffect(() => {
+        if (!searchOpen || catalog) return
+        const controller = new AbortController()
+        fetchCategoryIndex(controller.signal).then(result => {
+            if (!controller.signal.aborted) setCatalog(result)
+        }).catch(() => {
+            if (!controller.signal.aborted) setCatalog({ entries: [], missing: ['chuyên mục'] })
+        })
+        return () => controller.abort()
+    }, [searchOpen, catalog])
+
+    const index = useMemo(() => catalog ? indexArticles(catalog.entries, articles) : [], [articles, catalog])
+    const trimmed = query.trim()
+    const loading = !catalog || revalidator.state === 'loading'
+    const incomplete = newsError || catalog?.missing.length
+    const matches = loading ? [] : searchArticles(index, trimmed)
+    function retry() {
+        setCatalog(undefined)
+        if (newsError) void revalidator.revalidate()
+    }
 
     return (
         <>
@@ -78,6 +96,7 @@ export default function Header() {
                             type="button"
                             className="site-masthead__icon-btn"
                             aria-label="Tìm kiếm tin tức"
+                            ref={searchToggle}
                             aria-expanded={searchOpen}
                             onClick={() => setSearchOpen((v) => !v)}
                         >
@@ -86,21 +105,28 @@ export default function Header() {
                         <Link className="site-masthead__icon-btn" to={routes.community} aria-label="Bạn đọc & Cộng đồng" title="Bạn đọc">
                             <span className="account-icon" aria-hidden="true" />
                         </Link>
-                        <Link className="site-masthead__subscribe" to={routes.guides}>Đăng ký Tuổi Trẻ Sao</Link>
+                        <Link className="site-masthead__subscribe" to={routes.latest}>Tin mới nhất</Link>
                     </nav>
                 </div>
 
                 {searchOpen && (
-                    <div className="site-search-bar">
+                    <div className="site-search-bar" onKeyDown={event => {
+                        if (event.key === 'Escape') {
+                            setSearchOpen(false)
+                            searchToggle.current?.focus()
+                        }
+                    }}>
                         <div className="container site-search-bar__inner">
                             <form
                                 className="site-search-bar__form"
                                 onSubmit={(e) => {
                                     e.preventDefault()
-                                    if (matches[0]) {
+                                    if (matches[0] && matches[0].headline === matches[1]?.headline) {
+                                        document.querySelector<HTMLAnchorElement>('.site-search-bar__results a')?.focus()
+                                    } else if (matches[0]) {
                                         setSearchOpen(false)
                                         setQuery('')
-                                        navigate(newsArticlePath(matches[0].id))
+                                        navigate(matches[0].path)
                                     }
                                 }}
                             >
@@ -112,21 +138,28 @@ export default function Header() {
                                     placeholder="Nhập từ khóa tìm kiếm tin tức, chuyên mục..."
                                     aria-label="Tìm kiếm tin tức"
                                 />
-                                <button type="button" onClick={() => setSearchOpen(false)} aria-label="Đóng tìm kiếm">Đóng</button>
+                                <button type="button" onClick={() => { setSearchOpen(false); searchToggle.current?.focus() }} aria-label="Đóng tìm kiếm">Đóng</button>
                             </form>
                             {trimmed && (
                                 <ul className="site-search-bar__results">
-                                    {matches.length > 0 ? matches.map((item) => (
-                                        <li key={item.id}>
+                                    <li role="status" className="site-search-bar__empty" hidden={!loading && !incomplete && matches.length > 0}>
+                                        {loading ? 'Đang tải danh sách tin…' : incomplete ? <>
+                                            {index.length ? 'Chỉ tìm được trong một số nguồn tin.' : 'Không thể tải dữ liệu tìm kiếm.'}
+                                            {' '}<button type="button" onClick={retry}>Thử lại</button>
+                                        </> : !matches.length && <>Không tìm thấy bài viết phù hợp với “{trimmed}”.</>}
+                                    </li>
+                                    {matches.map((item) => (
+                                        <li key={item.path}>
                                             <Link
-                                                to={newsArticlePath(item.id)}
+                                                to={item.path}
                                                 onClick={() => { setSearchOpen(false); setQuery('') }}
                                             >
                                                 <span className="site-search-bar__zone">{item.zone}</span>
-                                                <span>{item.title}</span>
+                                                <span>{item.title}{matches.some(other => other.path !== item.path && other.headline === item.headline)
+                                                    && <small> · {item.summary}</small>}</span>
                                             </Link>
                                         </li>
-                                    )) : <li className="site-search-bar__empty">Không tìm thấy bài viết phù hợp với “{query.trim()}”.</li>}
+                                    ))}
                                 </ul>
                             )}
                         </div>

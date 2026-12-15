@@ -2,6 +2,7 @@ import { communityPolls, communityPosts, communityTopics } from '../data/communi
 import type { CommunityBrowserState, CommunityComment, CommunityPost, CommunityPostInput } from '../types/community.ts';
 
 export const communityStorageKey = 'ltfe-ck:community:v1';
+export const communityStorageLimit = 400_000;
 export const communityLimits = { posts: 30, comments: 200, title: 160, content: 5000, author: 40, comment: 1000 } as const;
 const record = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value);
 const text = (value: unknown, max: number): value is string => typeof value === 'string' && value.trim().length > 0 && value.length <= max;
@@ -54,21 +55,13 @@ export function parseCommunityState(value: unknown): CommunityBrowserState | nul
     };
 }
 
-export function readCommunityState(): { state: CommunityBrowserState; warning: string } {
-    const state: CommunityBrowserState = { version: 1, posts: [], comments: [], memberships: ['sinh-vien', 'cong-nghe'], likes: [], votes: {} };
+export function writeCommunityState(state: CommunityBrowserState, previous: { raw: string | null; local: CommunityBrowserState }) {
     try {
-        const raw = localStorage.getItem(communityStorageKey);
-        if (!raw) return { state, warning: '' };
-        if (raw.length > 400_000) throw new Error('oversized');
-        const parsed = parseCommunityState(JSON.parse(raw));
-        if (!parsed) throw new Error('invalid');
-        return { state: parsed, warning: '' };
-    } catch {
-        return { state, warning: 'Không đọc được dữ liệu demo đã lưu. Trang dùng dữ liệu ban đầu; thao tác mới sẽ thử lưu lại trên trình duyệt này.' };
-    }
-}
-
-export function writeCommunityState(state: CommunityBrowserState): boolean {
-    try { const raw = JSON.stringify(state); if (raw.length > 400_000) return false; localStorage.setItem(communityStorageKey, raw); return true; }
-    catch { return false; }
+        const raw = JSON.stringify(state);
+        if (raw.length > communityStorageLimit) return undefined;
+        if (localStorage.getItem(communityStorageKey) !== previous.raw) return 'changed';
+        if (raw === (previous.raw ?? JSON.stringify(previous.local))) return previous;
+        localStorage.setItem(communityStorageKey, raw);
+        return { raw, local: state };
+    } catch { return undefined; }
 }

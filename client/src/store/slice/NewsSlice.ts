@@ -30,7 +30,7 @@ export function saveNewsViews(views: NewsViews) {
     try {
         localStorage.setItem(storageKey, JSON.stringify(views))
     } catch {
-        // Redux keeps the count for the current session when storage is unavailable.
+        //Redux giữ count cho session hiện tại khi storage không khả dụng
     }
 }
 
@@ -62,8 +62,14 @@ export function getNewsViewCount(article: Article, views: NewsViews) {
     return (article.demoViews ?? 0) + (views[article.id] ?? 0)
 }
 
+export const selectGuides = createSelector([selectNewsArticles], articles => articles.filter(article => article.guide))
+export const selectNewsTopics = createSelector([selectNewsArticles], articles =>
+    [...new Set(articles.flatMap(article => article.topics ?? []))],
+)
+
 function newestFirst(a: Article, b: Article) {
-    return (Date.parse(b.publishedAt ?? '') || 0) - (Date.parse(a.publishedAt ?? '') || 0)
+    if (!a.publishedAt || !b.publishedAt) return Number(Boolean(b.publishedAt)) - Number(Boolean(a.publishedAt))
+    return Date.parse(b.publishedAt) - Date.parse(a.publishedAt)
 }
 
 export const selectLatestNews = createSelector([selectNewsArticles], articles => articles.toSorted(newestFirst))

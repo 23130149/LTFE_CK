@@ -40,9 +40,9 @@ export default function EditorialSectionPage({ section }: { section: EditorialSe
 
     useEffect(() => {
         const previous = document.title;
-        document.title = `${section.title} - Tuổi Trẻ Online`;
+        document.title = status === 'error' ? `Không thể tải tin | ${section.title}` : `${section.title} | Trang độc lập`;
         return () => { document.title = previous; };
-    }, [section.title]);
+    }, [section.title, status]);
 
     function selectTopic(next: string) {
         setVisibleCount(4);
@@ -126,9 +126,11 @@ export function EditorialArticleDetail({ section }: { section: EditorialSection 
 
     useEffect(() => {
         const previous = document.title;
-        document.title = article ? `${article.title} - ${section.title} - Tuổi Trẻ Online` : section.title;
+        document.title = article ? article.title + ' | ' + section.title
+            : status === 'error' ? 'Không thể tải bài | ' + section.title
+            : status === 'ready' ? 'Không tìm thấy bài viết | ' + section.title : section.title;
         return () => { document.title = previous; };
-    }, [article, section.title]);
+    }, [article, section.title, status]);
 
     if (status !== 'ready') {
         return <main className="category-page editorial-detail" id="main-content" tabIndex={-1}>

@@ -6,6 +6,7 @@ export interface Article {
     time: string;
     image: string;
     publishedAt?: string;
+    canonicalPath?: string;
     content?: string[];
     demoViews?: number;
     guide?: boolean;

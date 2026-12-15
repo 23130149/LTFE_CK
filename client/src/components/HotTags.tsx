@@ -1,17 +1,21 @@
 import { Link } from 'react-router-dom'
 import { hotTags } from '../data/menu.ts'
+import { useAppSelector } from '../store/hooks.ts'
+import { selectNewsTopics } from '../store/slice/NewsSlice.ts'
 import { newsTopicPath, routes } from '../routing/routes.ts'
 
 export default function HotTags() {
+    const available = useAppSelector(selectNewsTopics)
+    const topics = hotTags.filter(topic => available.includes(topic))
     return (
         <div className="container">
             <div className="section__ht-flex">
-                <span className="btn-nn">
+                {topics.length > 0 && <span className="btn-nn">
                     <span className="btn-nn__dot" aria-hidden="true" />
                     Chủ đề nổi bật
-                </span>
+                </span>}
                 <div className="list-tag">
-                    {hotTags.map((t) => <Link key={t} to={newsTopicPath(t)} className="item">{t}</Link>)}
+                    {topics.map((t) => <Link key={t} to={newsTopicPath(t)} className="item">{t}</Link>)}
                 </div>
                 <div className="ht-actions">
                     <Link to={routes.community} className="ht-action-pill">Hotline: 0918.033.133</Link>

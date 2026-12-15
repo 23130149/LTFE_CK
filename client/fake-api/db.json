@@ -14,7 +14,8 @@
       "sapo": "Nhiều dịch vụ công đã được đưa lên nền tảng trực tuyến, rút ngắn thời gian chờ.",
       "zone": "Thời sự",
       "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news2/480/300"
+      "image": "https://picsum.photos/seed/news2/480/300",
+      "topics": ["Thủ tục hành chính", "Chuyển đổi số"]
     },
     {
       "id": 3,
@@ -54,7 +55,8 @@
       "sapo": "Bộ phận một cửa được nâng cấp để người dân nộp hồ sơ thuận tiện hơn.",
       "zone": "Thời sự",
       "time": "07:18 01/11/2026",
-      "image": "https://picsum.photos/seed/news7/480/300"
+      "image": "https://picsum.photos/seed/news7/480/300",
+      "topics": ["Thủ tục hành chính"]
     },
     {
       "id": 8,
@@ -86,7 +88,8 @@
       "sapo": "Thị trường Mỹ giảm mạnh trong phiên giao dịch đầu tuần sau kết quả bầu cử.",
       "zone": "Thế giới",
       "time": "09:26 03/11/2026",
-      "image": "https://picsum.photos/seed/news11/480/300"
+      "image": "https://picsum.photos/seed/news11/480/300",
+      "topics": ["Chứng khoán"]
     },
     {
       "id": 12,
@@ -134,7 +137,8 @@
       "sapo": "Xe đã bán nhưng chưa hoàn tất thủ tục thu hồi đăng ký, người đứng tên vẫn nhận thông báo.",
       "zone": "Pháp luật",
       "time": "07:00 01/11/2026",
-      "image": "https://picsum.photos/seed/news17/480/300"
+      "image": "https://picsum.photos/seed/news17/480/300",
+      "topics": ["An toàn giao thông"]
     },
     {
       "id": 18,
@@ -142,7 +146,8 @@
       "sapo": "Cơ quan công an đang làm rõ hành vi chèn ép trên phố.",
       "zone": "Pháp luật",
       "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news18/480/300"
+      "image": "https://picsum.photos/seed/news18/480/300",
+      "topics": ["An toàn giao thông"]
     },
     {
       "id": 19,
@@ -174,7 +179,8 @@
       "sapo": "Gia đình được yêu cầu có mặt để làm việc với cơ quan chức năng.",
       "zone": "Pháp luật",
       "time": "09:05 06/11/2026",
-      "image": "https://picsum.photos/seed/news22/480/300"
+      "image": "https://picsum.photos/seed/news22/480/300",
+      "topics": ["An toàn giao thông"]
     },
     {
       "id": 23,
@@ -238,7 +244,8 @@
       "sapo": "Thanh khoản tăng và nhiều mã vốn hóa lớn đồng loạt đi lên.",
       "zone": "Kinh doanh",
       "time": "09:05 06/11/2026",
-      "image": "https://picsum.photos/seed/news30/480/300"
+      "image": "https://picsum.photos/seed/news30/480/300",
+      "topics": ["Chứng khoán"]
     },
     {
       "id": 31,
@@ -262,7 +269,8 @@
       "sapo": "Nhiều trường thử nghiệm công cụ AI hỗ trợ học tập và chấm bài.",
       "zone": "Công nghệ",
       "time": "07:00 01/11/2026",
-      "image": "https://picsum.photos/seed/news33/480/300"
+      "image": "https://picsum.photos/seed/news33/480/300",
+      "topics": ["Trí tuệ nhân tạo"]
     },
     {
       "id": 34,
@@ -270,7 +278,9 @@
       "sapo": "Người dùng có thể xác thực nhanh hơn trên thiết bị di động.",
       "zone": "Công nghệ",
       "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news34/480/300"
+      "image": "https://picsum.photos/seed/news34/480/300",
+      "guide": true,
+      "topics": ["Chuyển đổi số"]
     },
     {
       "id": 35,
@@ -294,7 +304,9 @@
       "sapo": "Người dân nên kiểm tra kỹ đường dẫn trước khi nhập thông tin.",
       "zone": "Công nghệ",
       "time": "08:52 05/11/2026",
-      "image": "https://picsum.photos/seed/news37/480/300"
+      "image": "https://picsum.photos/seed/news37/480/300",
+      "guide": true,
+      "topics": ["Lừa đảo ngân hàng"]
     },
     {
       "id": 38,
@@ -318,7 +330,9 @@
       "sapo": "Hồ sơ bệnh án điện tử giúp bệnh nhân không phải mang giấy tờ.",
       "zone": "Công nghệ",
       "time": "08:31 02/11/2026",
-      "image": "https://picsum.photos/seed/news40/480/300"
+      "image": "https://picsum.photos/seed/news40/480/300",
+      "guide": true,
+      "topics": ["Chuyển đổi số"]
     },
     {
       "id": 41,
@@ -2408,7 +2422,12 @@
         "image": {
           "src": "https://picsum.photos/seed/kd06/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        }
+        },
+        "content": [
+          "Phiên giao dịch đầu tuần ghi nhận thanh khoản tăng so với phiên trước. Nhóm cổ phiếu ngân hàng là điểm sáng khi nhiều mã vốn hóa lớn cùng đi lên, kéo chỉ số chung tăng điểm.",
+          "Nhà đầu tư cho biết dòng tiền tập trung vào các cổ phiếu có nền tảng tài chính ổn định và kết quả kinh doanh được cải thiện. Một số mã có biến động mạnh do khối lượng giao dịch lớn trong thời gian ngắn.",
+          "Các chuyên gia khuyến nghị nhà đầu tư theo dõi thông tin công bố từ doanh nghiệp và cân nhắc rủi ro trước khi ra quyết định. Đây là nội dung minh họa, không phải khuyến nghị đầu tư."
+        ]
       },
       {
         "id": "kd-07",
@@ -2419,7 +2438,12 @@
         "image": {
           "src": "https://picsum.photos/seed/kd07/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        }
+        },
+        "content": [
+          "Nhiều doanh nghiệp xuất khẩu đang điều chỉnh chiến lược sau những biến động trong thương mại quốc tế. Thay vì phụ thuộc vào một vài thị trường lớn, họ tìm kiếm khách hàng mới ở các khu vực khác nhau.",
+          "Việc đa dạng hóa thị trường đòi hỏi doanh nghiệp đầu tư thêm vào chứng nhận chất lượng, đóng gói và tiếp thị. Một số công ty hợp tác với hiệp hội ngành để chia sẻ thông tin và giảm chi phí tìm hiểu thị trường.",
+          "Lãnh đạo nhiều doanh nghiệp cho rằng việc chuẩn bị sớm giúp giảm rủi ro khi có thay đổi chính sách. Họ cũng nhấn mạnh tầm quan trọng của việc theo dõi thường xuyên các quy định của nước nhập khẩu."
+        ]
       },
       {
         "id": "kd-08",
@@ -2430,7 +2454,12 @@
         "image": {
           "src": "https://picsum.photos/seed/kd08/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        }
+        },
+        "content": [
+          "Các cụm kho bãi và trung tâm phân phối mới đang được quy hoạch ở nhiều địa phương. Mục tiêu là rút ngắn thời gian vận chuyển và giảm chi phí logistics cho hàng hóa đi và đến khu vực.",
+          "Với doanh nghiệp địa phương, hạ tầng này mở ra cơ hội kết nối với chuỗi cung ứng lớn hơn. Tuy nhiên, nhiều đơn vị nhỏ vẫn cần hỗ trợ về vốn, công nghệ quản lý kho và đào tạo nhân lực.",
+          "Chính quyền địa phương cho biết sẽ phối hợp với cơ quan chức năng để công khai quỹ đất và điều kiện đầu tư. Đây là tình huống minh họa."
+        ]
       }
     ],
     "cong-nghe": [
@@ -2537,7 +2566,7 @@
         "content": [
           "Một trung tâm dữ liệu mới đang được xây dựng tại khu vực miền Nam, với mục tiêu cung cấp hạ tầng điện toán đám mây cho doanh nghiệp và cơ quan trong vùng. Dự án được triển khai theo từng giai đoạn để đảm bảo tiến độ.",
           "Theo kế hoạch, trung tâm sẽ có hệ thống làm mát tiết kiệm năng lượng, đường truyền dự phòng và khả năng mở rộng khi nhu cầu lưu trữ tăng. Các doanh nghiệp nhỏ được kỳ vọng sử dụng dịch vụ với chi phí thấp hơn so với tự đầu tư máy chủ.",
-          "Chủ đầu tư cho biết sẽ công bố lộ trình và tiêu chuẩn an toàn dữ liệu trước khi đưa vào vận hành. Đây là nội dung minh họa dành cho bản demo học tập."
+          "Chủ đầu tư cho biết sẽ công bố lộ trình và tiêu chuẩn an toàn dữ liệu trước khi đưa vào vận hành. Đây là tình huống giả định."
         ]
       },
       {
@@ -2578,7 +2607,7 @@
         "id": "nd-01",
         "path": "/nha-dat/bai/nd-01",
         "title": "Tìm chốn an cư: nhìn xa hơn diện tích một căn nhà",
-        "summary": "Kết nối giao thông, tiện ích và khoảng xanh là những góc nhìn trong câu chuyện lựa chọn nơi ở của bản demo.",
+        "summary": "Kết nối giao thông, tiện ích và khoảng xanh là những yếu tố được cân nhắc khi chọn nơi ở trong tình huống giả định này.",
         "section": "Thị trường",
         "image": {
           "src": "/images/real-estate/city.svg",
@@ -2587,7 +2616,7 @@
         "publishedAt": "2026-11-06T08:59:00+07:00",
         "content": [
           "Trong tình huống minh họa, một gia đình so sánh hai khu ở bằng lịch sinh hoạt mỗi ngày: đường đi làm, thời gian đưa trẻ đến trường và khoảng cách đến công viên. Bảng so sánh giúp họ mô tả nhu cầu trước khi xem từng căn nhà.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2603,7 +2632,7 @@
         "publishedAt": "2026-11-06T08:58:00+07:00",
         "content": [
           "Ví dụ học tập chia ngân sách thành các nhóm: khoản mua nhà, nội thất, chi phí sinh hoạt và tiền dự phòng. Không có giá bán, lãi suất hay lời mời giao dịch nào được đưa ra trong tình huống này.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2619,7 +2648,7 @@
         "publishedAt": "2026-11-06T08:57:00+07:00",
         "content": [
           "Bài minh họa đặt hai tài liệu cạnh nhau để người đọc nhận ra sự khác biệt về đơn vị phát hành, ngày cập nhật và phạm vi thông tin. Khi có nhu cầu thực tế, người đọc cần đối chiếu tại cơ quan có thẩm quyền.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2634,8 +2663,8 @@
         },
         "publishedAt": "2026-11-06T08:56:00+07:00",
         "content": [
-          "Đồ án minh họa một khu ở không có địa chỉ thương mại hay chủ đầu tư thật. Các ý tưởng được dùng để thảo luận cách bố trí đường đi, ghế nghỉ và khoảng cách giữa nhà ở với không gian công cộng.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Tình huống minh họa một khu ở giả định, không gắn với địa chỉ thương mại hay chủ đầu tư có thật. Các ý tưởng được dùng để thảo luận cách bố trí đường đi, ghế nghỉ và khoảng cách giữa nhà ở với không gian công cộng.",
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2651,7 +2680,7 @@
         "publishedAt": "2026-11-06T08:55:00+07:00",
         "content": [
           "Nhân vật giả định trong bài thử đi từ căn nhà đến nơi làm việc vào nhiều khung giờ. Họ ghi nhận hiện trạng phòng và các khoản chi được trao đổi, thay vì chỉ lưu mức thuê trên tin giới thiệu.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2667,14 +2696,14 @@
         "publishedAt": "2026-11-06T08:54:00+07:00",
         "content": [
           "Với mặt bằng giả định, người đọc có thể đánh dấu lối di chuyển từ bếp đến bàn ăn và từ phòng ngủ đến ban công. Đây là bài tập đọc không gian, không phải bản vẽ thi công hay hồ sơ pháp lý.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
         "id": "nd-07",
         "path": "/nha-dat/bai/nd-07",
         "title": "Thông tin nhà ở xã hội: kiểm tra nguồn trước khi chia sẻ",
-        "summary": "Tình huống demo nhắc người đọc tìm thông báo chính thức thay vì chuyển tiếp thông tin chưa rõ nguồn.",
+        "summary": "Tình huống giả định gợi ý cách tìm thông báo chính thức trước khi chuyển tiếp thông tin chưa rõ nguồn.",
         "section": "Chính sách",
         "image": {
           "src": "/images/real-estate/apartments.svg",
@@ -2683,7 +2712,7 @@
         "publishedAt": "2026-11-06T08:53:00+07:00",
         "content": [
           "Ví dụ không đưa ra điều kiện hưởng chính sách, thời hạn nộp hay danh sách dự án. Với hồ sơ thực tế, người đọc cần xem thông báo đang có hiệu lực của cơ quan phụ trách và đơn vị tiếp nhận.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2699,7 +2728,7 @@
         "publishedAt": "2026-11-06T08:52:00+07:00",
         "content": [
           "Mô hình học tập tách đường đi bộ khỏi vị trí xe ra vào và nối sân chơi với sảnh căn hộ. Bài viết chỉ giới thiệu ý tưởng thiết kế, không mô tả một dự án đang mở bán.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2715,7 +2744,7 @@
         "publishedAt": "2026-11-06T08:51:00+07:00",
         "content": [
           "Bảng so sánh của hộ gia đình giả định có thêm cột thời gian di chuyển, phương tiện và khả năng tiếp cận dịch vụ. Không có số liệu thị trường hay dự báo giá nào được suy ra từ ví dụ.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2731,7 +2760,7 @@
         "publishedAt": "2026-11-06T08:50:00+07:00",
         "content": [
           "Trong bài tập, người xem lần lượt ghi nhận bề mặt tường, cửa, thiết bị và tài liệu được cung cấp. Nếu phát sinh vấn đề thực tế, nội dung cần được đối chiếu với thỏa thuận và hướng dẫn chuyên môn phù hợp.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2747,7 +2776,7 @@
         "publishedAt": "2026-11-06T08:49:00+07:00",
         "content": [
           "Hai văn bản hư cấu được dùng trong ví dụ: một bản lấy ý kiến và một tài liệu hướng dẫn đã công bố. Bài không trích dẫn hay khẳng định hiệu lực của bất kỳ quy định nhà đất cụ thể nào.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2763,7 +2792,7 @@
         "publishedAt": "2026-11-06T08:48:00+07:00",
         "content": [
           "Nhóm thiết kế giả định thu thập mong muốn về chỗ nghỉ chân và lối đi thông thoáng trước khi phác thảo phương án. Ví dụ không liên quan đến quyết định cải tạo hay di dời tại địa phương cụ thể.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2779,7 +2808,7 @@
         "publishedAt": "2026-11-06T08:47:00+07:00",
         "content": [
           "Căn nhà trong hình chỉ là minh họa. Câu chuyện gợi mở việc xem xét vị trí đồ dùng, khoảng mở và nhu cầu riêng của từng người khi lập danh sách tiêu chí về nơi ở.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2795,7 +2824,7 @@
         "publishedAt": "2026-11-06T08:46:00+07:00",
         "content": [
           "Nhóm bạn giả định lập một danh sách câu hỏi về giờ sinh hoạt, thiết bị dùng chung và cách ghi nhận thanh toán. Ví dụ không thay thế hợp đồng hoặc ý kiến tư vấn cho một giao dịch thật.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2810,15 +2839,15 @@
         },
         "publishedAt": "2026-11-06T08:45:00+07:00",
         "content": [
-          "Bài demo không xác định bộ hồ sơ bắt buộc cho một thủ tục cụ thể. Người đọc có thể dùng ví dụ để hình dung cách lưu thông tin, sau đó tra cứu yêu cầu thực tế ở cơ quan tiếp nhận.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Ví dụ minh họa cách lưu thông tin. Để biết giấy tờ cần nộp cho từng thủ tục, người đọc có thể tra cứu yêu cầu của cơ quan tiếp nhận.",
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
         "id": "nd-16",
         "path": "/nha-dat/bai/nd-16",
         "title": "Thiết kế khu ở gắn với điểm dừng giao thông công cộng",
-        "summary": "Đồ án giả định kết nối sảnh nhà, vỉa hè và điểm dừng bằng một tuyến đi bộ ngắn, dễ nhận biết.",
+        "summary": "Trong phương án giả định, một tuyến đi bộ ngắn, dễ nhận biết kết nối sảnh nhà, vỉa hè và điểm dừng.",
         "section": "Dự án",
         "image": {
           "src": "/images/real-estate/city.svg",
@@ -2827,7 +2856,7 @@
         "publishedAt": "2026-11-06T08:44:00+07:00",
         "content": [
           "Sơ đồ được xây dựng để thảo luận cách tiếp cận giao thông trong khu ở. Không có tuyến đường, mốc tiến độ, quyết định đầu tư hay thông tin quy hoạch thực tế được công bố trong bài.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2843,7 +2872,7 @@
         "publishedAt": "2026-11-06T08:43:00+07:00",
         "content": [
           "Ba nhân vật hư cấu cùng xem một căn hộ nhưng sắp xếp mức ưu tiên khác nhau. Câu chuyện nhấn mạnh việc mô tả nhu cầu cá nhân, không xếp hạng hay quảng bá một sản phẩm bất động sản.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2859,7 +2888,7 @@
         "publishedAt": "2026-11-06T08:42:00+07:00",
         "content": [
           "Tình huống học tập gợi ý ghi lại câu hỏi về thời điểm chụp, góc chụp và phần không gian chưa xuất hiện. Hình ảnh trên website này là minh họa tự tạo, không phải ảnh của một căn nhà có thật.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2875,7 +2904,7 @@
         "publishedAt": "2026-11-06T08:41:00+07:00",
         "content": [
           "Ví dụ dùng phiếu ghi chú trống, không đưa mức phí, thời hạn giải quyết hay điều kiện pháp lý. Thông tin thủ tục thật cần được xác nhận trên kênh chính thức vào thời điểm thực hiện.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       },
       {
@@ -2890,8 +2919,8 @@
         },
         "publishedAt": "2026-11-06T08:40:00+07:00",
         "content": [
-          "Phương án minh họa bố trí chỗ ngồi có bóng mát gần lối đi và khoảng sinh hoạt mở. Đây là ý tưởng trong đồ án, không phải tiện ích đã xây dựng hay cam kết của chủ đầu tư.",
-          "Nội dung được biên soạn riêng cho bản demo học tập. Nhân vật, mô hình và thời gian đăng là minh họa; bài viết không phải bản tin, tư vấn pháp lý hoặc thông tin giao dịch bất động sản."
+          "Phương án giả định bố trí chỗ ngồi có bóng mát gần lối đi và khoảng sinh hoạt mở. Đây là ý tưởng minh họa, không đại diện cho tiện ích đã xây dựng hay cam kết của chủ đầu tư.",
+          "Nhân vật, mô hình và thời điểm đăng đều là chi tiết minh họa. Đây là tình huống giả định, không cung cấp thông tin giao dịch bất động sản hay tư vấn pháp lý."
         ]
       }
     ],
@@ -2909,7 +2938,7 @@
         },
         "content": [
           "Trong câu chuyện minh họa này, các thành viên cùng viết ra những món mình thích và chia nhau việc chuẩn bị. Cuốn sổ trên bàn bếp lưu lại sở thích, lịch sinh hoạt và những nguyên liệu còn sẵn trong nhà.",
-          "Bữa ăn được kể như một sinh hoạt gia đình, không phải thực đơn có tác dụng chữa bệnh. Bài demo không đưa ra khẩu phần, chế độ ăn riêng hay lời khuyên dinh dưỡng cho tình trạng sức khỏe cụ thể."
+          "Bữa ăn trong câu chuyện minh họa một sinh hoạt gia đình. Bài viết không đưa ra khẩu phần hay chế độ ăn cho tình trạng sức khỏe cụ thể."
         ]
       },
       {
@@ -2925,7 +2954,7 @@
         },
         "content": [
           "Gia đình trong tình huống giả định dành một trang sổ cho lịch hẹn và một trang cho những điều muốn hỏi. Mỗi người ghi bằng lời của mình, để không bỏ quên câu hỏi khi trò chuyện với nhân viên y tế.",
-          "Đây là mô tả cách sắp xếp thông tin trong bản demo. Không có biểu đồ phát triển, đánh giá triệu chứng hay hướng dẫn dùng thuốc cho trẻ trong bài viết."
+          "Câu chuyện minh họa cách ghi chép thông tin trước buổi hẹn. Bài viết không cung cấp biểu đồ phát triển, đánh giá triệu chứng hay hướng dẫn dùng thuốc cho trẻ."
         ]
       },
       {
@@ -2964,7 +2993,7 @@
         "id": "sk-05",
         "path": "/suc-khoe/bai/sk-05",
         "title": "Đọc một tin sức khỏe: nhìn lại nguồn trước khi chia sẻ",
-        "summary": "Góc đọc tin trong bản demo đặt cạnh nhau tên nguồn, ngày đăng và ngữ cảnh của một thông tin.",
+        "summary": "Tình huống đọc tin minh họa cách xem tên nguồn, ngày đăng và ngữ cảnh của một thông tin.",
         "section": "Biết để khỏe",
         "publishedAt": "2026-11-08T14:30:00+07:00",
         "image": {
@@ -2996,7 +3025,7 @@
         "id": "sk-07",
         "path": "/suc-khoe/bai/sk-07",
         "title": "Cùng con kể lại một ngày bằng những bức tranh",
-        "summary": "Một buổi tối gia đình trong bản demo dành chỗ cho những câu chuyện nhỏ qua màu sắc và nét vẽ.",
+        "summary": "Trong một buổi tối gia đình giả định, những câu chuyện nhỏ được kể qua màu sắc và nét vẽ.",
         "section": "Mẹ & Bé",
         "publishedAt": "2026-11-08T09:00:00+07:00",
         "image": {
@@ -3005,7 +3034,7 @@
         },
         "content": [
           "Em bé trong câu chuyện chọn vẽ chiếc bàn ăn, còn người lớn vẽ góc đọc sách. Mỗi bức tranh trở thành một lời mời kể chuyện, không có chấm điểm hay so sánh với bạn khác.",
-          "Hoạt động này được viết như một cảnh sinh hoạt gia đình giả định. Bản demo không dùng tranh vẽ để đánh giá tâm lý, khả năng phát triển hoặc tình trạng sức khỏe của trẻ."
+          "Đây là một cảnh sinh hoạt gia đình giả định. Các bức vẽ chỉ minh họa hoạt động chung và không dùng để đánh giá tâm lý, sự phát triển hay sức khỏe của trẻ."
         ]
       },
       {
@@ -3021,7 +3050,7 @@
         },
         "content": [
           "Nhóm bạn trong bài cân nhắc trước khi đưa một cuộc trò chuyện riêng lên nhóm chung. Họ thống nhất rằng sự thuận tiện của người kể không thay thế cho ý kiến của người có thông tin được nhắc tới.",
-          "Bài viết không sử dụng hồ sơ, hình ảnh hay trải nghiệm sức khỏe của người thật. Các nhân vật được tạo cho giao diện đọc tin của đồ án."
+          "Các nhân vật là hư cấu. Bài viết không sử dụng hồ sơ, hình ảnh hay trải nghiệm sức khỏe của người thật."
         ]
       },
       {
@@ -3053,7 +3082,7 @@
         },
         "content": [
           "Trong câu chuyện, một nhóm đồng nghiệp để trống một khoảng thời gian giữa các cuộc họp. Người đọc sách, người ngồi bên cửa sổ; không ai cần biến khoảng nghỉ thành một nhiệm vụ phải hoàn thành.",
-          "Đây là một cảnh sinh hoạt tự biên soạn. Bài demo không khẳng định thời lượng nghỉ có tác dụng phòng hoặc điều trị một vấn đề sức khỏe."
+          "Câu chuyện minh họa một cảnh sinh hoạt giả định. Bài viết không đưa ra khuyến nghị về thời lượng nghỉ để phòng hoặc điều trị vấn đề sức khỏe."
         ]
       },
       {
@@ -3108,7 +3137,7 @@
         "id": "sk-14",
         "path": "/suc-khoe/bai/sk-14",
         "title": "Một tờ giấy hẹn dễ tìm trong túi hồ sơ",
-        "summary": "Câu chuyện nhỏ về việc sắp xếp lịch hẹn và tài liệu cá nhân trong bản demo phòng mạch.",
+        "summary": "Tình huống phòng mạch giả định minh họa cách sắp xếp lịch hẹn và tài liệu cá nhân.",
         "section": "Phòng mạch",
         "publishedAt": "2026-11-06T11:00:00+07:00",
         "image": {
@@ -3149,7 +3178,7 @@
         },
         "content": [
           "Người lên danh sách, người chuẩn bị bàn và người dọn sau bữa ăn cùng tham gia vào câu chuyện. Gia đình thử phân chia lại công việc để một người không phải đảm nhận toàn bộ.",
-          "Bản demo kể về sự phối hợp trong sinh hoạt, không hướng dẫn chế biến hay bảo quản thực phẩm theo tiêu chuẩn y tế. Tranh không quảng bá sản phẩm hoặc thực phẩm bổ sung."
+          "Câu chuyện minh họa cách phối hợp trong sinh hoạt. Bài viết không hướng dẫn chế biến, bảo quản thực phẩm theo tiêu chuẩn y tế hoặc quảng bá sản phẩm."
         ]
       },
       {
@@ -3165,7 +3194,7 @@
         },
         "content": [
           "Em bé trong bài chọn cuốn có bức tranh mình thích rồi kể một câu chuyện khác với dòng chữ. Người lớn lắng nghe và cùng đặt tên cho các nhân vật do con tưởng tượng ra.",
-          "Đây là cảnh sinh hoạt sáng tác cho đồ án. Bài không đặt mốc phát triển, đo khả năng đọc hoặc hứa hẹn tác dụng đối với sức khỏe trẻ em."
+          "Đây là một cảnh sinh hoạt giả định. Bài viết không đặt mốc phát triển, đo khả năng đọc hoặc đưa ra kết luận về sức khỏe trẻ em."
         ]
       },
       {
@@ -3197,7 +3226,7 @@
         },
         "content": [
           "Bản phác thảo của nhóm thiết kế đặt quầy tiếp đón cạnh bảng hướng dẫn và một hàng ghế. Các vị trí chỉ giúp kể câu chuyện về trải nghiệm tìm đường trong một không gian giả định.",
-          "Không có địa chỉ, số điện thoại hoặc dịch vụ khám thật gắn với sơ đồ. Bài demo không phải hướng dẫn vận hành hay thiết kế cơ sở khám chữa bệnh."
+          "Sơ đồ chỉ minh họa một phòng khám giả định. Sơ đồ không đại diện cho địa chỉ, số điện thoại hay dịch vụ khám có thật, và không dùng làm hướng dẫn thiết kế hoặc vận hành cơ sở khám chữa bệnh."
         ]
       },
       {
@@ -3213,7 +3242,7 @@
         },
         "content": [
           "Trong bài tập thiết kế trang tin, nhóm đặt nhãn cho một khối quảng cáo giả định rồi so sánh với khối bài viết. Các dòng chữ được sáng tác để xem người đọc có nhận ra mục đích của từng vùng hay không.",
-          "Không có sản phẩm, công dụng điều trị hay lời chứng thực nào được giới thiệu. Toàn bộ ví dụ nhằm thể hiện cách trình bày nội dung minh bạch trong giao diện của đồ án."
+          "Ví dụ giả định không giới thiệu sản phẩm, công dụng điều trị hay lời chứng thực."
         ]
       }
     ],
@@ -3254,7 +3283,7 @@
         "id": "gt-03",
         "path": "/gia-that/bai/gt-03",
         "title": "Đọc địa chỉ website trước khi điền biểu mẫu",
-        "summary": "Bản demo đặt một trang mô phỏng cạnh cuốn sổ địa chỉ để thực hành việc tìm đúng điểm đến.",
+        "summary": "Tình huống giả định đặt một trang web mô phỏng cạnh sổ địa chỉ để minh họa cách đối chiếu địa chỉ truy cập.",
         "section": "Chống tin giả, tin lừa đảo",
         "publishedAt": "2026-11-10T08:00:00+07:00",
         "image": {
@@ -3327,7 +3356,7 @@
         },
         "content": [
           "Tờ rơi do nhóm học tự thiết kế chứa ô minh họa mã QR, không có mã quét hoạt động. Nhóm bàn về việc xem địa chỉ đích và mục đích của trang trước khi nhập dữ liệu hoặc chấp nhận một yêu cầu.",
-          "Mã QR chỉ là cách chuyển thông tin, không tự chứng minh ai đứng sau trang đích. Bài demo không hướng người đọc tới một website thu thập dữ liệu và không kết luận về tờ rơi của tổ chức có thật."
+          "Mã QR chỉ là cách chuyển thông tin và tự nó không xác nhận được người vận hành trang đích. Tờ rơi trong tình huống này là hư cấu."
         ]
       },
       {
@@ -3375,7 +3404,7 @@
         },
         "content": [
           "Người học thảo luận cách ghi nhãn cho một hình minh họa tổng hợp trong tài liệu giả định. Họ đề xuất lưu thông tin người cung cấp, cách tạo được công bố và mục đích sử dụng thay vì trình bày hình như ảnh hiện trường.",
-          "Bài viết không cung cấp công cụ phát hiện AI và không kết luận nguồn gốc một ảnh thật. Chi tiết trông lạ chỉ tạo câu hỏi để tìm hiểu thêm; tranh SVG trên trang này được tự vẽ bằng mã cho đồ án."
+          "Chi tiết khác thường chỉ gợi câu hỏi để tìm hiểu thêm. Tranh là hình minh họa. Bài viết không cung cấp công cụ phát hiện AI hay kết luận về nguồn gốc của một bức ảnh có thật."
         ]
       },
       {
@@ -3391,7 +3420,7 @@
         },
         "content": [
           "Nhóm thiết kế một biểu mẫu trên giấy cho hoạt động đọc sách hư cấu. Các ô hỏi được rà lại để nhận ra thông tin nào phục vụ hoạt động, ô nào chưa có lý do rõ ràng và ai có thể xem dữ liệu.",
-          "Không có biểu mẫu thu thập dữ liệu hoạt động trên trang demo. Khi chưa rõ người nhận và cách sử dụng thông tin, nhân vật dừng điền và hỏi qua kênh độc lập; bài không đánh giá một dịch vụ có thật."
+          "Khi chưa rõ người nhận và cách sử dụng thông tin, nhân vật dừng điền biểu mẫu và hỏi qua một kênh độc lập. Biểu mẫu chỉ tồn tại trong tình huống giả định."
         ]
       },
       {
@@ -3455,7 +3484,7 @@
         },
         "content": [
           "Người hướng dẫn tự dựng hai tấm thẻ website không dùng thương hiệu thật. Các tấm thẻ có cùng bố cục nhưng phần mô tả người quản lý và mục đích lại khác nhau, giúp lớp tách hình thức khỏi nguồn gốc.",
-          "Bài demo không mô phỏng trang đăng nhập của doanh nghiệp thật. Người học chỉ ghi các điểm cần đối chiếu qua địa chỉ đã biết, không lấy logo hay màu sắc làm bảo đảm cho một yêu cầu cung cấp thông tin."
+          "Các trang trong tình huống đều là giả định. Người học ghi lại những điểm cần xác minh qua địa chỉ đã biết và không dựa vào logo hay màu sắc để đánh giá một yêu cầu cung cấp thông tin."
         ]
       },
       {
@@ -3519,7 +3548,7 @@
         },
         "content": [
           "Một cuộc hội thoại trên giấy dùng ký hiệu thay cho mã thật. Nhân vật nhận yêu cầu gửi lại ký hiệu đó nhưng chưa xác định được người liên hệ hoặc mục đích của yêu cầu, nên không tiếp tục chia sẻ.",
-          "Trang demo không có ô nhập mã hay chức năng xác thực. Câu chuyện minh họa việc giữ mã riêng tư và kiểm tra qua kênh đã biết, không tái hiện quy trình của một ngân hàng hoặc dịch vụ cụ thể."
+          "Câu chuyện minh họa việc giữ mã xác thực riêng tư và kiểm tra yêu cầu qua kênh đã biết. Tình huống không tái hiện quy trình của một ngân hàng hay dịch vụ cụ thể."
         ]
       },
       {

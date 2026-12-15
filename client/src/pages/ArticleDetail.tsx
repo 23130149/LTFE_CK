@@ -1,16 +1,24 @@
-import { useEffect, useRef } from 'react'
-import { Link, useLocation, useParams } from 'react-router-dom'
+import { useEffect, useRef, useState } from 'react'
+import { Link, Navigate, useLocation, useParams, useRouteLoaderData } from 'react-router-dom'
+import NewsLoadError from '../components/NewsLoadError.tsx'
 import { newsArticlePath, newsTopicPath, routes } from '../routing/routes.ts'
 import { useAppDispatch, useAppSelector } from '../store/hooks.ts'
 import { countArticleView, selectNewsArticles } from '../store/slice/NewsSlice.ts'
 
 export default function ArticleDetail() {
+    const { newsError } = useRouteLoaderData('root') as { newsError: string }
     const { id } = useParams()
     const { key } = useLocation()
     const dispatch = useAppDispatch()
     const articles = useAppSelector(selectNewsArticles)
     const article = articles.find(item => String(item.id) === id)
     const articleId = article?.id
+    const [failedImage, setFailedImage] = useState<string>()
+    useEffect(() => {
+        const previous = document.title
+        document.title = article ? `${article.title} | ${article.zone}` : newsError ? 'Không thể tải tin tức' : 'Bài viết không tồn tại'
+        return () => { document.title = previous }
+    }, [article, newsError])
     const countedEntry = useRef<string | null>(null)
 
     useEffect(() => {
@@ -19,10 +27,13 @@ export default function ArticleDetail() {
         dispatch(countArticleView(articleId))
     }, [articleId, dispatch, key])
 
+    if (!articles.length) return <NewsLoadError />
     if (!article) return <div className="container news-collection">
         <h1>Bài viết không tồn tại</h1>
         <Link to={routes.home}>Về trang chủ</Link>
     </div>
+
+    if (article.canonicalPath) return <Navigate replace to={article.canonicalPath} />
 
     const related = articles.filter(item => item.id !== article.id && item.topics?.some(topic => article.topics?.includes(topic))).slice(0, 3)
 
@@ -35,9 +46,9 @@ export default function ArticleDetail() {
                 <p className="home-article__note">Nội dung minh họa</p>
             </header>
             {article.sapo && <p className="home-article__summary">{article.sapo}</p>}
-            {article.image && <img src={article.image} alt={article.title} />}
+            {article.image && (failedImage === article.image ? <p>Ảnh minh họa chưa sẵn sàng.</p> : <img src={article.image} alt={article.title} onError={() => setFailedImage(article.image)} />)}
             <div className="home-article__body">
-                {article.content?.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+                {article.content?.length ? article.content.map((paragraph, index) => <p key={index}>{paragraph}</p>) : <p>Chưa có nội dung chi tiết.</p>}
             </div>
             {article.topics && article.topics.length > 0 && <ul className="list-tag">
                 {article.topics.map(topic => <li key={topic}><Link to={newsTopicPath(topic)} className="item">{topic}</Link></li>)}

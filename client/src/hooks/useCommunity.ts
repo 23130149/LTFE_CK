@@ -1,10 +1,11 @@
 import { createContext, useContext } from 'react';
-import type { CommunityBrowserState, CommunityComment, CommunityPost, CommunityPostInput } from '../types/community.ts';
+import type { CommunityBrowserState, CommunityComment, CommunityPoll, CommunityPost, CommunityPostInput } from '../types/community.ts';
 
 export interface CommunityContextValue {
     state: CommunityBrowserState;
     posts: readonly CommunityPost[];
     comments: readonly CommunityComment[];
+    polls: readonly CommunityPoll[];
     warning: string;
     toggleMembership: (id: string) => void;
     toggleLike: (id: string) => void;

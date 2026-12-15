@@ -1,19 +1,11 @@
 import { configureStore } from '@reduxjs/toolkit'
 import newsReducer, { saveNewsViews } from './slice/NewsSlice.ts'
-import categoryNewsReducer from './slice/CategoryNewsSlice.ts'
-import communityReducer from './slice/CommunitySlice.ts'
-import { readInitialCommunityState, subscribeCommunityPersistence } from './communityPersistence.ts'
 
 export const store = configureStore({
     reducer: {
         news: newsReducer,
-        categoryNews: categoryNewsReducer,
-        community: communityReducer,
     },
-    preloadedState: { community: readInitialCommunityState() },
 })
-
-subscribeCommunityPersistence(store)
 
 let lastNewsViews = store.getState().news.views
 store.subscribe(() => {

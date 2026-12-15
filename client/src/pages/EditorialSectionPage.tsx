@@ -2,16 +2,16 @@ import { useEffect, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import CategoryArticleCard from '../components/category/CategoryArticleCard.tsx';
 import CategoryImage from '../components/category/CategoryImage.tsx';
-import type { EditorialSection } from '../data/editorialSections.ts';
-import type { CategoryArticle } from '../types/category.ts';
-import { useCategoryNews } from '../hooks/useCategoryNews.ts';
-import { loadCategoryNews } from '../services/categoryDataService.ts';
 import CategoryStates from '../components/category/CategoryStates.tsx';
+import type { EditorialArticle, EditorialSection } from '../data/editorialSections.ts';
+import { useAPI } from '../hooks/useAPI.ts';
+import { useArticleContent } from '../hooks/useArticleContent.ts';
 import { categoryTopicPath, editorialArticlePath } from '../routing/routes.ts';
+import { normalizeEditorialArticles } from '../services/editorialService.ts';
 
 const dateFormatter = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', day: '2-digit', month: '2-digit', year: 'numeric' });
 
-function ArticleCard({ article, path, lead = false }: { article: CategoryArticle; path: string; lead?: boolean }) {
+function ArticleCard({ article, path, lead = false }: { article: EditorialArticle; path: string; lead?: boolean }) {
     return (
         <article className={`editorial-card${lead ? ' editorial-card--lead' : ''}`}>
             <Link to={path} className="editorial-card__image" aria-label={`Đọc: ${article.title}`}>
@@ -30,13 +30,16 @@ function ArticleCard({ article, path, lead = false }: { article: CategoryArticle
 }
 
 export default function EditorialSectionPage({ section }: { section: EditorialSection }) {
-    const { status, articles, error, retry } = useCategoryNews(section.slug, loadCategoryNews);
+    const { status, data, error, retry } = useAPI(`/api/articles?slug=${section.slug}`, normalizeEditorialArticles);
+    const articles = data ?? [];
     const [params, setParams] = useSearchParams();
     const topic = params.get('muc') ?? '';
     const [visibleCount, setVisibleCount] = useState(4);
-    const filtered = topic ? articles.filter((article) => article.section === topic) : articles;
+    const hasTopicLabels = articles.some((article) => section.topics.includes(article.section));
+    const activeTopic = hasTopicLabels && section.topics.includes(topic) ? topic : '';
+    const filtered = activeTopic ? articles.filter((article) => article.section === activeTopic) : articles;
     const [lead, ...rest] = filtered;
-    const detailPath = (id: string) => categoryTopicPath(editorialArticlePath(section.path, id), topic);
+    const detailPath = (id: string) => categoryTopicPath(editorialArticlePath(section.path, id), activeTopic);
 
     useEffect(() => {
         const previous = document.title;
@@ -49,14 +52,8 @@ export default function EditorialSectionPage({ section }: { section: EditorialSe
         setParams(next ? { muc: next } : {}, { preventScrollReset: true });
     }
 
-    if (status !== 'ready') {
-        return <main className="category-page editorial-page" id="main-content" tabIndex={-1}>
-            <CategoryStates status={status} error={error} onRetry={retry} />
-        </main>;
-    }
-
     return (
-        <main className="category-page editorial-page" id="main-content" tabIndex={-1}>
+        <main className="category-page editorial-page" id="main-content">
             <nav className="category-breadcrumb" aria-label="Đường dẫn trang">
                 <Link to="/">Trang chủ</Link><span aria-hidden="true">/</span><span aria-current="page">{section.title}</span>
             </nav>
@@ -66,16 +63,20 @@ export default function EditorialSectionPage({ section }: { section: EditorialSe
                     <p>{section.description}</p>
                 </div>
             </header>
-            <nav className="editorial-topics" aria-label={`Chủ đề ${section.title}`}>
+            {hasTopicLabels ? <nav className="editorial-topics" aria-label={`Chủ đề ${section.title}`}>
                 <button type="button" aria-pressed={!topic} onClick={() => selectTopic('')}>Tất cả</button>
                 {section.topics.map((item) => (
                     <button key={item} type="button" aria-pressed={topic === item} onClick={() => selectTopic(item)}>{item}</button>
                 ))}
-            </nav>
-            <p className="editorial-count" role="status">
-                {filtered.length} bài viết{topic ? ` trong mục ${topic}` : ''}
-            </p>
-            {lead ? (
+            </nav> : null}
+            {status === 'ready' && (
+                <p className="editorial-count" role="status">
+                    {filtered.length} bài viết{activeTopic ? ` trong mục ${activeTopic}` : ''}
+                </p>
+            )}
+            {status !== 'ready' ? (
+                <CategoryStates status={status} error={error} onRetry={retry} />
+            ) : lead ? (
                 <div className="editorial-layout">
                     <div className="editorial-layout__main">
                         <ArticleCard article={lead} path={detailPath(lead.id)} lead />
@@ -90,7 +91,7 @@ export default function EditorialSectionPage({ section }: { section: EditorialSe
                             </section>
                         )}
                     </div>
-                    <aside className="editorial-side">
+                    {hasTopicLabels && <aside className="editorial-side">
                         <h2>Chủ đề {section.title}</h2>
                         <p>Lọc nhanh bài viết theo từng mảng nội dung.</p>
                         <ul>
@@ -102,7 +103,7 @@ export default function EditorialSectionPage({ section }: { section: EditorialSe
                                 </li>
                             ))}
                         </ul>
-                    </aside>
+                    </aside>}
                 </div>
             ) : (
                 <div className="category-state">
@@ -118,8 +119,15 @@ export default function EditorialSectionPage({ section }: { section: EditorialSe
 export function EditorialArticleDetail({ section }: { section: EditorialSection }) {
     const { id } = useParams();
     const [params] = useSearchParams();
-    const { status, articles, error, retry } = useCategoryNews(section.slug, loadCategoryNews);
+    const { status, data, error, retry } = useAPI(`/api/articles?slug=${section.slug}`, normalizeEditorialArticles);
+    const articles = data ?? [];
     const article = articles.find((item) => item.id === id);
+    const hasCachedContent = article?.contentSource === 'article-page';
+    const articleBody = useArticleContent(
+        hasCachedContent ? undefined : article?.id,
+        hasCachedContent ? undefined : article?.sourceUrl,
+        section.slug,
+    );
     const topic = params.get('muc') ?? '';
     const backPath = categoryTopicPath(section.path, section.topics.includes(topic) ? topic : '');
     const related = articles.filter((item) => item.id !== id && item.section === article?.section).slice(0, 3);
@@ -130,20 +138,16 @@ export function EditorialArticleDetail({ section }: { section: EditorialSection 
         return () => { document.title = previous; };
     }, [article, section.title]);
 
-    if (status !== 'ready') {
-        return <main className="category-page editorial-detail" id="main-content" tabIndex={-1}>
-            <CategoryStates status={status} error={error} onRetry={retry} />
-        </main>;
-    }
-
     return (
-        <main className="category-page editorial-detail" id="main-content" tabIndex={-1}>
+        <main className="category-page editorial-detail" id="main-content">
             <nav className="category-breadcrumb" aria-label="Đường dẫn trang">
                 <Link to="/">Trang chủ</Link><span aria-hidden="true">/</span>
                 <Link to={backPath}>{section.title}</Link><span aria-hidden="true">/</span>
                 <span aria-current="page">Bài viết</span>
             </nav>
-            {article ? (
+            {status !== 'ready' ? (
+                <CategoryStates status={status} error={error} onRetry={retry} />
+            ) : article ? (
                 <>
                     <article className="editorial-detail__article">
                         <p className="editorial-detail__topic">{article.section}</p>
@@ -151,7 +155,10 @@ export function EditorialArticleDetail({ section }: { section: EditorialSection 
                         {article.publishedAt && <time dateTime={article.publishedAt}>{dateFormatter.format(new Date(article.publishedAt))}</time>}
                         <p className="editorial-detail__summary">{article.summary}</p>
                         <figure><CategoryImage image={article.image} priority /></figure>
-                        {(article.content ?? []).map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+                        {(hasCachedContent ? article.content : articleBody.content).map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+                        {articleBody.status === 'loading' && <p role="status">Đang tải nội dung bài viết…</p>}
+                        {articleBody.status === 'error' && <p role="alert">Chưa tải được toàn văn. <button type="button" onClick={articleBody.retry}>Thử lại</button></p>}
+                        {article.sourceUrl && <p className="rss-source-note"><a href={article.sourceUrl} target="_blank" rel="noreferrer">Đọc bài gốc trên Tuổi Trẻ ↗</a></p>}
                         <Link className="editorial-detail__back" to={backPath}>← Về chuyên mục {section.title}</Link>
                     </article>
                     {related.length > 0 && (

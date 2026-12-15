@@ -12,6 +12,8 @@ export interface CategoryArticle {
     image: CategoryImageData;
     path?: string;
     content?: string[];
+    sourceUrl?: string;
+    contentSource?: 'rss-summary' | 'article-page';
 }
 
 export type CategoryLayout = 'classic' | 'thoi-su' | 'magazine';
@@ -32,24 +34,10 @@ export interface CategoryConfig {
     readonly sidebarTitle?: string;
     readonly sidebarDescription?: string;
     readonly guides?: readonly { title: string; description: string }[];
-    readonly sidebarNote?: string;
     readonly filterSections?: boolean;
-    readonly demoDescription?: string;
     readonly sidebarEyebrow?: string;
     readonly featuredLayout?: 'editorial';
     readonly imageCaption?: string;
 }
 
-export interface CategoryLoadOptions {
-    signal?: AbortSignal;
-}
-
-export type CategoryLoader = (slug: string, options: { signal: AbortSignal }) => Promise<unknown>;
-export type CategorySources = Record<string, (options: CategoryLoadOptions) => Promise<unknown>>;
 export type CategoryStatus = 'loading' | 'ready' | 'error' | 'empty';
-
-export interface CategoryLoadState {
-    status: Exclude<CategoryStatus, 'empty'>;
-    articles: CategoryArticle[];
-    error: string;
-}

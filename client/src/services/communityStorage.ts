@@ -1,5 +1,5 @@
-import { communityPolls, communityPosts, communityTopics } from '../data/communityData.ts';
-import type { CommunityBrowserState, CommunityComment, CommunityPost, CommunityPostInput } from '../types/community.ts';
+import { communityTopics } from '../data/communityData.ts';
+import type { CommunityBrowserState, CommunityComment, CommunityData, CommunityPost, CommunityPostInput } from '../types/community.ts';
 
 export const communityStorageKey = 'ltfe-ck:community:v1';
 export const communityLimits = { posts: 30, comments: 200, title: 160, content: 5000, author: 40, comment: 1000 } as const;
@@ -32,11 +32,13 @@ const uniqueIds = (values: { id: string }[]) => new Set(values.map(value => valu
 const stringList = (value: unknown, max: number, valid: (id: unknown) => boolean): value is string[] => Array.isArray(value)
     && value.length <= max && value.every(id => typeof id === 'string' && valid(id)) && new Set(value).size === value.length;
 
-export function parseCommunityState(value: unknown): CommunityBrowserState | null {
+type CommunityReferences = Pick<CommunityData, 'posts' | 'polls'>;
+
+export function parseCommunityState(value: unknown, data: CommunityReferences): CommunityBrowserState | null {
     if (!record(value) || value.version !== 1 || !Array.isArray(value.posts) || value.posts.length > communityLimits.posts
         || !value.posts.every(validPost) || !uniqueIds(value.posts)) return null;
     const posts = value.posts.map(({ id, title, content, author, topicId, publishedAt }) => ({ id, title, content, author, topicId, publishedAt, demoLikes: 0 }));
-    const postIds = new Set([...communityPosts, ...posts].map(post => post.id));
+    const postIds = new Set([...data.posts, ...posts].map(post => post.id));
     if (!Array.isArray(value.comments) || value.comments.length > communityLimits.comments
         || !value.comments.every(item => validComment(item, postIds)) || !uniqueIds(value.comments)
         || !stringList(value.memberships, communityTopics.length, isCommunityTopic)
@@ -44,7 +46,7 @@ export function parseCommunityState(value: unknown): CommunityBrowserState | nul
     const votes = value.votes;
     const checkedVotes: Record<string, string> = {};
     for (const [id, choice] of Object.entries(votes)) {
-        if (typeof choice !== 'string' || !communityPolls.some(poll => poll.id === id && poll.options.some(option => option.id === choice))) return null;
+        if (typeof choice !== 'string' || !data.polls.some(poll => poll.id === id && poll.options.some(option => option.id === choice))) return null;
         checkedVotes[id] = choice;
     }
     return {
@@ -54,13 +56,13 @@ export function parseCommunityState(value: unknown): CommunityBrowserState | nul
     };
 }
 
-export function readCommunityState(): { state: CommunityBrowserState; warning: string } {
+export function readCommunityState(data: CommunityReferences): { state: CommunityBrowserState; warning: string } {
     const state: CommunityBrowserState = { version: 1, posts: [], comments: [], memberships: ['sinh-vien', 'cong-nghe'], likes: [], votes: {} };
     try {
         const raw = localStorage.getItem(communityStorageKey);
         if (!raw) return { state, warning: '' };
         if (raw.length > 400_000) throw new Error('oversized');
-        const parsed = parseCommunityState(JSON.parse(raw));
+        const parsed = parseCommunityState(JSON.parse(raw), data);
         if (!parsed) throw new Error('invalid');
         return { state: parsed, warning: '' };
     } catch {

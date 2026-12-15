@@ -2,139 +2,272 @@
   "news": [
     {
       "id": 1,
-      "title": "Quy hoạch mới mở rộng không gian phát triển vùng thủ đô",
-      "sapo": "Định hướng mới tập trung vào hạ tầng liên vùng và đô thị vệ tinh.",
-      "zone": "Thời sự",
-      "time": "07:00 01/11/2026",
-      "image": "https://picsum.photos/seed/news1/480/300"
+      "title": "Công viên tưởng niệm Lê Thị Riêng: Quá đúng thời điểm!",
+      "sapo": "Nhìn lại vai trò của công viên Lê Thị Riêng trong sinh hoạt hằng ngày của người dân TP.HCM.",
+      "zone": "Văn hóa",
+      "publishedAt": "2026-10-31T08:28:00+07:00",
+      "demoViews": 12,
+      "image": "/images/news/van-hoa-1.jpg",
+      "content": [
+        "Vào buổi sáng, công viên là nơi người dân đi bộ và tập thể dục. Cuối tuần, không gian chung còn là điểm hẹn của nhiều gia đình. Việc chỉnh trang mở ra dịp xem lại cách các lối đi, khoảng cây xanh và khu sinh hoạt phục vụ những nhu cầu khác nhau.",
+        "Một không gian tưởng niệm cũng cần giúp khách hiểu câu chuyện gắn với tên gọi. Bảng giới thiệu ngắn, vị trí dễ tiếp cận và chỗ nghỉ chân có thể giúp người đến công viên dừng lại tìm hiểu trong chuyến đi thường ngày."
+      ],
+      "time": "08:28 31/10/2026"
     },
     {
       "id": 2,
-      "title": "Chuyển đổi số giúp người dân tiết kiệm thời gian làm thủ tục",
-      "sapo": "Nhiều dịch vụ công đã được đưa lên nền tảng trực tuyến, rút ngắn thời gian chờ.",
-      "zone": "Thời sự",
-      "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news2/480/300"
+      "title": "Từ nghị quyết đến lô trái phiếu đầu tiên: TP.HCM mở cửa đón vốn dài hạn cho hạ tầng",
+      "sapo": "Trái phiếu là một trong các kênh được bàn tới khi thành phố tìm nguồn vốn dài hạn.",
+      "zone": "Kinh doanh",
+      "publishedAt": "2026-10-31T09:28:00+07:00",
+      "demoViews": 6,
+      "image": "/images/news/kinh-doanh-1.jpg",
+      "topics": [
+        "Diễn đàn Kinh tế mùa Thu"
+      ],
+      "content": [
+        "Một dự án hạ tầng thường kéo dài qua nhiều năm, từ chuẩn bị mặt bằng đến thi công và vận hành. Kế hoạch vốn phải tính được nhu cầu theo từng giai đoạn để việc huy động tiền đi cùng tiến độ làm việc.",
+        "Trái phiếu là hình thức vay có kỳ hạn. Khi đọc tin về một đợt phát hành, bạn đọc có thể đối chiếu ba thông tin: vốn dành cho hạng mục nào, khi nào đến hạn và cơ quan nào công bố kết quả sử dụng vốn."
+      ],
+      "time": "09:28 31/10/2026"
     },
     {
       "id": 3,
-      "title": "Quốc hội thảo luận nhiều chính sách quan trọng trong tuần này",
-      "sapo": "Các dự án luật về đất đai và đầu tư sẽ được xem xét ở phiên họp.",
+      "title": "Đại biểu Trịnh Xuân An: Cần nghiên cứu, đánh giá lại việc tổ chức kỳ thi tốt nghiệp THPT",
+      "sapo": "Một thay đổi về kỳ thi ảnh hưởng trực tiếp đến kế hoạch ôn tập của học sinh và nhà trường.",
       "zone": "Thời sự",
-      "time": "09:26 03/11/2026",
-      "image": "https://picsum.photos/seed/news3/480/300"
+      "publishedAt": "2026-10-31T08:58:00+07:00",
+      "demoViews": 9,
+      "image": "/images/education/classroom.jpg",
+      "topics": [
+        "Kỳ họp thứ 2 Quốc hội khóa XVI"
+      ],
+      "content": [
+        "Khi thảo luận về kỳ thi tốt nghiệp THPT, một câu hỏi được đặt ra là kỳ thi phục vụ những mục tiêu nào. Với học sinh, lịch thi, cấu trúc đề và quy định xét tốt nghiệp là các thông tin cần có trước khi lập kế hoạch ôn tập.",
+        "Việc đánh giá cách tổ chức có thể xem xét khối lượng chuẩn bị của trường, thời gian di chuyển của thí sinh và mức độ rõ ràng của hướng dẫn. Học sinh nên dựa vào thông báo mà nhà trường xác nhận khi điều chỉnh kế hoạch cá nhân."
+      ],
+      "time": "08:58 31/10/2026"
     },
     {
       "id": 4,
-      "title": "Các tỉnh chủ động ứng phó đợt mưa lớn diện rộng",
-      "sapo": "Lực lượng chức năng đã triển khai phương án sơ tán người dân ở vùng trũng.",
-      "zone": "Thời sự",
-      "time": "07:39 04/11/2026",
-      "image": "https://picsum.photos/seed/news4/480/300"
+      "title": "Lý do khiến Tổng giám đốc Tổng công ty Khoáng sản TKV bị khởi tố",
+      "sapo": "Các mốc thông tin cần phân biệt khi đọc bản tin về một vụ việc đang được xử lý.",
+      "zone": "Pháp luật",
+      "publishedAt": "2026-10-31T08:18:00+07:00",
+      "demoViews": 4,
+      "image": "/images/news/phap-luat-1.jpeg",
+      "content": [
+        "Khi theo dõi vụ việc, người đọc nên phân biệt thông tin do doanh nghiệp công bố với nội dung trong thông báo của cơ quan có thẩm quyền. Hai nguồn có thể đề cập đến các mốc thời gian và phạm vi khác nhau.",
+        "Trình tự theo dõi gồm thời điểm công bố, quyết định tố tụng được nêu và thông tin bổ sung sau đó. Bản tin minh họa này dừng ở cách đọc các mốc công khai của vụ việc."
+      ],
+      "time": "08:18 31/10/2026"
     },
     {
       "id": 5,
-      "title": "Nhịp sống sôi động trở lại tại các trung tâm kinh tế lớn",
-      "sapo": "Thị trường lao động và tiêu dùng đều ghi nhận tín hiệu tích cực.",
-      "zone": "Thời sự",
-      "time": "08:52 05/11/2026",
-      "image": "https://picsum.photos/seed/news5/480/300"
+      "title": "Chính thức giảm 30% thuế cho doanh nghiệp, hộ kinh doanh",
+      "sapo": "Những mục cần đối chiếu trong văn bản trước khi áp dụng một chính sách thuế.",
+      "zone": "Kinh doanh",
+      "publishedAt": "2026-10-31T08:05:00+07:00",
+      "demoViews": 8,
+      "image": "/images/news/kinh-doanh-2.jpg",
+      "guide": true,
+      "content": [
+        "Mức giảm xuất hiện trong tiêu đề chỉ là một phần của chính sách. Khi đọc văn bản áp dụng, hãy kiểm tra nhóm đối tượng, loại thuế, kỳ tính thuế và thời điểm có hiệu lực.",
+        "Phần điều khoản chuyển tiếp và hồ sơ thường nằm ở cuối hướng dẫn. Ghi lại số hiệu văn bản và ngày ban hành để đối chiếu khi có bản cập nhật, hoặc hỏi cơ quan thuế quản lý trực tiếp về trường hợp cụ thể."
+      ],
+      "time": "08:05 31/10/2026"
     },
     {
       "id": 6,
-      "title": "Những khu phố gìn giữ nét văn hóa trong lòng đô thị",
-      "sapo": "Từ phố cổ đến ngõ nhỏ, nhiều cộng đồng vẫn giữ những nếp sinh hoạt xưa.",
+      "title": "Bắt ốc bươu vàng bán tiền triệu: Có được mua bán sinh vật ngoại lai xâm hại?",
+      "sapo": "Cách tìm thông tin chính thức khi gặp rao bán một loài sinh vật ngoại lai.",
       "zone": "Thời sự",
-      "time": "09:05 06/11/2026",
-      "image": "https://picsum.photos/seed/news6/480/300"
+      "publishedAt": "2026-10-31T08:04:00+07:00",
+      "demoViews": 3,
+      "image": "/images/news/thoi-su-1.jpg",
+      "content": [
+        "Tiêu đề rao bán thường chỉ nêu tên gọi dân gian và giá. Trước khi dựa vào thông tin đó, cần xác định đúng loài và kiểm tra danh mục do cơ quan quản lý công bố.",
+        "Nếu gặp sinh vật nghi là loài ngoại lai xâm hại, hãy ghi nhận vị trí và hỏi cơ quan chuyên môn địa phương về cách xử lý. Việc đem sang một ao hoặc kênh khác có thể làm loài phát tán thêm."
+      ],
+      "time": "08:04 31/10/2026"
     },
     {
       "id": 7,
-      "title": "Cải cách thủ tục hướng tới phục vụ người dân tốt hơn",
-      "sapo": "Bộ phận một cửa được nâng cấp để người dân nộp hồ sơ thuận tiện hơn.",
-      "zone": "Thời sự",
-      "time": "07:18 01/11/2026",
-      "image": "https://picsum.photos/seed/news7/480/300"
+      "title": "Đại học Quốc gia Hà Nội: 3 trường thu học phí vượt quy định",
+      "sapo": "Sinh viên có thể kiểm tra các khoản thu bằng thông báo học phí và chứng từ của từng học kỳ.",
+      "zone": "Giáo dục",
+      "publishedAt": "2026-10-31T08:03:00+07:00",
+      "demoViews": 7,
+      "image": "/images/education/library.jpg",
+      "guide": true,
+      "content": [
+        "Khi kiểm tra học phí, sinh viên nên đọc thông báo dành đúng cho chương trình, khóa tuyển và học kỳ của mình. Phiếu thu hoặc biên lai điện tử cho biết số tiền đã nộp và thời điểm giao dịch.",
+        "Nếu hai thông tin chênh lệch, gửi câu hỏi kèm mã học kỳ và chứng từ đến bộ phận phụ trách của trường. Giữ lại câu trả lời để có cơ sở đối chiếu nếu trường cập nhật thông báo."
+      ],
+      "time": "08:03 31/10/2026"
     },
     {
       "id": 8,
-      "title": "Cuộc sống mới ở vùng đất mở rộng sau sáp nhập",
-      "sapo": "Người dân các xã mới hợp nhất kể về những thay đổi trong ba năm qua.",
+      "title": "Cầu đi bộ qua sông Sài Gòn: Những điều cần biết",
+      "sapo": "Các thông tin người đi bộ cần để lên kế hoạch đến khu vực hai đầu cầu.",
       "zone": "Thời sự",
-      "time": "08:31 02/11/2026",
-      "image": "https://picsum.photos/seed/news8/480/300"
+      "publishedAt": "2026-10-31T08:02:00+07:00",
+      "demoViews": 14,
+      "image": "/images/news/thoi-su-2.jpg",
+      "guide": true,
+      "topics": [
+        "Cầu đi bộ qua sông Sài Gòn"
+      ],
+      "content": [
+        "Khi xem sơ đồ một cây cầu đi bộ, hãy tìm vị trí lối lên xuống, vỉa hè nối vào cầu và các điểm qua đường gần nhất. Khoảng cách trên bản đồ có thể khác đáng kể so với đoạn đường thực tế phải đi bộ.",
+        "Trước chuyến đi, nên kiểm tra tình trạng mở cửa và thông báo thi công hoặc phân luồng. Người đi cùng trẻ nhỏ có thể chọn điểm hẹn dễ nhận biết và dự trù thời gian di chuyển ở cả hai đầu cầu."
+      ],
+      "time": "08:02 31/10/2026"
     },
     {
       "id": 9,
-      "title": "Dù thắng lớn lưỡng viện, Đảng Dân chủ sẽ gặp Ngài phủ quyết",
-      "sapo": "Việc kiểm soát cả Hạ viện và Thượng viện không đồng nghĩa mọi dự luật đều được thông qua.",
-      "zone": "Thế giới",
-      "time": "07:00 01/11/2026",
-      "image": "https://picsum.photos/seed/news9/480/300"
+      "title": "TP.HCM miễn phí xe buýt: Người dân cần lưu ý gì?",
+      "sapo": "Kiểm tra tuyến, thời gian và phạm vi áp dụng trước khi lên xe.",
+      "zone": "Thời sự",
+      "publishedAt": "2026-10-31T08:01:00+07:00",
+      "demoViews": 13,
+      "image": "/images/news/thoi-su-3.jpg",
+      "guide": true,
+      "topics": [
+        "TP.HCM miễn phí xe buýt"
+      ],
+      "content": [
+        "Một đợt miễn phí xe buýt có thể áp dụng cho các tuyến hoặc khung giờ được nêu trong thông báo. Kiểm tra số tuyến, chiều đi và trạm dừng trước khi rời nhà.",
+        "Nếu phải đổi tuyến, hãy kiểm tra điều kiện của từng chặng và giờ chuyến cuối. Nên chuẩn bị phương án thanh toán cho phần hành trình nằm ngoài phạm vi chương trình."
+      ],
+      "time": "08:01 31/10/2026"
     },
     {
       "id": 10,
-      "title": "Ông Trump: Bầu cử gian lận không thể tưởng tượng",
-      "sapo": "Tổng thống nhấn mạnh quan điểm về kết quả bầu cử giữa kỳ tại một cuộc họp báo.",
-      "zone": "Thế giới",
-      "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news10/480/300"
+      "title": "Đọc bản tin El Nino để chuẩn bị cho những ngày nắng nóng",
+      "sapo": "Tách dự báo theo mùa khỏi thông tin thời tiết theo ngày khi lên kế hoạch.",
+      "zone": "Thời sự",
+      "publishedAt": "2026-11-01T07:30:00+07:00",
+      "demoViews": 5,
+      "image": "/images/news/thoi-su-4.jpg",
+      "guide": true,
+      "topics": [
+        "El Nino trở lại"
+      ],
+      "content": [
+        "Bản tin theo mùa mô tả xu hướng trên một vùng rộng trong nhiều tuần hoặc nhiều tháng. Để quyết định có đổi lịch sinh hoạt ngoài trời hôm nay hay không, hãy đọc dự báo theo ngày tại khu vực mình sẽ đến.",
+        "Khi có cảnh báo nắng nóng, có thể dời việc ngoài trời sang đầu buổi sáng, chọn đoạn đường có bóng râm và kiểm tra bản tin cập nhật trước khi đi."
+      ],
+      "time": "07:30 01/11/2026"
     },
     {
       "id": 11,
-      "title": "Chứng khoán lao dốc hậu bầu cử giữa kỳ",
-      "sapo": "Thị trường Mỹ giảm mạnh trong phiên giao dịch đầu tuần sau kết quả bầu cử.",
-      "zone": "Thế giới",
-      "time": "09:26 03/11/2026",
-      "image": "https://picsum.photos/seed/news11/480/300"
+      "title": "Doanh nghiệp chuẩn bị gì cho phiên kết nối tại diễn đàn kinh tế?",
+      "sapo": "Một danh sách ngắn giúp cuộc trao đổi với đối tác đi thẳng vào nhu cầu.",
+      "zone": "Kinh doanh",
+      "publishedAt": "2026-11-02T07:30:00+07:00",
+      "demoViews": 2,
+      "image": "/images/news/kinh-doanh-3.jpg",
+      "topics": [
+        "Diễn đàn Kinh tế mùa Thu"
+      ],
+      "content": [
+        "Trước một phiên kết nối, doanh nghiệp có thể chuẩn bị phần giới thiệu một trang: sản phẩm hoặc dịch vụ, nhóm khách hàng và loại đối tác đang tìm. Tài liệu ngắn giúp hai bên nhanh chóng quyết định có nên hẹn trao đổi tiếp.",
+        "Sau buổi gặp, hãy ghi lại đầu việc, người liên hệ và thời hạn phản hồi. Một tin nhắn theo dõi có câu hỏi cụ thể thường hiệu quả hơn việc gửi lại toàn bộ tài liệu giới thiệu."
+      ],
+      "time": "07:30 02/11/2026"
     },
     {
       "id": 12,
-      "title": "Tin tức thế giới 6-11: Ông Trump ký sắc lệnh bảo vệ Phòng Bầu dục",
-      "sapo": "Sắc lệnh mới được ký ngay sau khi tổng thống trở về từ chuyến công du.",
-      "zone": "Thế giới",
-      "time": "07:39 04/11/2026",
-      "image": "https://picsum.photos/seed/news12/480/300"
+      "title": "Tiếp sức đến trường 2026: Tân sinh viên chuẩn bị hồ sơ hỗ trợ ra sao?",
+      "sapo": "Kiểm tra điều kiện, mốc nộp và đầu mối xác nhận ngay khi chương trình mở tiếp nhận.",
+      "zone": "Giáo dục",
+      "publishedAt": "2026-11-03T07:30:00+07:00",
+      "demoViews": 10,
+      "image": "/images/education/teamwork.jpg",
+      "guide": true,
+      "topics": [
+        "Tiếp sức đến trường 2026"
+      ],
+      "content": [
+        "Tân sinh viên cần đọc thông báo của chương trình để biết đối tượng, thời hạn và cách nộp. Các giấy tờ có thể gồm xác nhận nhập học và tài liệu chứng minh hoàn cảnh theo quy định từng đợt.",
+        "Nên lưu bản sao giấy tờ và biên nhận nộp hồ sơ. Nếu thiếu một xác nhận, hỏi đầu mối tiếp nhận xem có thể bổ sung sau hay cần hoàn thành trước hạn."
+      ],
+      "time": "07:30 03/11/2026"
     },
     {
       "id": 13,
-      "title": "Đài Mỹ: Ông Trump tính thay Bộ trưởng Chiến tranh Pete Hegseth",
-      "sapo": "Thông tin này được đưa ra khi giới chính trị đang bàn về nhân sự cấp cao.",
-      "zone": "Thế giới",
-      "time": "08:52 05/11/2026",
-      "image": "https://picsum.photos/seed/news13/480/300"
+      "title": "Một buổi tập bóng đá cho người mới nên bắt đầu từ đâu?",
+      "sapo": "Chọn bài tập ngắn, dễ làm lại để làm quen với bóng và nhịp phối hợp.",
+      "zone": "Thể thao",
+      "publishedAt": "2026-11-04T07:30:00+07:00",
+      "demoViews": 4,
+      "image": "/images/news/the-thao-1.png",
+      "content": [
+        "Buổi đầu có thể bắt đầu với chuyền bóng cự ly ngắn theo cặp và đỡ bóng bằng lòng bàn chân. Chọn khoảng cách mà hai người có thể chuyền đều, rồi tăng dần khi cả hai đã kiểm soát được bóng.",
+        "Cuối buổi, thử một bài phối hợp ba người ở tốc độ vừa phải. Người mới nên tập quan sát bạn chơi trước khi nhận bóng để có thêm thời gian chọn hướng chuyền."
+      ],
+      "time": "07:30 04/11/2026"
     },
     {
       "id": 14,
-      "title": "Quan chức Iran thăm Nga, chuyển thông điệp của Lãnh tụ tối cao",
-      "sapo": "Chuyến thăm diễn ra giữa lúc hai bên thảo luận về các vấn đề khu vực.",
-      "zone": "Thế giới",
-      "time": "09:05 06/11/2026",
-      "image": "https://picsum.photos/seed/news14/480/300"
+      "title": "Cách theo dõi nội dung thảo luận tại một kỳ họp Quốc hội",
+      "sapo": "Dùng lịch làm việc và tài liệu công bố để tra lại diễn biến theo từng phiên.",
+      "zone": "Thời sự",
+      "publishedAt": "2026-11-05T07:30:00+07:00",
+      "demoViews": 6,
+      "image": "/images/news/thoi-su-5.jpg",
+      "topics": [
+        "Kỳ họp thứ 2 Quốc hội khóa XVI"
+      ],
+      "content": [
+        "Lịch làm việc giúp xác định vấn đề đang được thảo luận vào phiên nào. Khi đọc bản tóm tắt, chú ý phân biệt ý kiến tại phiên họp, nội dung biểu quyết và văn bản được công bố sau đó.",
+        "Với một dự thảo đang được góp ý, nên lưu cả ngày công bố và tên tài liệu. Các bản dự thảo có thể thay đổi giữa các kỳ họp nên mốc thời gian giúp tránh nhầm phiên bản."
+      ],
+      "time": "07:30 05/11/2026"
     },
     {
       "id": 15,
-      "title": "Hậu bầu cử giữa kỳ Mỹ, giá dầu thế giới lao dốc",
-      "sapo": "Nguồn cung tăng và nhu cầu chậm lại khiến giá dầu giảm trong tuần.",
-      "zone": "Thế giới",
-      "time": "07:18 01/11/2026",
-      "image": "https://picsum.photos/seed/news15/480/300"
+      "title": "Một buổi cuối tuần ở thư viện khu phố",
+      "sapo": "Không gian đọc nhỏ giúp người dân gặp nhau qua những cuốn sách quen thuộc.",
+      "zone": "Văn hóa",
+      "publishedAt": "2026-11-06T07:30:00+07:00",
+      "demoViews": 3,
+      "image": "/images/education/reading.jpg",
+      "content": [
+        "Một góc đọc có thể bắt đầu từ một kệ sách, vài chỗ ngồi và lịch mở cửa cố định. Để người mới dễ tìm, sách có thể chia theo nhóm tuổi hoặc chủ đề thường được hỏi.",
+        "Câu lạc bộ đọc sách có thể chọn một truyện ngắn cho buổi gặp đầu tiên. Mỗi người ghi lại một đoạn mình muốn trao đổi để cuộc trò chuyện có điểm bắt đầu chung."
+      ],
+      "time": "07:30 06/11/2026"
     },
     {
       "id": 16,
-      "title": "Nga tấn công hạ tầng dược phẩm, người Ukraine phải lên hầm trú ẩn",
-      "sapo": "Các cuộc không kích khiến nhiều khu vực mất điện trong đêm.",
-      "zone": "Thế giới",
-      "time": "08:31 02/11/2026",
-      "image": "https://picsum.photos/seed/news16/480/300"
+      "title": "Kiểm tra tin nhắn lạ trước khi bấm vào liên kết",
+      "sapo": "Đọc kỹ người gửi, địa chỉ đích và yêu cầu trong tin nhắn.",
+      "zone": "Công nghệ",
+      "publishedAt": "2026-11-07T07:30:00+07:00",
+      "demoViews": 9,
+      "image": "/images/news/cong-nghe-1.jpg",
+      "guide": true,
+      "content": [
+        "Tin nhắn thúc giục cung cấp mật khẩu hoặc mã xác nhận cần được kiểm tra qua kênh liên hệ chính thức. Người dùng có thể mở ứng dụng mình thường dùng để kiểm tra thông báo.",
+        "Nếu đã nhận một tin nhắn đáng ngờ, lưu lại nội dung cần báo cáo và tránh chuyển tiếp liên kết có thể bấm. Nhắc người thân kiểm tra trực tiếp trong ứng dụng hoặc gọi số hỗ trợ đã biết."
+      ],
+      "time": "07:30 07/11/2026"
     },
     {
       "id": 17,
-      "title": "Bán xe rồi vẫn nhận phạt nguội, chủ cũ cần làm gì?",
-      "sapo": "Xe đã bán nhưng chưa hoàn tất thủ tục thu hồi đăng ký, người đứng tên vẫn nhận thông báo.",
-      "zone": "Pháp luật",
-      "time": "07:00 01/11/2026",
-      "image": "https://picsum.photos/seed/news17/480/300"
+      "title": "Chọn một chuyến đi ngắn cuối tuần bằng phương tiện công cộng",
+      "sapo": "Bắt đầu từ điểm đến gần trạm và tính đường về trước khi khởi hành.",
+      "zone": "Du lịch",
+      "publishedAt": "2026-11-08T07:30:00+07:00",
+      "demoViews": 7,
+      "image": "/images/news/du-lich-1.jpg",
+      "content": [
+        "Để lên lịch một chuyến đi ngắn, hãy chọn một điểm đến chính và tìm tuyến công cộng đi gần nhất. Ghi lại phần phải đi bộ giữa trạm dừng và điểm đến để tính tổng thời gian.",
+        "Kiểm tra lịch chuyến về trước khi chọn giờ khởi hành. Nếu có nhiều người đi cùng, thống nhất điểm gặp và thời gian rời điểm tham quan để mọi người dễ chủ động."
+      ],
+      "time": "07:30 08/11/2026"
     },
     {
       "id": 18,
@@ -142,7 +275,7 @@
       "sapo": "Cơ quan công an đang làm rõ hành vi chèn ép trên phố.",
       "zone": "Pháp luật",
       "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news18/480/300"
+      "image": "/images/news/phap-luat-2.jpg"
     },
     {
       "id": 19,
@@ -150,7 +283,7 @@
       "sapo": "Luật sư đề nghị tòa xem xét điều kiện gia đình khi tuyên án.",
       "zone": "Pháp luật",
       "time": "09:26 03/11/2026",
-      "image": "https://picsum.photos/seed/news19/480/300"
+      "image": "/images/news/phap-luat-3.jpg"
     },
     {
       "id": 20,
@@ -158,7 +291,7 @@
       "sapo": "Cơ quan điều tra đang xác minh các giao dịch liên quan đến nhóm này.",
       "zone": "Pháp luật",
       "time": "07:39 04/11/2026",
-      "image": "https://picsum.photos/seed/news20/480/300"
+      "image": "/images/news/phap-luat-4.jpg"
     },
     {
       "id": 21,
@@ -166,7 +299,7 @@
       "sapo": "Công an đã làm việc với hai người liên quan đến đoạn clip lan truyền.",
       "zone": "Pháp luật",
       "time": "08:52 05/11/2026",
-      "image": "https://picsum.photos/seed/news21/480/300"
+      "image": "/images/news/phap-luat-5.jpg"
     },
     {
       "id": 22,
@@ -174,7 +307,7 @@
       "sapo": "Gia đình được yêu cầu có mặt để làm việc với cơ quan chức năng.",
       "zone": "Pháp luật",
       "time": "09:05 06/11/2026",
-      "image": "https://picsum.photos/seed/news22/480/300"
+      "image": "/images/news/phap-luat-6.jpg"
     },
     {
       "id": 23,
@@ -182,7 +315,7 @@
       "sapo": "Vụ án đang được điều tra mở rộng sang các giao dịch tài chính liên quan.",
       "zone": "Pháp luật",
       "time": "07:18 01/11/2026",
-      "image": "https://picsum.photos/seed/news23/480/300"
+      "image": "/images/news/phap-luat-1.jpeg"
     },
     {
       "id": 24,
@@ -190,7 +323,7 @@
       "sapo": "Kiến nghị yêu cầu tháo dỡ phần công trình vi phạm trong thời hạn quy định.",
       "zone": "Pháp luật",
       "time": "08:31 02/11/2026",
-      "image": "https://picsum.photos/seed/news24/480/300"
+      "image": "/images/news/phap-luat-2.jpg"
     },
     {
       "id": 25,
@@ -198,7 +331,7 @@
       "sapo": "Giá bưởi da xanh xuất khẩu đạt 45.000 đồng/kg, cá tra tăng theo.",
       "zone": "Kinh doanh",
       "time": "07:00 01/11/2026",
-      "image": "https://picsum.photos/seed/news25/480/300"
+      "image": "/images/news/kinh-doanh-4.jpg"
     },
     {
       "id": 26,
@@ -206,7 +339,7 @@
       "sapo": "Chính sách mới áp dụng cho kỳ tính thuế tiếp theo.",
       "zone": "Kinh doanh",
       "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news26/480/300"
+      "image": "/images/news/kinh-doanh-5.jpg"
     },
     {
       "id": 27,
@@ -214,7 +347,7 @@
       "sapo": "Mức tăng cao nhất áp dụng cho vùng I, từ ngày 1-1-2027.",
       "zone": "Kinh doanh",
       "time": "09:26 03/11/2026",
-      "image": "https://picsum.photos/seed/news27/480/300"
+      "image": "/images/news/kinh-doanh-6.jpg"
     },
     {
       "id": 28,
@@ -222,7 +355,7 @@
       "sapo": "Các tuyến đường đi bộ và công viên mới được quy hoạch dọc bờ sông.",
       "zone": "Kinh doanh",
       "time": "07:39 04/11/2026",
-      "image": "https://picsum.photos/seed/news28/480/300"
+      "image": "/images/news/kinh-doanh-1.jpg"
     },
     {
       "id": 29,
@@ -230,7 +363,7 @@
       "sapo": "Đề xuất tập trung vào phân luồng và mở rộng vận tải công cộng.",
       "zone": "Kinh doanh",
       "time": "08:52 05/11/2026",
-      "image": "https://picsum.photos/seed/news29/480/300"
+      "image": "/images/news/kinh-doanh-2.jpg"
     },
     {
       "id": 30,
@@ -238,7 +371,7 @@
       "sapo": "Thanh khoản tăng và nhiều mã vốn hóa lớn đồng loạt đi lên.",
       "zone": "Kinh doanh",
       "time": "09:05 06/11/2026",
-      "image": "https://picsum.photos/seed/news30/480/300"
+      "image": "/images/news/kinh-doanh-3.jpg"
     },
     {
       "id": 31,
@@ -246,7 +379,7 @@
       "sapo": "Nhiều công ty đa dạng hóa thị trường để giảm rủi ro.",
       "zone": "Kinh doanh",
       "time": "07:18 01/11/2026",
-      "image": "https://picsum.photos/seed/news31/480/300"
+      "image": "/images/news/kinh-doanh-4.jpg"
     },
     {
       "id": 32,
@@ -254,7 +387,7 @@
       "sapo": "Các cụm kho bãi mới được kỳ vọng kéo chi phí vận chuyển xuống.",
       "zone": "Kinh doanh",
       "time": "08:31 02/11/2026",
-      "image": "https://picsum.photos/seed/news32/480/300"
+      "image": "/images/news/kinh-doanh-5.jpg"
     },
     {
       "id": 33,
@@ -262,7 +395,7 @@
       "sapo": "Nhiều trường thử nghiệm công cụ AI hỗ trợ học tập và chấm bài.",
       "zone": "Công nghệ",
       "time": "07:00 01/11/2026",
-      "image": "https://picsum.photos/seed/news33/480/300"
+      "image": "/images/news/cong-nghe-2.jpeg"
     },
     {
       "id": 34,
@@ -270,7 +403,7 @@
       "sapo": "Người dùng có thể xác thực nhanh hơn trên thiết bị di động.",
       "zone": "Công nghệ",
       "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news34/480/300"
+      "image": "/images/news/cong-nghe-3.jpeg"
     },
     {
       "id": 35,
@@ -278,7 +411,7 @@
       "sapo": "Sản phẩm tập trung vào giải pháp thanh toán cho doanh nghiệp nhỏ.",
       "zone": "Công nghệ",
       "time": "09:26 03/11/2026",
-      "image": "https://picsum.photos/seed/news35/480/300"
+      "image": "/images/news/cong-nghe-4.png"
     },
     {
       "id": 36,
@@ -286,7 +419,7 @@
       "sapo": "Đồng hồ và vòng đeo tay chiếm phần lớn doanh số.",
       "zone": "Công nghệ",
       "time": "07:39 04/11/2026",
-      "image": "https://picsum.photos/seed/news36/480/300"
+      "image": "/images/news/cong-nghe-5.jpg"
     },
     {
       "id": 37,
@@ -294,7 +427,7 @@
       "sapo": "Người dân nên kiểm tra kỹ đường dẫn trước khi nhập thông tin.",
       "zone": "Công nghệ",
       "time": "08:52 05/11/2026",
-      "image": "https://picsum.photos/seed/news37/480/300"
+      "image": "/images/news/cong-nghe-6.jpg"
     },
     {
       "id": 38,
@@ -302,7 +435,7 @@
       "sapo": "Dự án kỳ vọng hỗ trợ điện toán đám mây cho khu vực.",
       "zone": "Công nghệ",
       "time": "09:05 06/11/2026",
-      "image": "https://picsum.photos/seed/news38/480/300"
+      "image": "/images/news/cong-nghe-1.jpg"
     },
     {
       "id": 39,
@@ -310,7 +443,7 @@
       "sapo": "Thử nghiệm diễn ra trong điều kiện kiểm soát và có người giám sát.",
       "zone": "Công nghệ",
       "time": "07:18 01/11/2026",
-      "image": "https://picsum.photos/seed/news39/480/300"
+      "image": "/images/news/cong-nghe-2.jpeg"
     },
     {
       "id": 40,
@@ -318,7 +451,7 @@
       "sapo": "Hồ sơ bệnh án điện tử giúp bệnh nhân không phải mang giấy tờ.",
       "zone": "Công nghệ",
       "time": "08:31 02/11/2026",
-      "image": "https://picsum.photos/seed/news40/480/300"
+      "image": "/images/news/cong-nghe-3.jpeg"
     },
     {
       "id": 41,
@@ -326,7 +459,7 @@
       "sapo": "Ban huấn luyện đã triệu tập danh sách cầu thủ cho đợt tập trung.",
       "zone": "Thể thao",
       "time": "07:00 01/11/2026",
-      "image": "https://picsum.photos/seed/news41/480/300"
+      "image": "/images/news/the-thao-2.jpeg"
     },
     {
       "id": 42,
@@ -334,7 +467,7 @@
       "sapo": "Nhiều đội vẫn có cơ hội thay đổi số phận ở vòng đấu cuối.",
       "zone": "Thể thao",
       "time": "08:13 02/11/2026",
-      "image": "https://picsum.photos/seed/news42/480/300"
+      "image": "/images/news/the-thao-3.jpg"
     },
     {
       "id": 43,
@@ -342,7 +475,7 @@
       "sapo": "Kết quả giúp cô vào top 100 thế giới lần đầu tiên.",
       "zone": "Thể thao",
       "time": "09:26 03/11/2026",
-      "image": "https://picsum.photos/seed/news43/480/300"
+      "image": "/images/news/the-thao-4.jpg"
     },
     {
       "id": 44,
@@ -350,7 +483,7 @@
       "sapo": "Đường chạy đi qua nhiều tuyến phố trung tâm.",
       "zone": "Thể thao",
       "time": "07:39 04/11/2026",
-      "image": "https://picsum.photos/seed/news44/480/300"
+      "image": "/images/news/the-thao-5.jpg"
     },
     {
       "id": 45,
@@ -358,7 +491,7 @@
       "sapo": "Các đội bóng liên tục đổi vị trí sau mỗi vòng đấu.",
       "zone": "Thể thao",
       "time": "08:52 05/11/2026",
-      "image": "https://picsum.photos/seed/news45/480/300"
+      "image": "/images/news/the-thao-6.jpg"
     },
     {
       "id": 46,
@@ -366,7 +499,7 @@
       "sapo": "Thành tích của anh giúp tên tuổi được chú ý hơn.",
       "zone": "Thể thao",
       "time": "09:05 06/11/2026",
-      "image": "https://picsum.photos/seed/news46/480/300"
+      "image": "/images/news/the-thao-1.png"
     },
     {
       "id": 47,
@@ -374,7 +507,7 @@
       "sapo": "Nhiều trường đầu tư sân chơi và huấn luyện viên chuyên nghiệp.",
       "zone": "Thể thao",
       "time": "07:18 01/11/2026",
-      "image": "https://picsum.photos/seed/news47/480/300"
+      "image": "/images/news/the-thao-2.jpeg"
     },
     {
       "id": 48,
@@ -382,7 +515,7 @@
       "sapo": "Người hâm mộ có thể theo dõi nhiều trận hấp dẫn trong ngày.",
       "zone": "Thể thao",
       "time": "08:31 02/11/2026",
-      "image": "https://picsum.photos/seed/news48/480/300"
+      "image": "/images/news/the-thao-3.jpg"
     }
   ],
   "articles": [
@@ -394,7 +527,7 @@
       "section": "Ô tô",
       "publishedAt": "2026-11-21T13:29:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/byd-ti7-1-17952391235791340506388.jpg",
+        "src": "/images/news/xe-1.jpg",
         "alt": "Mẫu SUV BYD Ti7 với cảm biến trên nóc. Ảnh: BYD"
       },
       "content": [
@@ -411,7 +544,7 @@
       "section": "Giao thông",
       "publishedAt": "2026-11-20T20:24:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/20/base64-17951768786401632853007.jpeg",
+        "src": "/images/news/xe-2.jpg",
         "alt": "Xe máy đi vào phần đường dành cho xe đạp trên đường Mai Chí Thọ. Ảnh: Trí Đức"
       },
       "content": [
@@ -428,7 +561,7 @@
       "section": "Xe máy",
       "publishedAt": "2026-11-20T08:01:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/660/471584752817336320/2026/11/20/sadie-6-17950823569371858610439-17951346269632107577914.png",
+        "src": "/images/news/xe-3.jpg",
         "alt": "Hai mẫu xe máy điện mới của VinFast. Ảnh: VinFast"
       },
       "content": [
@@ -445,7 +578,7 @@
       "section": "Ô tô",
       "publishedAt": "2026-11-19T19:00:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/19/hoc-sinh-bien-xe-xang-thanh-xe-dien-1-1795059145449869310061.jpg",
+        "src": "/images/news/xe-4.jpg",
         "alt": "Chiếc Suzuki Carry sau khi được học sinh chuyển sang chạy điện. Ảnh: Queenwood"
       },
       "content": [
@@ -462,7 +595,7 @@
       "section": "Xe máy",
       "publishedAt": "2026-11-13T00:00:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/660/471584752817336320/2026/11/13/xe-may-dien-vinfast-moi-1-1794543745320-17945437459331576645318-17945500409812094769299.jpeg",
+        "src": "/images/news/xe-5.jpg",
         "alt": "Hình ảnh VinFast công bố trước buổi ra mắt. Ảnh: VinFast"
       },
       "content": [
@@ -479,7 +612,7 @@
       "section": "Kinh nghiệm",
       "publishedAt": "2026-11-21T15:10:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/chu-tich-xa-kim-phu-thuyen-qua-hung-trau-trong-suong-som-ubnd-xa-kim-phu-1795245387640613139621.jpg",
+        "src": "/images/news/du-lich-2.jpg",
         "alt": "Thuyền đi qua Hung Trâu, xã Kim Phú, trong sương sớm. Ảnh: UBND xã Kim Phú"
       },
       "content": [
@@ -496,7 +629,7 @@
       "section": "Kinh nghiệm",
       "publishedAt": "2026-11-21T13:08:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/179516005110831529075458982338143152907545898233814b753fd82a979e571ca70d9b1510de970-1795234524766968783810.jpg",
+        "src": "/images/news/du-lich-3.jpg",
         "alt": "Trật tự viên du lịch làm nhiệm vụ tại Vũng Tàu. Ảnh: L.P."
       },
       "content": [
@@ -513,7 +646,7 @@
       "section": "Điểm đến",
       "publishedAt": "2026-11-21T06:22:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/20/2aobordyiewlm1pc13q6frnjp0a8rotia7whdagm-1795193347532412005568.jpg",
+        "src": "/images/news/du-lich-4.jpg",
         "alt": "Ông Đỗ Hùng Đức tại ngày hội văn hóa của tỉnh Tuyên Quang. Ảnh: Văn Long"
       },
       "content": [
@@ -530,7 +663,7 @@
       "section": "Điểm đến",
       "publishedAt": "2026-11-13T00:00:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/13/base64-17945595556991640367686.jpeg",
+        "src": "/images/news/du-lich-5.png",
         "alt": "Cảnh quan vùng cao nguyên đá Đồng Văn. Ảnh: Vũ Tuấn"
       },
       "content": [
@@ -547,7 +680,7 @@
       "section": "Ẩm thực",
       "publishedAt": "2026-09-09T16:38:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/9/9/ed9837363d7ebd20e46f-1788939661714291026877.jpg",
+        "src": "/images/news/du-lich-6.png",
         "alt": "Món ăn trong bài viết về du lịch ẩm thực Việt Nam. Ảnh: Hải Kim"
       },
       "content": [
@@ -564,7 +697,7 @@
       "section": "Đời sống",
       "publishedAt": "2026-11-21T14:36:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/screenshot-2026-11-21-at-143009-1795246227544907932435.png",
+        "src": "/images/news/van-hoa-2.jpg",
         "alt": "Thí sinh Nguyễn Trần Quốc Đạt ở cuộc thi nấu phở năm 2025. Ảnh: Hữu Hạnh"
       },
       "content": [
@@ -581,7 +714,7 @@
       "section": "Sách",
       "publishedAt": "2026-11-21T14:29:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/2aobore8uor7rbhdkobymhivup902jkickyvio5q-17952439513941131754968.jpg",
+        "src": "/images/news/van-hoa-3.jpeg",
         "alt": "Đại biểu tham quan các gian sách ở Côn Đảo. Ảnh: Vũ Phượng"
       },
       "content": [
@@ -598,7 +731,7 @@
       "section": "Di sản",
       "publishedAt": "2026-11-21T14:18:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/gia-toc-phan-chau-trinh-edit-rotate-17952459687181070645287.jpg",
+        "src": "/images/news/van-hoa-4.jpg",
         "alt": "Đại diện gia tộc Phan Châu Trinh bàn giao tư liệu tại Đà Nẵng. Ảnh: Trường Trung"
       },
       "content": [
@@ -615,7 +748,7 @@
       "section": "Đời sống",
       "publishedAt": "2026-11-21T06:30:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/1460/471584752817336320/2026/11/14/base64-1794646844831779191704.jpeg",
+        "src": "/images/news/van-hoa-5.jpg",
         "alt": "Cảnh trong vở diễn về Lê Văn Duyệt của sân khấu Idecaf. Ảnh: Linh Đoan"
       },
       "content": [
@@ -632,7 +765,7 @@
       "section": "Đời sống",
       "publishedAt": "2026-11-13T00:00:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/13/19-17945495365221625943092.jpg",
+        "src": "/images/news/van-hoa-6.jpg",
         "alt": "Buổi giới thiệu Tuần Văn hóa – Đại đoàn kết tại Đồng Nai. Ảnh: H.M."
       },
       "content": [
@@ -649,7 +782,7 @@
       "section": "Phim",
       "publishedAt": "2026-11-21T14:25:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2025/7/2/dominic-mclaughlin-harry-potter-3-1751433378414577497174.png",
+        "src": "/images/news/giai-tri-1.jpg",
         "alt": "Christopher Nolan và tạo hình của Matt Damon trong The Odyssey. Ảnh: AFP/Universal"
       },
       "content": [
@@ -666,7 +799,7 @@
       "section": "Phim",
       "publishedAt": "2026-11-21T12:08:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/anh-man-hinh-2026-11-21-luc-115041-17952366856131467262074.png",
+        "src": "/images/news/giai-tri-2.jpeg",
         "alt": "Shin Min Ah trong vai hoàng hậu Navier. Ảnh: Disney+"
       },
       "content": [
@@ -683,7 +816,7 @@
       "section": "Phim",
       "publishedAt": "2026-11-21T11:45:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/20/robert-pattinsongetty-2-1794876397900-179518571972651242424.jpeg",
+        "src": "/images/news/giai-tri-3.jpg",
         "alt": "Diễn viên Robert Pattinson. Ảnh: AFP"
       },
       "content": [
@@ -700,7 +833,7 @@
       "section": "Âm nhạc",
       "publishedAt": "2026-11-13T00:00:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/13/base64-1794569072687891923842.jpeg",
+        "src": "/images/news/giai-tri-4.jpg",
         "alt": "Giảng viên, bác sĩ Phan Hoàng Hải. Ảnh do nhân vật cung cấp"
       },
       "content": [
@@ -717,7 +850,7 @@
       "section": "Sân khấu",
       "publishedAt": "2026-09-18T19:23:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/9/18/thanhloc-kimxuan-1789724069132697961978.jpg",
+        "src": "/images/news/giai-tri-5.jpg",
         "alt": "Các nghệ sĩ trong vở Giáng Hương: Sân khấu về khuya. Ảnh: Kịch đoàn Thành Lộc"
       },
       "content": [
@@ -734,7 +867,7 @@
       "section": "Bóng đá",
       "publishedAt": "2026-11-21T11:32:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/20/u17-thai-lan-edit-17951862011721583065673.jpg",
+        "src": "/images/news/the-thao-4.jpg",
         "alt": "U17 Thái Lan và U17 Iraq trong trận quyết định ngôi đầu bảng B. Ảnh: Changsuek"
       },
       "content": [
@@ -751,7 +884,7 @@
       "section": "Bóng đá",
       "publishedAt": "2026-11-21T11:15:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/chu-ngoc-nguyen-luc-17952275277681482060977.jpg",
+        "src": "/images/news/the-thao-5.jpg",
         "alt": "Chu Ngọc Nguyễn Lực mang áo số 10 trong trận gặp U17 Bỉ. Ảnh: VFF"
       },
       "content": [
@@ -768,7 +901,7 @@
       "section": "Bóng đá",
       "publishedAt": "2026-11-21T10:00:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/isak-liverpool-edit-17952309252991622261331.jpg",
+        "src": "/images/news/the-thao-6.jpg",
         "alt": "Liverpool trước cuộc đối đầu với Manchester United. Ảnh: Reuters"
       },
       "content": [
@@ -785,7 +918,7 @@
       "section": "Thể thao học đường",
       "publishedAt": "2026-11-13T00:00:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/13/nguyen-khac-le-hoang-1-1794576369450422948645.jpg",
+        "src": "/images/news/the-thao-1.png",
         "alt": "Võ sĩ Nguyễn Khắc Lê Hoàng tại Olympic trẻ. Ảnh: Cục Thể dục thể thao"
       },
       "content": [
@@ -802,7 +935,7 @@
       "section": "Chạy bộ",
       "publishedAt": "2026-03-29T10:37:00+07:00",
       "image": {
-        "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/3/29/ngoc-hoa-1-17747550862821612042573.jpg",
+        "src": "/images/news/the-thao-2.jpeg",
         "alt": "Hoàng Thị Ngọc Hoa ở đoạn cuối đường chạy marathon. Ảnh: TPM"
       },
       "content": [
@@ -813,280 +946,6 @@
     }
   ],
   "categories": {
-    "giao-duc": [
-      {
-        "id": "edu-01",
-        "path": "/giao-duc/bai/edu-01",
-        "title": "Khi lớp học mở ra những cách học mới",
-        "summary": "Từ một câu hỏi nhỏ đến dự án của cả lớp, việc học trở nên gần gũi hơn khi học sinh được tự khám phá và cùng nhau tìm lời giải.",
-        "section": "Nhịp sống học đường",
-        "publishedAt": "2026-11-03T08:30:00+07:00",
-        "image": {
-          "src": "/images/education/classroom.jpg",
-          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
-        },
-        "content": [
-          "Trong một tiết học minh họa, cả lớp thử tìm nơi nóng nhất trong sân trường. Trước khi đo, mỗi nhóm đánh dấu chỗ mình dự đoán lên sơ đồ và giải thích vì sao. Các em thống nhất đo ở cùng một độ cao, vào cùng thời điểm, để kết quả giữa các nhóm có thể so sánh được.",
-          "Khi mang số đo về lớp, một nhóm nhận ra chỗ có mái che mát hơn dự kiến. Nhóm khác phát hiện mình đã ghi nhầm vị trí và đề nghị đo lại. Giáo viên dành thời gian để các em giải thích cách làm của mình trước khi cả lớp bàn cách bố trí một góc nghỉ có bóng mát.",
-          "Cuối buổi, mỗi học sinh viết một câu hỏi mới vào sổ. Từ những câu hỏi về bóng cây và hướng nắng, lớp có thêm đề tài cho buổi học sau."
-        ]
-      },
-      {
-        "id": "edu-02",
-        "path": "/giao-duc/bai/edu-02",
-        "title": "Chọn ngành học: bắt đầu từ sự hiểu mình",
-        "summary": "Một buổi trò chuyện hướng nghiệp giúp học sinh nhận diện sở thích và tìm hiểu những lựa chọn sau phổ thông.",
-        "section": "Tuyển sinh",
-        "publishedAt": "2026-11-03T08:15:00+07:00",
-        "image": {
-          "src": "/images/education/teamwork.jpg",
-          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
-        },
-        "content": [
-          "Một tờ giấy chia ba cột có thể mở đầu buổi hướng nghiệp: việc em thích làm, việc em muốn học thêm và điều em còn băn khoăn. Khi nhìn lại các việc cụ thể như sửa một món đồ, viết bài cho câu lạc bộ hay hướng dẫn bạn làm bài, học sinh có thêm căn cứ để nói về sở thích của mình.",
-          "Bước tiếp theo là đọc phần mô tả học phần của vài chương trình và thử một nhiệm vụ nhỏ liên quan. Người thích vẽ có thể thử làm sơ đồ chỉ đường cho một sự kiện, rồi tự hỏi mình hứng thú hơn với cách sắp xếp thông tin hay phần minh họa.",
-          "Ghi lại điều đã thử và một câu hỏi còn mở giúp buổi trao đổi với gia đình hoặc người đi trước cụ thể hơn. Danh sách ngành quan tâm cũng có thể thay đổi khi học sinh hiểu rõ hơn công việc hằng ngày của từng lĩnh vực."
-        ]
-      },
-      {
-        "id": "edu-03",
-        "path": "/giao-duc/bai/edu-03",
-        "title": "Một góc thư viện, nhiều thế giới để khám phá",
-        "summary": "Những giờ đọc sách cùng bạn bè nuôi dưỡng thói quen đặt câu hỏi và chia sẻ điều vừa học được.",
-        "section": "Nhịp sống học đường",
-        "publishedAt": "2026-11-03T08:00:00+07:00",
-        "image": {
-          "src": "/images/education/reading.jpg",
-          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
-        },
-        "content": [
-          "Một góc thư viện có thể dành một kệ nhỏ cho chủ đề thay đổi theo tuần. Với chủ đề thành phố, kệ có thể đặt cạnh nhau một truyện ngắn, một tập bản đồ và sách ảnh. Bạn đọc chọn cuốn mình muốn xem trước theo câu hỏi đang quan tâm.",
-          "Trong giờ đọc chung, mỗi người ghi lại một chi tiết khiến mình dừng lại. Một nhóm có thể đối chiếu con đường trong truyện với bản đồ, rồi thử giải thích vì sao hai cuốn sách mô tả cùng một nơi theo hai cách khác nhau.",
-          "Những tấm thẻ giới thiệu sách ngắn ở cạnh kệ giúp người đến sau tiếp tục cuộc trò chuyện. Một câu hỏi còn bỏ ngỏ trên thẻ cũng có thể gợi ý cuốn tiếp theo để tìm đọc."
-        ]
-      },
-      {
-        "id": "edu-04",
-        "path": "/giao-duc/bai/edu-04",
-        "title": "Người thầy kiên nhẫn với từng câu hỏi",
-        "summary": "Không chỉ giảng bài, thầy cô còn là người khích lệ học trò thử lại sau mỗi lần chưa thành công.",
-        "section": "Chân dung nhà giáo",
-        "publishedAt": "2026-11-03T07:45:00+07:00",
-        "image": {
-          "src": "/images/education/library.jpg",
-          "alt": "Các bạn trẻ học tập trong không gian thư viện"
-        },
-        "content": [
-          "Trong tình huống minh họa, một học sinh nói rằng em hiểu đề bài nhưng mắc kẹt ở bước đầu. Giáo viên mời em vẽ lại dữ kiện và chỉ ra phần đã biết. Nhìn vào hình, cả hai phát hiện một mối liên hệ em từng dùng trong bài tập trước.",
-          "Lời gợi ý chỉ dừng ở mối liên hệ đó. Học sinh được thử tiếp, rồi giải thích vì sao lần này em chọn cách khác. Những chỗ còn vướng được đánh dấu để hai thầy trò quay lại sau giờ học.",
-          "Một tờ giấy nhỏ để học sinh ghi câu hỏi cuối tiết giúp giáo viên nhận ra các vướng mắc mà lớp chưa kịp nói thành lời. Có câu hỏi được trả lời bằng ví dụ ngắn ở buổi sau, có câu được dành cho một cuộc trao đổi riêng."
-        ]
-      },
-      {
-        "id": "edu-05",
-        "path": "/giao-duc/bai/edu-05",
-        "title": "Chuẩn bị hồ sơ học tập: từng bước nhỏ để tự tin hơn",
-        "summary": "Sắp xếp giấy tờ, ghi lại hoạt động và đọc kỹ yêu cầu là những bước đầu cho một kế hoạch học tập có chủ đích.",
-        "section": "Tuyển sinh",
-        "publishedAt": "2026-11-02T17:00:00+07:00",
-        "image": {
-          "src": "/images/education/teamwork.jpg",
-          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
-        },
-        "content": [
-          "Một thư mục hồ sơ dễ quản lý có thể bắt đầu bằng ba mục: giấy tờ đã có, tài liệu cần xin và bản nháp đang viết. Đặt tên tệp theo nội dung và ngày cập nhật giúp nhận ra phiên bản cần dùng khi mở lại sau vài tuần.",
-          "Với hoạt động học tập, hãy ghi rõ mình phụ trách phần nào, đã làm được gì và còn muốn cải thiện điều gì. Chẳng hạn, nếu từng làm việc nhóm để thiết kế một mô hình, người viết có thể mô tả bản phác thảo mình thực hiện và một lần sửa theo góp ý.",
-          "Trước lúc gửi, đối chiếu từng mục với hướng dẫn của chương trình đang quan tâm. Một lượt tự mở lại tệp kiểm tra chữ có đọc được và thông tin cá nhân có đúng giúp tránh những lỗi dễ bỏ qua."
-        ]
-      },
-      {
-        "id": "edu-06",
-        "path": "/giao-duc/bai/edu-06",
-        "title": "Câu lạc bộ đọc sách kết nối những người bạn mới",
-        "summary": "Một cuốn sách có thể trở thành điểm khởi đầu cho cuộc trò chuyện giữa những học sinh chưa từng quen biết.",
-        "section": "Nhịp sống học đường",
-        "publishedAt": "2026-11-02T16:30:00+07:00",
-        "image": {
-          "src": "/images/education/reading.jpg",
-          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
-        },
-        "content": [
-          "Buổi gặp đầu có thể bắt đầu bằng việc mỗi người chọn một đoạn ngắn và giải thích vì sao muốn đọc nó cho cả nhóm. Một người nhớ đến nhân vật, người khác để ý cách câu chuyện chuyển cảnh. Những điểm khác nhau cho các bạn đề tài để hỏi nhau ngay cả khi mới gặp.",
-          "Để người ít nói dễ tham gia, nhóm có thể chia cặp trong vài phút trước khi chia sẻ chung. Câu hỏi như tình tiết nào khiến bạn đổi ý về một nhân vật thường mở ra cuộc trao đổi cụ thể hơn việc chấm điểm cuốn sách.",
-          "Cuối buổi, nhóm đổi cho nhau một lời giới thiệu sách viết tay. Khi gặp lại, mỗi bạn có thể kể mình đã đọc đến đâu hoặc đề nghị thêm một cuốn cùng chủ đề."
-        ]
-      },
-      {
-        "id": "edu-07",
-        "path": "/giao-duc/bai/edu-07",
-        "title": "Hành trang du học không chỉ có ngoại ngữ",
-        "summary": "Kỹ năng tự chăm sóc, quản lý chi tiêu và tìm kiếm hỗ trợ cũng cần được chuẩn bị trước một hành trình xa nhà.",
-        "section": "Du học",
-        "publishedAt": "2026-11-02T15:20:00+07:00",
-        "image": {
-          "src": "/images/education/library.jpg",
-          "alt": "Các bạn trẻ học tập trong không gian thư viện"
-        },
-        "content": [
-          "Trước khi sống xa nhà, người học có thể thử tự lên kế hoạch cho một tuần: đi chợ, giặt đồ, chuẩn bị bữa ăn và dành thời gian nghỉ. Lần thử này giúp hình dung khoản nào cần dự trù và việc nào dễ bị quên khi lịch học dày lên.",
-          "Một bảng chi tiêu đơn giản nên có chỗ cho khoản cố định, khoản thay đổi và một phần dành cho phát sinh. Thử tính trước vài tình huống như đổi chỗ ở hoặc mua dụng cụ học tập sẽ giúp nhìn rõ các khoản có thể điều chỉnh.",
-          "Danh sách liên hệ hỗ trợ cũng nên được chuẩn bị trước. Người học có thể lưu thông tin bộ phận sinh viên, người phụ trách chỗ ở và một người thân để biết sẽ hỏi ai khi gặp khó khăn."
-        ]
-      },
-      {
-        "id": "edu-08",
-        "path": "/giao-duc/bai/edu-08",
-        "title": "Để mỗi học sinh đều có cơ hội lên tiếng",
-        "summary": "Những hoạt động nhóm nhỏ tạo thêm không gian cho học sinh chia sẻ ý tưởng theo cách riêng của mình.",
-        "section": "Câu chuyện giáo dục",
-        "publishedAt": "2026-11-02T14:00:00+07:00",
-        "image": {
-          "src": "/images/education/classroom.jpg",
-          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
-        },
-        "content": [
-          "Trong một hoạt động thảo luận minh họa, giáo viên cho cả lớp thời gian viết ý kiến trước khi trao đổi. Một số em chọn phác sơ đồ, số khác chỉ ghi một câu. Khi chuyển sang nhóm nhỏ, mọi người đã có điều cụ thể để chia sẻ.",
-          "Để việc phân vai công bằng hơn, nhóm có thể luân phiên người ghi chép, người theo dõi thời gian và người trình bày. Bạn chưa muốn nói trước lớp vẫn có thể đóng góp bằng cách viết các ý chính để nhóm dùng khi báo cáo.",
-          "Sau buổi học, giáo viên hỏi riêng cả lớp hình thức nào giúp mỗi em tham gia dễ hơn. Câu trả lời có thể gợi ý thêm thời gian chuẩn bị, đổi cách lập nhóm hoặc mở một kênh viết ý kiến sau giờ học."
-        ]
-      },
-      {
-        "id": "edu-09",
-        "path": "/giao-duc/bai/edu-09",
-        "title": "Cô giáo và những buổi học từ khu vườn nhỏ",
-        "summary": "Quan sát một chiếc lá, ghi lại sự thay đổi của cây giúp kiến thức khoa học trở nên sinh động.",
-        "section": "Chân dung nhà giáo",
-        "publishedAt": "2026-11-02T11:30:00+07:00",
-        "image": {
-          "src": "/images/education/classroom.jpg",
-          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
-        },
-        "content": [
-          "Trong câu chuyện minh họa, cô giáo chọn hai chậu cây cùng loại cho lớp làm quen với nhật ký quan sát. Học sinh tự phác hình chiếc lá đầu tiên, ghi vị trí đặt chậu và mô tả góc có nắng bằng lời của mình.",
-          "Mỗi buổi quan sát, các nhóm trở lại đúng chậu đã chọn và ghi điều mình thấy trước khi giải thích nguyên nhân. Có nhóm ban đầu đo chiều cao từ thành chậu, sau đó đổi sang cùng một mốc ở mặt đất để các lần đo dễ đối chiếu.",
-          "Khi mang nhật ký ra trao đổi, lớp tìm được những câu hỏi thú vị chỉ từ các mô tả nhỏ. Nếu một lá đổi màu hoặc một chậu nghiêng đi, học sinh có thể đề xuất quan sát thêm vào buổi tiếp theo."
-        ]
-      },
-      {
-        "id": "edu-10",
-        "path": "/giao-duc/bai/edu-10",
-        "title": "Tìm học bổng với một kế hoạch vừa sức",
-        "summary": "Thay vì gửi hồ sơ vội vàng, người học có thể bắt đầu bằng danh sách tiêu chí và lịch chuẩn bị phù hợp.",
-        "section": "Du học",
-        "publishedAt": "2026-11-02T10:15:00+07:00",
-        "image": {
-          "src": "/images/education/teamwork.jpg",
-          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
-        },
-        "content": [
-          "Người tìm học bổng có thể lập bảng theo dõi gồm điều kiện, hạn nộp, giấy tờ và đường dẫn đến thông báo của từng chương trình. Bắt đầu với vài lựa chọn phù hợp giúp dành thời gian đọc kỹ yêu cầu và kiểm tra các khoản được hỗ trợ.",
-          "Từ hạn cuối, hãy tính ngược thời gian cho những bước phụ thuộc vào người khác, chẳng hạn xin nhận xét hoặc xin bản sao hồ sơ. Chừa một khoảng để đọc lại và mở từng tệp đính kèm giúp việc nộp hồ sơ bớt gấp gáp.",
-          "Với bài giới thiệu bản thân, có thể chọn một trải nghiệm mình hiểu rõ và kể về quyết định đã đưa ra. Góp ý từ người đọc thử nên giúp đoạn viết sáng rõ hơn mà vẫn giữ được lời kể của chính người nộp."
-        ]
-      },
-      {
-        "id": "edu-11",
-        "path": "/giao-duc/bai/edu-11",
-        "title": "Học cách kiểm chứng thông tin ngay từ lớp học",
-        "summary": "So sánh nhiều nguồn và đặt câu hỏi về bằng chứng giúp học sinh xây dựng thói quen tiếp nhận thông tin cẩn trọng.",
-        "section": "Câu chuyện giáo dục",
-        "publishedAt": "2026-11-02T09:00:00+07:00",
-        "image": {
-          "src": "/images/education/library.jpg",
-          "alt": "Các bạn trẻ học tập trong không gian thư viện"
-        },
-        "content": [
-          "Một bài tập minh họa có thể đưa ra hai bản tin giả định về cùng một hoạt động của lớp. Học sinh gạch chân những chi tiết giống nhau, đánh dấu điểm mâu thuẫn và tìm trong mỗi bản tin chỗ nào cho biết thông tin đến từ đâu.",
-          "Khi gặp một bức ảnh, nhóm thử hỏi bức ảnh được chụp ở đâu, vào lúc nào và phần chú thích có cung cấp đủ ngữ cảnh hay không. Nếu dữ kiện còn thiếu, nhóm ghi rõ câu hỏi cần kiểm tra thêm trước khi dùng ảnh để kết luận.",
-          "Sản phẩm cuối giờ có thể là một tờ ghi chú ngắn gồm điều đã đối chiếu được và điều còn chưa rõ. Việc viết lại nguồn bên cạnh từng nhận định giúp người khác lần theo quá trình kiểm tra."
-        ]
-      },
-      {
-        "id": "edu-12",
-        "path": "/giao-duc/bai/edu-12",
-        "title": "Ngày hội hướng nghiệp: thử trước khi chọn",
-        "summary": "Trải nghiệm công việc qua dự án nhỏ là một cách để học sinh hiểu rõ hơn điều mình muốn theo đuổi.",
-        "section": "Tuyển sinh",
-        "publishedAt": "2026-11-01T16:45:00+07:00",
-        "image": {
-          "src": "/images/education/teamwork.jpg",
-          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
-        },
-        "content": [
-          "Một ngày hội hướng nghiệp minh họa có thể chia thành các trạm với nhiệm vụ ngắn. Ở trạm thiết kế, nhóm thử dựng bố cục cho một bảng chỉ dẫn. Ở trạm tổ chức sự kiện, nhóm sắp thứ tự công việc khi địa điểm bất ngờ thay đổi.",
-          "Sau mỗi lượt, học sinh ghi lại phần việc mình muốn thử thêm và phần khiến mình mất nhiều thời gian. Người hướng dẫn có thể giải thích trong thực tế các công việc tương tự thường được chia cho ai và cần phối hợp như thế nào.",
-          "Khi ra về, mỗi bạn chọn một bước tìm hiểu tiếp, chẳng hạn đọc mô tả một chương trình học hoặc hỏi người làm nghề về một ngày làm việc điển hình. Trải nghiệm của buổi thử trở thành tư liệu để đặt những câu hỏi sát với sở thích của mình."
-        ]
-      },
-      {
-        "id": "edu-13",
-        "path": "/giao-duc/bai/edu-13",
-        "title": "Bữa trưa ở trường và những câu chuyện sẻ chia",
-        "summary": "Những cuộc trò chuyện giản dị trong giờ nghỉ góp phần tạo nên một môi trường học tập thân thiện.",
-        "section": "Nhịp sống học đường",
-        "publishedAt": "2026-11-01T14:30:00+07:00",
-        "image": {
-          "src": "/images/education/reading.jpg",
-          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
-        },
-        "content": [
-          "Ở bàn ăn trong câu chuyện minh họa, một bạn mới chuyển lớp chưa biết ngồi đâu. Nhóm bạn bên cạnh chủ động để trống một chỗ và bắt chuyện bằng một câu hỏi về món ăn hôm đó. Chuyện nhỏ ấy giúp bạn mới có người để chào khi gặp lại vào giờ ra chơi.",
-          "Giờ trưa cũng là lúc cả nhóm học cách để ý đến thói quen của nhau. Có bạn muốn nói chuyện, có bạn cần vài phút nghỉ yên tĩnh. Việc hỏi trước khi rủ thêm người hoặc chia đồ ăn giúp mọi người tham gia theo cách mình thấy thoải mái.",
-          "Trước khi quay lại lớp, các bạn thay phiên dọn chỗ ngồi. Từ một bàn ăn dùng chung, học sinh có thêm dịp tập những việc nhỏ như mời bạn vào nhóm và để lại không gian gọn gàng cho lượt sau."
-        ]
-      },
-      {
-        "id": "edu-14",
-        "path": "/giao-duc/bai/edu-14",
-        "title": "Thầy cô cùng học với công nghệ mới",
-        "summary": "Một nhóm giáo viên chia sẻ cách lựa chọn công cụ số phù hợp, giữ sự tương tác với học sinh ở trung tâm.",
-        "section": "Chân dung nhà giáo",
-        "publishedAt": "2026-11-01T10:00:00+07:00",
-        "image": {
-          "src": "/images/education/library.jpg",
-          "alt": "Các bạn trẻ học tập trong không gian thư viện"
-        },
-        "content": [
-          "Trong buổi trao đổi minh họa, một nhóm giáo viên chọn việc thu câu hỏi cuối tiết để thử công cụ số. Một người soạn biểu mẫu ngắn, người khác đóng vai học sinh và mở thử bằng điện thoại. Cả nhóm cùng ghi lại những thao tác dễ vướng.",
-          "Tiêu chí thử nghiệm là học sinh có thể gửi câu hỏi nhanh và giáo viên đọc được trước tiết sau. Nhóm chuẩn bị thêm phiếu giấy cho người không thuận tiện dùng thiết bị, rồi thử tổng hợp cả hai nguồn phản hồi vào cùng một danh sách.",
-          "Sau buổi dạy, các thầy cô có thể so sánh câu hỏi thu được với mục tiêu của tiết học. Nếu biểu mẫu làm mất nhiều thời gian, họ có thể rút bớt bước hoặc đưa hoạt động trở lại một cuộc trao đổi trực tiếp."
-        ]
-      },
-      {
-        "id": "edu-15",
-        "path": "/giao-duc/bai/edu-15",
-        "title": "Làm quen môi trường học tập đa văn hóa",
-        "summary": "Lắng nghe, tôn trọng khác biệt và chủ động hỏi giúp người học kết nối tốt hơn trong một cộng đồng mới.",
-        "section": "Du học",
-        "publishedAt": "2026-10-31T15:00:00+07:00",
-        "image": {
-          "src": "/images/education/teamwork.jpg",
-          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
-        },
-        "content": [
-          "Ngày đầu làm bài nhóm ở một môi trường mới, người học có thể gặp những cách khác nhau để góp ý hoặc chia phần việc. Một câu hỏi mở về cách cả nhóm muốn phối hợp thường giúp làm rõ kỳ vọng, nhất là khi thành viên chưa quen cách làm của nhau.",
-          "Sau khi phân công, nhóm có thể viết lại việc của mỗi người, thời điểm trao đổi bản nháp và chỗ lưu tài liệu chung. Khi cách diễn đạt còn mơ hồ, thử nhắc lại điều mình hiểu giúp cả nhóm sớm nhận ra chỗ cần điều chỉnh.",
-          "Ngoài lớp học, một buổi sinh hoạt câu lạc bộ hoặc cuộc trò chuyện với bạn cùng lớp có thể tạo cơ hội để hỏi về những tập quán chưa quen. Kể lại một thói quen của mình cũng là một cách để việc làm quen diễn ra từ hai phía."
-        ]
-      },
-      {
-        "id": "edu-16",
-        "path": "/giao-duc/bai/edu-16",
-        "title": "Một lời động viên có thể thay đổi buổi học",
-        "summary": "Nhìn nhận nỗ lực thay vì chỉ nhìn điểm số giúp học sinh mạnh dạn tiếp tục thử sức với điều mới.",
-        "section": "Câu chuyện giáo dục",
-        "publishedAt": "2026-10-31T09:30:00+07:00",
-        "image": {
-          "src": "/images/education/classroom.jpg",
-          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
-        },
-        "content": [
-          "Trong bài tập làm cầu giấy minh họa, mô hình của một nhóm bị gập ở giữa. Giáo viên chỉ ra rằng nhóm đã thử đặt vật nặng ở nhiều vị trí để tìm chỗ yếu. Ghi nhận cụ thể ấy giúp cả nhóm thấy dữ liệu mình vừa thu được có thể dùng cho lần thử tiếp theo.",
-          "Một học sinh đề xuất gấp mép giấy, bạn khác muốn đổi khoảng cách giữa hai điểm tựa. Nhóm quyết định thử từng thay đổi một để quan sát tác động. Sau lần thử mới, các em quay lại giải thích dự đoán nào của mình đã thay đổi.",
-          "Khi tổng kết, giáo viên mời học sinh kể một việc muốn thử thêm thay vì chỉ ghi kết quả. Một lời động viên gắn với lựa chọn hoặc cách làm cụ thể có thể giúp các em hình dung được bước tiếp theo."
-        ]
-      }
-    ],
     "thoi-su": [
       {
         "id": "ts-01",
@@ -1097,14 +956,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts01/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Trước thềm mùa cao điểm cuối năm, hàng loạt tỉnh, thành phố trên cả nước đồng loạt triển khai công tác rà soát và khảo sát thực địa tại các điểm thường xuyên xảy ra ùn tắc giao thông. Lực lượng Cảnh sát giao thông phối hợp với đơn vị quản lý đô thị ghi nhận hiện trạng tại nhiều nút giao trọng điểm vào giờ cao điểm sáng và chiều.",
-          "Qua khảo sát, nhiều tuyến đường huyết mạch ghi nhận mật độ phương tiện tăng từ 15 đến 20% so với cùng kỳ năm ngoái. Nguyên nhân chính được xác định là sự gia tăng phương tiện cá nhân, kết hợp với tình trạng lấn chiếm vỉa hè để buôn bán và đỗ xe không đúng quy định.",
-          "Các cơ quan chức năng đề xuất một loạt giải pháp ngắn hạn như điều chỉnh thời gian đèn tín hiệu, bổ sung lực lượng điều tiết vào giờ cao điểm và mở thêm làn đường tạm thời tại một số điểm. Về dài hạn, nhiều địa phương kiến nghị đẩy nhanh tiến độ các dự án hạ tầng giao thông đang triển khai dở dang.",
-          "Đại diện Sở Giao thông - Vận tải một tỉnh miền Trung cho biết: đơn vị đã lên phương án phân luồng cụ thể cho từng tuyến, đồng thời tăng cường tuyên truyền để người dân chủ động sắp xếp giờ ra đường hợp lý. Dự kiến kế hoạch sẽ được triển khai đồng bộ từ đầu tháng 12.",
-          "Ngoài việc điều chỉnh tổ chức giao thông, nhiều thành phố cũng đẩy mạnh vận động người dân sử dụng phương tiện công cộng thông qua các chương trình ưu đãi vé xe buýt và mở rộng mạng lưới xe đạp công cộng tại khu vực trung tâm."
-        ]
+        }
       },
       {
         "id": "ts-02",
@@ -1115,14 +967,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts02/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Kỳ họp cuối năm của Hội đồng nhân dân các cấp đang diễn ra sôi nổi trên cả nước với trọng tâm là thảo luận về các dự án đầu tư công trọng điểm, đặc biệt là những công trình hạ tầng giao thông, thủy lợi và y tế được ưu tiên hoàn thành trong giai đoạn 2024–2026.",
-          "Nhiều đại biểu nêu lo ngại về tình trạng chậm giải ngân vốn đầu tư công, khi tỷ lệ giải ngân tính đến cuối tháng 10 mới đạt khoảng 65% kế hoạch cả năm. Nguyên nhân được chỉ ra gồm vướng mắc trong công tác giải phóng mặt bằng, thiếu nguyên vật liệu và thủ tục điều chỉnh dự án kéo dài.",
-          "Về nguồn vốn, một số đại biểu đề nghị cơ quan chức năng làm rõ cơ chế phân bổ và điều chuyển vốn giữa các dự án, tránh tình trạng có dự án dư vốn trong khi dự án khác thiếu nguồn để thi công liên tục.",
-          "Liên quan đến cơ chế giám sát, đại biểu nhiều tỉnh đề xuất tăng cường vai trò của Ban kinh tế - ngân sách HĐND trong việc kiểm tra tiến độ định kỳ hàng quý thay vì chỉ báo cáo hai lần mỗi năm. Đề xuất này nhận được sự đồng tình của đông đảo đại biểu.",
-          "Chủ tịch HĐND một tỉnh phát biểu kết luận phiên thảo luận, nhấn mạnh cần có quyết tâm chính trị cao và trách nhiệm rõ ràng của từng cơ quan chủ quản để bảo đảm các dự án trọng điểm hoàn thành đúng tiến độ, phát huy hiệu quả đầu tư cho cộng đồng."
-        ]
+        }
       },
       {
         "id": "ts-03",
@@ -1133,14 +978,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts03/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Nhiều xã, phường trên cả nước đã bố trí điểm hỗ trợ người dân đăng ký và sử dụng dịch vụ công trực tuyến ngay tại trụ sở UBND, nhằm giúp những người cao tuổi, người ít tiếp cận công nghệ vẫn có thể hoàn thành các thủ tục hành chính qua nền tảng số.",
-          "Mỗi điểm hỗ trợ được trang bị máy tính bảng hoặc máy tính để bàn, kết nối internet ổn định và có cán bộ chuyên trách hướng dẫn tận tình. Người dân đến có thể nhờ hỗ trợ từ khâu tạo tài khoản, xác thực danh tính đến điền mẫu và nộp hồ sơ trực tuyến.",
-          "Theo thống kê từ một số phường thí điểm, số lượng hồ sơ được nộp qua cổng dịch vụ công tăng đáng kể, trong đó lượng người lần đầu sử dụng chiếm hơn 40% trong hai tháng đầu triển khai mô hình.",
-          "Chị Nguyễn Thị H., 58 tuổi, chia sẻ: \"Trước đây tôi không biết dùng điện thoại thông minh để nộp giấy tờ, nhưng được cán bộ ở đây hướng dẫn từng bước nên giờ cũng làm được. Khỏi mất công đi lại nhiều lần.\"",
-          "Các chuyên gia nhận định, mô hình điểm hỗ trợ tại cơ sở là bước đệm quan trọng trong lộ trình chuyển đổi số, giúp không để ai bị bỏ lại phía sau trong quá trình hiện đại hóa hành chính công."
-        ]
+        }
       },
       {
         "id": "ts-04",
@@ -1151,14 +989,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts04/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Khi những tia nắng chiều còn rải vàng trên mặt sông, khu chợ đêm ven bờ đã bắt đầu thức dậy. Từng gánh hàng, từng sạp xếp dần ngay ngắn, những người tiểu thương tất bật chuẩn bị cho một đêm mưu sinh.",
-          "Chị Lan, 42 tuổi, bán bánh tráng cuốn ở đây đã hơn mười lăm năm. Chị kể, nghề này đòi hỏi dậy từ sáng sớm để chuẩn bị nguyên liệu, rồi ra chợ từ bốn giờ chiều và dọn hàng về gần nửa đêm. \"Mệt nhưng vui, vì khách quen đến mua là như gặp người thân,\" chị cười nói.",
-          "Phía sau sự nhộn nhịp của chợ là đội công nhân vệ sinh thầm lặng. Mỗi đêm, họ làm sạch hàng trăm mét vuông mặt đường chợ, từ rác thực phẩm đến bao bì nhựa, để sáng hôm sau khu chợ lại sạch sẽ đón ngày mới.",
-          "Anh Minh, trưởng tổ vệ sinh, cho biết công việc nặng nhất là đêm thứ Bảy và Chủ nhật khi lượng khách đông gấp đôi ngày thường. \"Tụi tôi phải chia ca, một ca dọn trong lúc chợ còn họp để giữ thông thoáng, một ca dọn sau khi tan chợ.\"",
-          "Khu chợ đêm ven sông không chỉ là nơi mua bán mà còn là không gian sinh hoạt cộng đồng quen thuộc của nhiều thế hệ người dân địa phương. Những người giữ nhịp cho khu chợ, dù là tiểu thương hay công nhân vệ sinh, đều góp phần duy trì một nét văn hóa đặc trưng khó phai."
-        ]
+        }
       },
       {
         "id": "ts-05",
@@ -1169,14 +1000,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts05/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Trung tâm Dự báo Khí tượng Thủy văn Quốc gia cho biết, từ đêm ngày 8 đến ngày 10 tháng 11, một đợt không khí lạnh mạnh sẽ tràn xuống các tỉnh Bắc Bộ và Bắc Trung Bộ. Nhiệt độ tại vùng núi phía Bắc có thể xuống dưới 10 độ C, trong khi tại Hà Nội dao động từ 14 đến 18 độ C.",
-          "Các tỉnh ven biển miền Bắc sẽ có gió Đông Bắc mạnh cấp 4-5, biển động, tàu thuyền cần thận trọng khi ra khơi. Khu vực Thanh Hóa đến Hà Tĩnh cũng có thể xuất hiện mưa vừa đến mưa to trong hai ngày đầu tuần.",
-          "Cơ quan y tế các địa phương khuyến cáo người dân chú ý giữ ấm cơ thể, đặc biệt là trẻ nhỏ và người cao tuổi dễ mắc các bệnh đường hô hấp khi thời tiết thay đổi đột ngột. Nên bổ sung rau xanh, trái cây và uống đủ nước dù trời lạnh.",
-          "Đối với người lao động ngoài trời và học sinh đi học sáng sớm, các chuyên gia khuyên nên mặc nhiều lớp quần áo mỏng thay vì một áo dày, để dễ điều chỉnh khi nhiệt độ trong ngày thay đổi. Khăn quàng cổ và mũ ấm rất cần thiết trong giai đoạn chuyển mùa.",
-          "Dự báo đến cuối tuần, nhiệt độ có thể phục hồi nhẹ, song trời vẫn âm u. Người dân nên theo dõi thường xuyên bản tin dự báo thời tiết để chủ động sắp xếp công việc và phòng tránh rủi ro do thời tiết gây ra."
-        ]
+        }
       },
       {
         "id": "ts-06",
@@ -1187,12 +1011,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts06/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Trước mùa hè, nhiều trường phối hợp với lực lượng địa phương tổ chức các buổi tuyên truyền phòng chống đuối nước. Học sinh được học cách nhận biết nơi nguy hiểm như ao hồ, kênh rạch và bãi tắm không có người trông coi.",
-          "Bên cạnh phần lý thuyết, các em tập bơi trong hồ có huấn luyện viên và làm quen kỹ năng cứu hộ cơ bản: giữ bình tĩnh, nổi theo tư thế an toàn và gọi người lớn hỗ trợ thay vì lao xuống cứu bạn.",
-          "Nhà trường đề nghị phụ huynh cùng nhắc con không tự ý tắm ở nơi vắng người, luôn có người lớn đi cùng và mặc áo phao khi tham gia hoạt động dưới nước."
-        ]
+        }
       },
       {
         "id": "ts-07",
@@ -1203,12 +1022,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts07/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Hội nghị trực tuyến đánh giá kết quả cải cách hành chính quý III quy tụ đại diện nhiều địa phương. Mỗi đơn vị báo cáo số hồ sơ đã tiếp nhận, tỷ lệ giải quyết đúng hạn và mức độ hài lòng của người dân.",
-          "Phần lớn địa phương cho biết thủ tục được rút ngắn nhờ liên thông dữ liệu, nhưng vẫn còn khó khăn ở hạ tầng mạng, kỹ năng số của cán bộ và việc đồng bộ giữa các phần mềm.",
-          "Hội nghị thống nhất tiếp tục rà soát thủ tục, bổ sung hướng dẫn và tăng cường đào tạo, đồng thời giao các đơn vị báo cáo tiến độ khắc phục trong quý tiếp theo."
-        ]
+        }
       },
       {
         "id": "ts-08",
@@ -1219,12 +1033,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts08/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Giữa mùa lạnh, một ngôi trường vùng cao vẫn đón học sinh trong những lớp học cũ, mái tôn dột và gió lùa qua khe cửa. Thầy cô nói điều các em cần trước hết là một nơi đủ ấm để ngồi học.",
-          "Phụ huynh góp công thay mái, trám vách và sơn lại bàn ghế vào những ngày nghỉ. Một số nhóm tình nguyện từ thành phố gửi thêm sách vở và áo ấm, còn giáo viên tự làm đồ dùng dạy học từ vật liệu sẵn có.",
-          "Dù điều kiện còn nhiều thiếu thốn, tiếng đọc bài buổi sáng vẫn vang khắp sân trường. Những người trong cuộc mong việc sửa chữa được duy trì lâu dài để các em có chỗ học ổn định."
-        ]
+        }
       },
       {
         "id": "ts-09",
@@ -1235,12 +1044,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts09/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Gần đây xuất hiện nhiều tin nhắn mạo danh cơ quan nhà nước, thông báo người nhận có khoản hoàn thuế, bị phạt nguội hoặc cần cập nhật giấy tờ. Tin nhắn thường kèm đường dẫn lạ và thúc giục xử lý trong thời gian ngắn.",
-          "Người dân được khuyến cáo không bấm vào liên kết lạ, không cung cấp mã xác thực, mật khẩu hay thông tin tài khoản khi chưa kiểm chứng. Cơ quan chức năng thường không yêu cầu cung cấp những thông tin này qua tin nhắn.",
-          "Khi nghi ngờ, hãy tự tra cứu địa chỉ chính thức của cơ quan, gọi số điện thoại đã công bố để xác minh và báo cho người thân, nhất là người cao tuổi. Nếu đã lộ thông tin, cần liên hệ ngay ngân hàng và cơ quan công an địa phương."
-        ]
+        }
       },
       {
         "id": "ts-10",
@@ -1251,12 +1055,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts10/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Thành phố thí điểm mô hình thu gom rác tại nguồn ở một số khu dân cư. Mỗi hộ được phát hai thùng, một cho rác hữu cơ và một cho rác tái chế, kèm tờ hướng dẫn cách phân loại.",
-          "Lịch thu gom được điều chỉnh theo thói quen sinh hoạt, ưu tiên khung giờ khi người dân có mặt. Các tổ dân phố cử người hướng dẫn tại chỗ, nhắc nhẹ nhàng những hộ chưa quen với việc tách rác.",
-          "Sau giai đoạn thí điểm, đơn vị tổ chức sẽ lắng nghe phản hồi, đánh giá hiệu quả và cân nhắc nhân rộng. Người dân cho rằng điều quan trọng nhất là thói quen được duy trì đều đặn."
-        ]
+        }
       },
       {
         "id": "ts-11",
@@ -1267,12 +1066,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts11/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Tại một buổi góp ý, các chuyên gia thảo luận việc số hóa hồ sơ đất đai ở cấp cơ sở. Họ cho rằng số hóa không chỉ là quét giấy tờ mà còn là chuẩn hóa thông tin để tra cứu, cập nhật và đối chiếu thuận tiện.",
-          "Ý kiến nhấn mạnh cần đồng bộ dữ liệu giữa các cấp, tránh tình trạng mỗi nơi giữ một bản khác nhau khiến người dân phải nộp lại giấy tờ nhiều lần. Việc phân quyền truy cập và lưu vết chỉnh sửa cũng cần được quy định rõ.",
-          "Một số đại biểu đề xuất thí điểm ở vài địa bàn trước khi nhân rộng, đồng thời đào tạo cán bộ địa chính và hướng dẫn người dân tra cứu thông tin của mình."
-        ]
+        }
       },
       {
         "id": "ts-12",
@@ -1283,12 +1077,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts12/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Lễ ra quân chiến dịch làm sạch bờ biển đầu mùa đông thu hút hàng nghìn tình nguyện viên, gồm học sinh, sinh viên, người dân địa phương và các nhóm bảo vệ môi trường. Mọi người được phát găng tay, túi rác và hướng dẫn an toàn.",
-          "Ngoài nhặt rác, các nhóm còn khảo sát loại rác thải phổ biến, ghi chép số lượng và đánh dấu những đoạn bờ biển tích tụ nhiều rác. Số liệu này giúp đơn vị tổ chức đề xuất giải pháp lâu dài.",
-          "Chương trình có phần trao đổi kiến thức bảo vệ biển như hạn chế đồ nhựa dùng một lần, phân loại rác tại nhà và cách xử lý rác đúng nơi quy định."
-        ]
+        }
       },
       {
         "id": "ts-13",
@@ -1299,12 +1088,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts13/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Một hợp tác xã nông nghiệp ở miền Trung mở rộng mô hình tiêu thụ trực tuyến, đưa nông sản của các hộ thành viên lên nền tảng chung. Mỗi sản phẩm có mô tả, hình ảnh và thông tin vùng trồng để người mua dễ tìm hiểu.",
-          "Nhờ bán trực tiếp, bà con giảm được khâu trung gian và chủ động hơn trong việc định giá. Hợp tác xã tổ chức tập huấn cách chụp ảnh sản phẩm, đóng gói và trả lời khách để các hộ cùng tham gia.",
-          "Thách thức lớn là vận chuyển hàng tươi và giữ chất lượng đồng đều giữa các hộ. Hợp tác xã đang thử nghiệm quy trình kiểm tra trước khi giao và liên kết với đơn vị vận chuyển ổn định."
-        ]
+        }
       },
       {
         "id": "ts-14",
@@ -1315,12 +1099,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts14/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Một trường tiểu học tổ chức ngày hội an toàn giao thông cho học sinh đầu cấp. Các em lần lượt tham gia những trạm trải nghiệm: nhận biết biển báo, quan sát đèn tín hiệu và tập qua đường đúng nơi quy định.",
-          "Giáo viên dựng tình huống mô phỏng trong sân trường để học sinh tự nhận diện nguy hiểm, như băng qua đường giữa hai xe đỗ hoặc chạy theo quả bóng ra lòng đường. Cách học bằng trò chơi giúp các em nhớ lâu hơn.",
-          "Nhà trường gửi thư ngỏ đến phụ huynh, nhắc việc đội mũ bảo hiểm cho trẻ, không đứng đón con ở nơi cản trở giao thông và làm gương khi tham gia giao thông."
-        ]
+        }
       },
       {
         "id": "ts-15",
@@ -1331,12 +1110,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts15/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Một tổ dân phố lập nhóm hỗ trợ người cao tuổi làm thủ tục thanh toán trực tuyến như đóng tiền điện, tiền nước và nạp tiền điện thoại. Mỗi tuần một buổi, nhà văn hóa trở thành lớp học nhỏ với vài chiếc điện thoại thực hành.",
-          "Tình nguyện viên, phần lớn là sinh viên và người trẻ trong khu phố, hướng dẫn từng bước và dặn kỹ những điều cần tránh: không chia sẻ mã xác thực, không bấm đường dẫn lạ, luôn kiểm tra người nhận trước khi chuyển tiền.",
-          "Nhiều cụ cho biết điều khiến họ yên tâm là có người ngồi cạnh trả lời mọi câu hỏi. Nhóm dự kiến mở thêm buổi hướng dẫn tại nhà cho những người không thể đi lại."
-        ]
+        }
       },
       {
         "id": "ts-16",
@@ -1347,12 +1121,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts16/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Khi đơn hàng cuối năm tăng, những xưởng may nhỏ trong con hẻm sáng đèn đến khuya. Tiếng máy may đều đặn vang lên từ các căn nhà cải tạo, nơi mỗi người lo một công đoạn từ cắt, may đến đóng gói.",
-          "Nhiều xưởng phải thuê thêm thợ làm theo ca để kịp tiến độ. Người lao động cho biết thu nhập tăng theo sản phẩm nhưng làm thêm giờ kéo dài khiến họ mệt, còn các chủ xưởng lo chi phí nguyên liệu và tiền điện.",
-          "Dù vất vả, nhiều người vẫn mong có đơn hàng ổn định quanh năm. Một số chủ xưởng đang tìm cách học thêm kỹ thuật quản lý và liên kết với nhau để nhận đơn lớn hơn."
-        ]
+        }
       },
       {
         "id": "ts-17",
@@ -1363,12 +1132,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts17/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Từ tờ mờ sáng, đội cứu hộ trên tuyến đường đèo bắt đầu một ngày làm việc. Sau những cơn mưa lớn, họ đi từng đoạn kiểm tra mặt đường, rãnh thoát nước và các điểm có nguy cơ sạt lở.",
-          "Khi có phương tiện bị kẹt hoặc hỏng, đội nhanh chóng đến hỗ trợ: đặt biển cảnh báo, hướng dẫn xe qua lại và kéo xe ra khỏi vị trí nguy hiểm. Nhiều tài xế đi đường đèo lần đầu cho biết họ yên tâm khi biết có người trực.",
-          "Công việc đòi hỏi sự tỉnh táo và phối hợp nhịp nhàng. Các thành viên nhắn nhủ người đi đường nên kiểm tra phương tiện, giữ khoảng cách và giảm tốc khi trời mưa hoặc có sương mù."
-        ]
+        }
       },
       {
         "id": "ts-18",
@@ -1379,12 +1143,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts18/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Ở vùng ven thành phố, một lớp học ghép ra đời cho những trẻ có nguy cơ bỏ học vì phải phụ giúp gia đình. Lớp họp vào buổi chiều, khi các em xong việc nhà, với nhiều độ tuổi cùng học trong một phòng.",
-          "Giáo viên tình nguyện dạy kèm theo lịch linh hoạt, chia nhóm theo trình độ và giao bài ngắn để các em theo kịp. Bên cạnh chữ và số, lớp còn có giờ kể chuyện, vẽ tranh và trò chơi nhóm.",
-          "Người tổ chức cho biết khó khăn lớn nhất là duy trì đội ngũ tình nguyện viên và tìm thêm sách vở. Họ mong phụ huynh, nhà trường và địa phương cùng đồng hành để các em được học đến nơi đến chốn."
-        ]
+        }
       },
       {
         "id": "ts-19",
@@ -1395,12 +1154,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts19/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Một đoàn xe chở hơn hai nghìn đầu sách đã đi qua nhiều xã để trao tặng cho các thư viện làng. Sách gồm truyện thiếu nhi, sách kỹ năng, sách nông nghiệp và nhiều tựa dành cho người lớn tuổi.",
-          "Mỗi điểm đọc có một người giữ sách trực, thường là giáo viên đã nghỉ hưu hoặc thanh niên trong thôn. Họ ghi sổ mượn trả, sắp xếp kệ và tổ chức giờ đọc cuối tuần để trẻ em đến đọc cùng nhau.",
-          "Theo ban tổ chức, thách thức không chỉ là có sách mà còn là giữ cho thư viện sống lâu. Vì vậy họ tập huấn cách quản lý sách và kêu gọi người dân tiếp tục đóng góp."
-        ]
+        }
       },
       {
         "id": "ts-20",
@@ -1411,12 +1165,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts20/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Trong một gian hàng nhỏ ở phố cổ, người thợ sửa đồng hồ làm việc bên chiếc bàn đầy dụng cụ. Hơn bốn mươi năm theo nghề, ông giữ lại từng chiếc máy cũ như những mảnh ký ức của khách quen.",
-          "Ông kể về những thay đổi của phố phường: cửa hàng đổi chủ, kiểu đồng hồ thay đổi và thói quen mang đồng hồ đi sửa thưa dần. Dù vậy, vẫn có người trẻ ghé đến để chữa chiếc đồng hồ của ông bà.",
-          "Ông nói nghề cần kiên nhẫn và đôi tay vững. Ông hy vọng sẽ có người nối nghề, không phải để kiếm nhiều tiền mà để những chiếc máy cũ tiếp tục chạy đúng giờ."
-        ]
+        }
       },
       {
         "id": "ts-21",
@@ -1427,12 +1176,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts21/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Thành phố công bố kế hoạch chỉnh trang khu dân cư ven sông, gồm cải tạo vỉa hè, trồng thêm cây xanh và bố trí điểm sinh hoạt cộng đồng. Mục tiêu là tạo không gian đi bộ an toàn và gần gũi hơn cho người dân.",
-          "Dự án dự kiến triển khai theo từng giai đoạn để hạn chế ảnh hưởng đến đời sống hằng ngày. Đơn vị thực hiện cam kết công bố bản vẽ, lịch thi công và lấy ý kiến cư dân trước khi bắt đầu mỗi giai đoạn.",
-          "Một số người dân mong muốn giữ lại cây lâu năm và bố trí chỗ để xe hợp lý. Các ý kiến này sẽ được tổng hợp để điều chỉnh phương án thiết kế."
-        ]
+        }
       },
       {
         "id": "ts-22",
@@ -1443,12 +1187,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts22/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Đường dây nóng của thành phố cho biết đã tiếp nhận hơn ba nghìn phản ánh trong tuần vừa qua. Người dân gửi ý kiến qua điện thoại, tin nhắn và ứng dụng, kèm hình ảnh và địa điểm cụ thể.",
-          "Phần lớn phản ánh liên quan đến vệ sinh môi trường và chiếu sáng công cộng. Các nội dung được phân loại, chuyển đến đơn vị phụ trách và theo dõi tiến độ xử lý; những trường hợp khẩn cấp được ưu tiên.",
-          "Đơn vị vận hành khuyến khích người dân mô tả rõ vị trí và nội dung phản ánh, đồng thời cho biết sẽ công khai kết quả xử lý để người gửi ý kiến có thể theo dõi."
-        ]
+        }
       },
       {
         "id": "ts-23",
@@ -1459,12 +1198,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts23/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Tuyến xe buýt điện nối các khu công nghiệp chính thức khai trương, chạy qua bảy điểm dừng. Tuyến hướng đến công nhân cần di chuyển giữa nơi ở và nhà máy vào giờ cao điểm.",
-          "Xe chạy bằng điện nên êm và ít khí thải. Tần suất chuyến được bố trí dày hơn vào buổi sáng và chiều tối, còn các điểm dừng được đặt gần cổng khu công nghiệp và khu nhà trọ.",
-          "Đơn vị vận hành sẽ thu thập ý kiến hành khách trong thời gian đầu để điều chỉnh lộ trình và giờ chạy. Người dân có thể xem thông tin tuyến tại các biển báo ở điểm dừng."
-        ]
+        }
       },
       {
         "id": "ts-24",
@@ -1475,12 +1209,7 @@
         "image": {
           "src": "https://picsum.photos/seed/ts24/720/450",
           "alt": "Ảnh minh họa tin thời sự"
-        },
-        "content": [
-          "Hội nghị bàn giải pháp giảm ùn tắc giờ tan tầm quy tụ đại diện cơ quan quản lý giao thông, trường học và doanh nghiệp. Các bên cùng nhìn lại những điểm thường xuyên tắc nghẽn và nguyên nhân chính.",
-          "Đại biểu đề xuất điều chỉnh giờ học, giờ làm việc để dòng người không đổ ra đường cùng lúc, đồng thời mở thêm bãi đỗ xe ở các nút giao trọng điểm. Việc tăng chuyến xe buýt vào giờ cao điểm cũng được nhắc đến.",
-          "Hội nghị đề nghị thí điểm các giải pháp trong thời gian ngắn, đo hiệu quả bằng dữ liệu lưu lượng và báo cáo lại để quyết định có nhân rộng hay không."
-        ]
+        }
       }
     ],
     "the-gioi": [
@@ -1493,14 +1222,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg01/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Hội nghị thượng đỉnh khu vực về an ninh năng lượng vừa bế mạc sau hai ngày làm việc với sự tham gia của đại diện 12 quốc gia thành viên. Hội nghị đạt được đồng thuận về một loạt biện pháp hợp tác thiết thực nhằm ứng phó với biến động thị trường năng lượng toàn cầu.",
-          "Nội dung trọng tâm là thỏa thuận xây dựng cơ chế chia sẻ thông tin thị trường theo thời gian thực, bao gồm dữ liệu về sản lượng, dự trữ và dòng thương mại năng lượng giữa các nước. Hệ thống này sẽ cho phép các chính phủ phản ứng nhanh hơn khi xảy ra cú sốc cung – cầu.",
-          "Về dự trữ chiến lược, các nước thống nhất nâng mức dự trữ dầu thô và khí đốt tối thiểu tương đương 90 ngày tiêu thụ, đồng thời xây dựng quy trình huy động khẩn cấp được phối hợp đa phương khi một thành viên gặp khủng hoảng nguồn cung.",
-          "Một điểm sáng được nhiều đại biểu hoan nghênh là cam kết chung về đẩy nhanh chuyển dịch sang năng lượng tái tạo. Các nước nhất trí dành ít nhất 20% tổng ngân sách đầu tư cơ sở hạ tầng năng lượng mới cho điện gió và điện mặt trời trong giai đoạn 2026–2030.",
-          "Hội nghị cũng thành lập Nhóm công tác kỹ thuật liên chính phủ sẽ họp định kỳ sáu tháng một lần để theo dõi thực thi cam kết. Tuyên bố chung được ký kết vào buổi tối ngày bế mạc, đánh dấu bước tiến quan trọng trong hợp tác năng lượng khu vực."
-        ]
+        }
       },
       {
         "id": "tg-02",
@@ -1511,14 +1233,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg02/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Sau thông tin về thiệt hại do thiên tai tại một số tỉnh miền Trung, cộng đồng người Việt tại nhiều quốc gia châu Âu đã nhanh chóng vào cuộc. Các hội đoàn người Việt tại Đức, Pháp, Séc và Ba Lan phát động chiến dịch quyên góp khẩn cấp chỉ trong vòng 48 giờ.",
-          "Tại Đức, Hội người Việt Nam tại Berlin phối hợp với mạng lưới tình nguyện viên mở tài khoản quyên góp trực tuyến, chỉ trong ba ngày đã thu được số tiền tương đương hơn 300 triệu đồng từ hơn 800 lượt đóng góp. Toàn bộ số tiền được chuyển qua kênh ngân hàng minh bạch, có biên nhận xác nhận từ đầu mối tiếp nhận tại trong nước.",
-          "Ngoài tiền mặt, nhiều hội đoàn còn kêu gọi đồng hương quyên góp hàng hóa thiết yếu như quần áo ấm, chăn màn và thực phẩm đóng gói. Hàng được tập kết tại một số điểm rồi vận chuyển bằng container về Việt Nam với sự hỗ trợ logistics từ doanh nghiệp người Việt.",
-          "Chị Thu Hà, một thành viên ban tổ chức tại Paris, chia sẻ: \"Chúng tôi xa quê nhưng trái tim luôn hướng về. Mỗi lần đất nước gặp khó, kiều bào ở đây đều muốn góp một phần sức lực, dù nhỏ bé.\"",
-          "Đại sứ quán Việt Nam tại một số nước châu Âu đã gửi lời cảm ơn và cam kết phối hợp để bảo đảm hàng cứu trợ đến đúng địa chỉ. Đây là lần thứ ba trong hai năm qua cộng đồng người Việt tại châu Âu tổ chức quyên góp quy mô lớn ứng phó thiên tai."
-        ]
+        }
       },
       {
         "id": "tg-03",
@@ -1529,14 +1244,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg03/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Lễ hội ánh sáng mùa thu năm nay tại một thành phố cổ nổi tiếng ở Đông Nam Á đã thu hút hơn 150.000 lượt khách trong tuần đầu tiên, vượt kỷ lục cùng kỳ năm ngoái gần 30%. Các con phố trung tâm rực rỡ với hàng nghìn chiếc đèn lồng màu sắc và những bức tranh tường nghệ thuật mới được vẽ dọc các bức tường cổ.",
-          "Ban tổ chức lễ hội cho biết năm nay chủ đề tập trung vào di sản và bản sắc địa phương. Các nghệ nhân và nghệ sĩ từ trong nước cùng một số quốc gia bạn đã cộng tác tạo ra hơn 50 tác phẩm tranh tường độc đáo, kể những câu chuyện về lịch sử, phong tục và đời sống người dân.",
-          "Điểm mới của kỳ lễ hội này là việc tổ chức các workshop thủ công miễn phí cho du khách, trong đó người tham gia được học làm đèn lồng truyền thống và in hoa văn trên vải bằng kỹ thuật của địa phương. Nhiều gia đình đưa con nhỏ tham gia và đánh giá đây là trải nghiệm đáng nhớ.",
-          "Doanh thu du lịch trong tuần lễ hội ước tính tăng hơn 40% so với các tuần thông thường. Các nhà hàng, quán cà phê và khách sạn trong khu phố cổ đều hoạt động hết công suất, nhiều cơ sở phải từ chối đặt bàn vì đã kín lịch.",
-          "Chính quyền địa phương nhận định lễ hội không chỉ thúc đẩy du lịch mà còn góp phần nâng cao ý thức gìn giữ di sản trong cộng đồng. Kế hoạch năm sau sẽ mở rộng phạm vi lễ hội sang thêm hai khu phố lân cận và kéo dài thời gian tổ chức thêm một tuần."
-        ]
+        }
       },
       {
         "id": "tg-04",
@@ -1547,14 +1255,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg04/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Một chính sách đô thị hóa quy mô lớn được một quốc gia trong khu vực công bố gần đây đang nhận được phản ứng trái chiều từ nhiều nhóm trong xã hội. Trong khi giới doanh nghiệp và một số chuyên gia kinh tế đánh giá cao tiềm năng tăng trưởng, nhiều nhà quy hoạch và cư dân vùng ven bày tỏ lo ngại sâu sắc.",
-          "Theo nội dung chính sách, hàng chục khu dân cư ven đô sẽ được quy hoạch lại thành khu đô thị mới trong vòng mười năm tới. Chính phủ dự kiến thu hút đầu tư tư nhân để xây dựng khu công nghiệp, trung tâm thương mại và khu nhà ở cao tầng thay thế các khu vườn, ruộng và làng nghề truyền thống.",
-          "Những người ủng hộ cho rằng chính sách sẽ tạo ra hàng chục nghìn việc làm mới, tăng nguồn thu ngân sách địa phương và cải thiện hạ tầng giao thông, y tế, giáo dục cho người dân. Họ dẫn ví dụ từ các khu đô thị mới thành công ở một số nước láng giềng.",
-          "Phía phản đối, bao gồm nhiều hộ dân đang canh tác trong vùng quy hoạch, lo ngại về mức đền bù chưa thỏa đáng, thiếu hỗ trợ chuyển đổi nghề và nguy cơ mất đi bản sắc cộng đồng. Một số nhà nghiên cứu cũng cảnh báo về áp lực lên hệ thống thoát nước và nguy cơ ngập úng khi bê tông hóa các vùng thấp trũng.",
-          "Các chuyên gia đô thị khuyến nghị chính phủ cần thực hiện đánh giá tác động môi trường và xã hội toàn diện, đồng thời tổ chức tham vấn cộng đồng thực chất trước khi triển khai. Một số ý kiến đề xuất mô hình đô thị hóa có kiểm soát, ưu tiên bảo tồn không gian xanh và sinh kế truyền thống của người dân."
-        ]
+        }
       },
       {
         "id": "tg-05",
@@ -1565,14 +1266,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg05/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Báo cáo mới nhất từ tổ chức nghiên cứu nông nghiệp khu vực chỉ ra rằng các hiện tượng thời tiết cực đoan ngày càng ảnh hưởng nghiêm trọng đến sản xuất lương thực tại Đông Nam Á. Hạn hán kéo dài, lũ lụt bất thường và nhiệt độ tăng cao đang tác động trực tiếp đến năng suất lúa, ngô và các cây trồng chủ lực.",
-          "Trong vụ mùa vừa qua, một số tỉnh tại các nước trong khu vực ghi nhận năng suất lúa giảm từ 15 đến 25% so với mức trung bình nhiều năm. Nguyên nhân chủ yếu là đợt khô hạn kéo dài trong giai đoạn trổ bông và tình trạng mặn xâm nhập sớm hơn thường lệ ở vùng đồng bằng ven biển.",
-          "Các chuyên gia nông nghiệp khuyến nghị nông dân đẩy nhanh chuyển đổi sang bộ giống cây trồng chịu hạn và thích nghi với biến đổi khí hậu. Một số giống lúa mới đã được thử nghiệm thành công tại nhiều địa phương, cho thấy khả năng chịu khô hạn và nhiễm mặn tốt hơn 30% so với giống truyền thống.",
-          "Song song đó, kỹ thuật tưới nhỏ giọt và tưới ngầm đang được khuyến cáo áp dụng rộng rãi. Phương pháp này tiết kiệm đến 40% lượng nước so với tưới truyền thống, đồng thời giúp rễ cây phát triển khỏe mạnh hơn trong điều kiện đất thiếu ẩm.",
-          "Chính phủ các nước trong khu vực đang xem xét tăng cường hỗ trợ tài chính cho nông dân chuyển đổi canh tác, bao gồm trợ giá giống mới, hỗ trợ lắp đặt hệ thống tưới tiêu và đào tạo kỹ thuật. Hợp tác nghiên cứu nông nghiệp đa phương cũng được thúc đẩy để chia sẻ nhanh hơn các giải pháp thích ứng hiệu quả."
-        ]
+        }
       },
       {
         "id": "tg-06",
@@ -1583,12 +1277,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg06/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Chuyển đến học ở một thành phố mới, nhiều sinh viên quốc tế phải làm quen từ những điều rất nhỏ: cách đi lại, giờ giấc, món ăn và cả những cách chào hỏi. Ngôn ngữ thường là rào cản đầu tiên.",
-          "Họ chia sẻ rằng việc tham gia câu lạc bộ, nhóm học và các sự kiện của trường giúp kết bạn nhanh hơn. Những bữa cơm chung, buổi dã ngoại cuối tuần cũng giúp họ hiểu hơn về nếp sống địa phương.",
-          "Nhiều bạn nhắn nhủ người đến sau hãy chủ động hỏi, không ngại mắc lỗi khi nói và giữ liên lạc với gia đình. Nhà trường cho biết sẽ tiếp tục mở thêm các buổi định hướng cho sinh viên mới."
-        ]
+        }
       },
       {
         "id": "tg-07",
@@ -1599,12 +1288,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg07/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Nhân vật trong hồ sơ này là một nhà khoa học theo đuổi nghiên cứu vaccine thế hệ mới trong nhiều năm. Những ngày đầu, nhóm chỉ có một phòng thí nghiệm nhỏ và nguồn kinh phí hạn chế.",
-          "Nhóm thực hiện nhiều vòng thử nghiệm, từ nghiên cứu cơ bản đến những thử nghiệm quy mô lớn hơn dưới sự giám sát chặt chẽ. Theo người trong cuộc, mỗi kết quả đều phải được kiểm chứng lại nhiều lần trước khi công bố.",
-          "Người nghiên cứu này chia sẻ rằng khoa học cần sự kiên trì và làm việc nhóm. Bài viết là chân dung minh họa, không cung cấp thông tin y tế hay hướng dẫn tiêm chủng."
-        ]
+        }
       },
       {
         "id": "tg-08",
@@ -1615,12 +1299,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg08/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Một chương trình kết nối doanh nghiệp khởi nghiệp do kiều bào tại Mỹ tổ chức đã thu hút nhiều người trẻ và nhà đầu tư tham dự. Các nhóm khởi nghiệp lần lượt trình bày ý tưởng trong thời gian ngắn.",
-          "Sau phần giới thiệu, người tham dự có thời gian trao đổi trực tiếp về thị trường, mô hình kinh doanh và những khó khăn khi mở rộng sang nước khác. Nhiều cuộc gặp một-một diễn ra ngay trong giờ nghỉ.",
-          "Ban tổ chức mong sự kiện mở ra cơ hội hợp tác song phương lâu dài và sẽ tổ chức các buổi cố vấn trực tuyến để theo sát những dự án có tiềm năng."
-        ]
+        }
       },
       {
         "id": "tg-09",
@@ -1631,12 +1310,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg09/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Thị trường lao động toàn cầu đang chuyển dịch mạnh sang kỹ năng số. Báo cáo được thảo luận cho thấy nhu cầu tuyển dụng tăng ở các vị trí liên quan đến dữ liệu, tự động hóa và an toàn thông tin.",
-          "Điều này đặt ra yêu cầu mới cho người lao động và cơ sở đào tạo: cập nhật chương trình, tăng thực hành và khuyến khích học tập suốt đời. Nhiều doanh nghiệp bắt đầu tổ chức khóa đào tạo nội bộ để giữ nhân sự.",
-          "Bình luận lưu ý chuyển đổi không đồng đều: người có điều kiện học tập tốt hưởng lợi nhiều hơn. Vì vậy cần có chính sách hỗ trợ để không ai bị bỏ lại phía sau."
-        ]
+        }
       },
       {
         "id": "tg-10",
@@ -1647,12 +1321,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg10/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Ẩm thực đường phố trở thành điểm nhấn trong một chương trình giao lưu văn hóa quốc tế. Các gian hàng giới thiệu món ăn truyền thống của nhiều vùng, bày biện giản dị nhưng thu hút đông đảo người tham quan.",
-          "Đầu bếp và người bán trình diễn trực tiếp cách chế biến, giải thích nguyên liệu và gia vị đặc trưng. Du khách được tự tay thử một vài công đoạn như cuốn, gói hay nặn bánh.",
-          "Theo ban tổ chức, món ăn là cách dễ nhất để người từ các nền văn hóa khác nhau hiểu nhau hơn. Chương trình dự kiến sẽ có thêm phần chia sẻ công thức cho người yêu bếp."
-        ]
+        }
       },
       {
         "id": "tg-11",
@@ -1663,12 +1332,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg11/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Sau ba năm đàm phán, hiệp định thương mại giữa hai bên vẫn còn một số điểm chưa thống nhất. Hồ sơ này tổng hợp các vòng đàm phán chính và những nội dung được mang ra bàn nhiều nhất.",
-          "Các vấn đề chủ yếu xoay quanh mức mở cửa thị trường, quy tắc xuất xứ và tiêu chuẩn lao động, môi trường. Mỗi bên đều nhấn mạnh cần bảo vệ lợi ích của ngành sản xuất trong nước.",
-          "Những nội dung còn bất đồng sẽ tiếp tục được cân nhắc ở các vòng tiếp theo. Bài viết trình bày bối cảnh, không đưa ra dự đoán về kết quả cuối cùng."
-        ]
+        }
       },
       {
         "id": "tg-12",
@@ -1679,12 +1343,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg12/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Lễ hội âm nhạc quốc tế kéo dài ba ngày quy tụ nghệ sĩ từ nhiều châu lục. Sân khấu ngoài trời luân phiên các tiết mục, từ nhạc dân gian đến những bản phối hiện đại.",
-          "Điểm đáng chú ý là các phần biểu diễn giao thoa giữa nhạc truyền thống và đương đại, nơi nhạc cụ dân tộc được kết hợp với âm thanh điện tử. Nhiều nghệ sĩ còn mời khán giả cùng hát và nhảy.",
-          "Khán giả cho biết điều họ nhớ nhất là sự cởi mở và cảm giác cùng chia sẻ một niềm vui. Ban tổ chức dự kiến mời thêm nghệ sĩ trẻ cho mùa lễ hội sau."
-        ]
+        }
       },
       {
         "id": "tg-13",
@@ -1695,12 +1354,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg13/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Các thành phố lớn đang tìm lại không gian xanh sau nhiều năm xây dựng nhanh. Công viên, hành lang cây và mặt nước không chỉ làm đẹp đô thị mà còn giúp giảm nhiệt, lọc bụi và tạo nơi gặp gỡ cho cư dân.",
-          "Bình luận cho rằng quy hoạch cần đặt con người làm trung tâm, bắt đầu từ việc ai sẽ dùng không gian này và dùng như thế nào. Một công viên xa khu ở hay khó tiếp cận sẽ khó phát huy giá trị.",
-          "Bài viết đề xuất lấy ý kiến cư dân từ sớm, ưu tiên các khoảng xanh nhỏ ở khu dân cư và duy trì chăm sóc lâu dài thay vì chỉ chú trọng khâu xây dựng."
-        ]
+        }
       },
       {
         "id": "tg-14",
@@ -1711,12 +1365,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg14/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Thương mại số đang thay đổi thói quen mua sắm ở nhiều nước châu Á. Người tiêu dùng quen dần với việc đặt hàng qua ứng dụng, thanh toán không tiền mặt và nhận hàng tại nhà trong thời gian ngắn.",
-          "Sự tiện lợi đi kèm những câu hỏi mới về bảo vệ dữ liệu cá nhân, minh bạch giá và quyền khiếu nại. Khung quy định ở nhiều nơi vẫn đang theo kịp tốc độ phát triển của công nghệ.",
-          "Bình luận khuyến nghị người dùng đọc kỹ điều khoản, bật xác thực nhiều lớp và cẩn trọng với ưu đãi quá hấp dẫn. Các nền tảng cũng cần giải thích rõ cách dùng dữ liệu của khách hàng."
-        ]
+        }
       },
       {
         "id": "tg-15",
@@ -1727,12 +1376,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg15/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Sau một thập kỷ nhiều biến động, an ninh lương thực trở thành mối quan tâm chung. Biến đổi khí hậu, giá vật tư và gián đoạn vận chuyển đã nhiều lần làm nguồn cung và giá lương thực dao động.",
-          "Bài học được nhắc nhiều là không nên phụ thuộc vào một nguồn cung duy nhất. Nhiều quốc gia đa dạng hóa nhà cung cấp, tăng dự trữ, đầu tư kho lạnh và hỗ trợ nông dân áp dụng kỹ thuật canh tác bền vững.",
-          "Bình luận cho rằng hợp tác khu vực, chia sẻ thông tin thị trường và giảm lãng phí sau thu hoạch là những hướng đi thiết thực để tăng khả năng chống chịu."
-        ]
+        }
       },
       {
         "id": "tg-16",
@@ -1743,12 +1387,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg16/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Ở nhiều nơi, chương trình hỗ trợ tiếng bản địa cho người nhập cư giúp phụ huynh hòa nhập tốt hơn. Khi hiểu ngôn ngữ, họ dễ trao đổi với giáo viên, theo dõi việc học của con và tham gia hoạt động của trường.",
-          "Các lớp học thường được mở vào buổi tối hoặc cuối tuần, kết hợp tình huống đời sống như đi chợ, khám bệnh và làm giấy tờ. Trẻ em song ngữ cũng được khuyến khích giữ tiếng mẹ đẻ song song với ngôn ngữ ở trường.",
-          "Bình luận cho rằng đầu tư vào giáo dục đa ngôn ngữ là đầu tư cho sự gắn kết xã hội, vì nó mở ra cơ hội việc làm và giảm cảm giác bị tách biệt."
-        ]
+        }
       },
       {
         "id": "tg-17",
@@ -1759,12 +1398,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg17/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Phim, âm nhạc và ẩm thực đang trở thành những kênh kết nối quan trọng giữa các cộng đồng. Một bộ phim hay hay một món ăn ngon đôi khi giúp người ta hiểu nhau nhanh hơn nhiều văn bản chính thức.",
-          "Ngoại giao văn hóa dựa vào sự chủ động của nghệ sĩ, nghệ nhân và cả người dân bình thường. Các tuần văn hóa, liên hoan phim và chương trình trao đổi sinh viên là những hình thức quen thuộc.",
-          "Bình luận nhấn mạnh sức mềm chỉ bền khi xuất phát từ nội dung chân thực và sự tôn trọng lẫn nhau, thay vì chỉ là hoạt động quảng bá ngắn hạn."
-        ]
+        }
       },
       {
         "id": "tg-18",
@@ -1775,12 +1409,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg18/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Mỗi cuối tuần, một lớp tiếng Việt cho thiếu nhi mở cửa tại nhà sinh hoạt cộng đồng của người Việt ở Úc. Lớp do phụ huynh tự tổ chức, không thu học phí cao và hoạt động nhờ sự đóng góp của nhiều gia đình.",
-          "Giờ học kết hợp trò chơi, bài hát và những bài đọc ngắn về lịch sử, ẩm thực quê hương. Trẻ em lớn lên ở nước ngoài có cơ hội luyện nghe nói và làm quen với các câu chuyện từ nơi cha mẹ sinh ra.",
-          "Các phụ huynh mong muốn con giữ được tiếng mẹ đẻ để dễ trò chuyện với ông bà. Lớp đang tìm thêm tình nguyện viên và sách thiếu nhi tiếng Việt."
-        ]
+        }
       },
       {
         "id": "tg-19",
@@ -1791,12 +1420,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg19/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Hội người Việt tại Nhật Bản tổ chức buổi tọa đàm chia sẻ kinh nghiệm xin việc cho sinh viên mới ra trường. Các diễn giả là những người đã đi làm vài năm và hiểu rõ quy trình tuyển dụng ở nơi làm việc mới.",
-          "Nội dung tập trung vào cách chuẩn bị hồ sơ, luyện phỏng vấn và những quy tắc ứng xử trong văn hóa làm việc, từ giờ giấc, cách giao tiếp đến cách báo cáo công việc.",
-          "Sau buổi tọa đàm, nhiều bạn trẻ được kết nối với người hướng dẫn để tiếp tục hỏi đáp. Hội dự kiến duy trì chương trình mỗi quý để hỗ trợ sinh viên mới."
-        ]
+        }
       },
       {
         "id": "tg-20",
@@ -1807,12 +1431,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg20/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Một nhóm kiều bào tại Canada gom sách, đồ dùng học tập và dụng cụ thể thao để gửi tặng các trường ở vùng khó khăn. Thông tin kêu gọi được lan truyền trong các nhóm cộng đồng và nhận được nhiều ủng hộ.",
-          "Món quà được gửi qua một tổ chức thiện nguyện trong nước để bảo đảm đến đúng nơi cần. Các thành viên chia nhóm kiểm kê, đóng thùng và ghi danh sách chi tiết từng loại vật dụng.",
-          "Nhóm cho biết sẽ cập nhật hình ảnh khi hàng đến trường và tiếp tục lắng nghe nhu cầu của thầy cô để các chuyến quà sau thiết thực hơn."
-        ]
+        }
       },
       {
         "id": "tg-21",
@@ -1823,12 +1442,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg21/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Cộng đồng người Việt tại Đức mở một điểm tư vấn thủ tục hành chính dành cho người mới sang. Điểm tư vấn hoạt động hai buổi mỗi tuần, do các tình nguyện viên đã sống lâu năm ở đây phụ trách.",
-          "Người mới đến thường gặp khó khăn với giấy tờ cư trú, bảo hiểm và đăng ký địa chỉ. Tình nguyện viên giải thích quy trình, hướng dẫn điền biểu mẫu và gợi ý những cơ quan phù hợp để liên hệ.",
-          "Điểm tư vấn nhắc rằng thông tin chỉ mang tính hướng dẫn chung; với các trường hợp cụ thể, người dân cần xác nhận lại với cơ quan có thẩm quyền."
-        ]
+        }
       },
       {
         "id": "tg-22",
@@ -1839,12 +1453,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg22/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Một nhóm người Việt tại Mỹ phát động chiến dịch gây quỹ xây thư viện cho trẻ em làng quê. Họ huy động sách cũ còn tốt và kêu gọi đóng góp tài chính để mua kệ, bàn ghế và sách mới.",
-          "Chiến dịch có phần ghi nhận công khai các khoản đóng góp và báo cáo định kỳ tiến độ xây dựng. Nhóm làm việc với địa phương để chọn vị trí, thiết kế phòng đọc thân thiện và cử người trông coi.",
-          "Dự kiến thư viện hoàn thành trong năm sau. Nhóm mong thư viện không chỉ là nơi để sách mà còn là chỗ trẻ em gặp nhau, đọc cùng nhau và tìm thấy niềm vui học tập."
-        ]
+        }
       },
       {
         "id": "tg-23",
@@ -1855,12 +1464,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg23/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Lễ hội ẩm thực Việt tại một thành phố châu Âu thu hút đông đảo người dân địa phương. Các gian hàng giới thiệu phở, bánh xèo và chè, mùi thơm lan khắp quảng trường.",
-          "Bên cạnh bán món ăn, ban tổ chức dành thời gian trình diễn nghề làm bánh truyền thống. Nhiều khách tự tay thử cuốn chả giò, pha cà phê và nghe kể về nguồn gốc của từng món.",
-          "Một số người tham dự cho biết đây là lần đầu họ biết đến ẩm thực Việt. Ban tổ chức hy vọng lễ hội trở thành sự kiện thường niên và mở rộng thêm các hoạt động văn hóa."
-        ]
+        }
       },
       {
         "id": "tg-24",
@@ -1871,12 +1475,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg24/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Chợ đêm bên sông bắt đầu sôi động từ chiều, khi các gian hàng nối nhau dọc lối đi. Món ăn đường phố đủ loại được bày ra, từ đồ nướng, món chiên đến các loại chè và nước giải khát.",
-          "Nhịp sống năng động của thành phố hiện rõ ở đây: người đi làm ghé ăn tối, các nhóm bạn trẻ dạo chơi, còn du khách tranh thủ chụp ảnh cùng ánh đèn. Người bán nhớ từng khách quen và luôn có câu chuyện để kể.",
-          "Chợ chỉ thật sự yên ắng khi đêm đã khuya, lúc đội vệ sinh dọn dẹp để sáng hôm sau bờ sông lại sạch sẽ."
-        ]
+        }
       },
       {
         "id": "tg-25",
@@ -1887,12 +1486,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg25/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Những bức ảnh đời thường do người dân chụp cho thấy cách các gia đình đón mùa lễ hội. Có bức ghi lại bữa cơm sum họp, có bức là hàng đèn lồng trước cửa nhà hay những đứa trẻ rước đèn trong ngõ nhỏ.",
-          "Không cần thiết bị chuyên nghiệp, các tác giả kể lại khoảnh khắc họ thấy đáng nhớ. Một số bức ảnh kèm lời giới thiệu ngắn về món quà quê được trao nhau trong dịp này.",
-          "Dự án ảnh khuyến khích người dân tiếp tục chia sẻ, với điều kiện tôn trọng quyền riêng tư của những người xuất hiện trong ảnh."
-        ]
+        }
       },
       {
         "id": "tg-26",
@@ -1903,12 +1497,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg26/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Ở vùng cao, những nghệ nhân dệt vải vẫn giữ họa tiết truyền thống được truyền qua nhiều thế hệ. Mỗi hoa văn gắn với một câu chuyện, một mùa vụ hoặc một ước mong của cộng đồng.",
-          "Công đoạn dệt đòi hỏi nhiều thời gian: từ trồng bông, kéo sợi, nhuộm màu từ cây cỏ đến lên khung. Nhờ sự quan tâm của người yêu thủ công, sản phẩm đang dần đến với thị trường xa hơn.",
-          "Các nghệ nhân mong muốn vừa bán được hàng, vừa dạy lại cho thế hệ trẻ. Họ nhắc người mua tìm hiểu nguồn gốc sản phẩm để tôn trọng giá trị nghề."
-        ]
+        }
       },
       {
         "id": "tg-27",
@@ -1919,12 +1508,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg27/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Bên bờ sông, một làng gốm vẫn giữ lò nung theo cách truyền thống. Người thợ nhào đất, vuốt hình trên bàn xoay và phơi sản phẩm dưới nắng trước khi cho vào lò.",
-          "Những người giữ lửa phải canh nhiệt độ nhiều giờ liền để mẻ gốm lên men đẹp. Du khách đến làng có thể tự tay tạo hình một chiếc bát nhỏ và mang về làm kỷ niệm.",
-          "Người trong làng cho biết du lịch giúp nghề có thêm thu nhập, song họ cũng lo chuyện giữ chất lượng và không làm mất nét riêng của gốm làng."
-        ]
+        }
       },
       {
         "id": "tg-28",
@@ -1935,12 +1519,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg28/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Từ phòng thí nghiệm của một viện nghiên cứu, một nhà khoa học trẻ theo đuổi dự án vật liệu pin thế hệ mới. Mục tiêu là giảm phụ thuộc vào nguyên liệu nhập khẩu và làm pin bền hơn.",
-          "Chị cùng nhóm thử nghiệm nhiều công thức vật liệu, đo hiệu suất sạc xả và độ bền qua nhiều chu kỳ. Phần lớn kết quả ban đầu không như mong đợi, nhưng mỗi lần thất bại đều giúp nhóm điều chỉnh hướng đi.",
-          "Chị cho rằng nghiên cứu cần kiên nhẫn và sự cộng tác giữa nhiều lĩnh vực. Đây là chân dung minh họa, không phải công bố khoa học."
-        ]
+        }
       },
       {
         "id": "tg-29",
@@ -1951,12 +1530,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg29/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Qua nhiều năm làm việc tại những khu vực căng thẳng, nhân vật trong hồ sơ này rút ra bài học rằng lắng nghe là bước đầu tiên của hòa giải. Ông thường dành thời gian gặp từng bên trước khi đưa ra bất kỳ đề xuất nào.",
-          "Cách tiếp cận của ông tập trung tìm điểm chung nhỏ nhất, từ đó xây dựng niềm tin từng bước. Ông cũng nhấn mạnh việc giữ liên lạc đều đặn, kể cả khi đàm phán chưa có tiến triển.",
-          "Ông cho rằng ngoại giao không có công thức chung. Mỗi tình huống cần sự kiên nhẫn, tôn trọng và hiểu biết bối cảnh. Hồ sơ là chân dung minh họa."
-        ]
+        }
       },
       {
         "id": "tg-30",
@@ -1967,12 +1541,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg30/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Ở một điểm trường vùng biên giới, cô giáo dạy tiếng Anh cho trẻ em bằng trò chơi và hình ảnh. Mỗi buổi học bắt đầu bằng bài hát ngắn để các em làm quen với âm thanh và từ vựng.",
-          "Cô dùng thẻ hình, tranh vẽ tay và những đồ vật gần gũi như quả, hoa, dụng cụ học tập để các em dễ nhớ từ. Nhiều em từng rụt rè nay đã mạnh dạn chào hỏi và giới thiệu về mình bằng tiếng Anh.",
-          "Cô mong các em tự tin giao tiếp với bạn bè quốc tế khi có cơ hội. Điều kiện còn thiếu sách và thiết bị, nên cô tiếp tục tự làm đồ dùng dạy học."
-        ]
+        }
       },
       {
         "id": "tg-31",
@@ -1983,12 +1552,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg31/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Anh chọn nguyên liệu từ những nông trại nhỏ, nơi người trồng hiểu rõ từng mùa vụ. Mỗi món trong thực đơn bắt đầu từ một vùng miền, một câu chuyện hoặc một ký ức bữa cơm gia đình.",
-          "Khi đưa các món ăn này vào thực đơn quốc tế, anh giữ nguyên hương vị cốt lõi nhưng điều chỉnh cách trình bày để thực khách dễ tiếp cận. Phục vụ thường kể ngắn gọn về xuất xứ món ăn khi mang ra bàn.",
-          "Anh cho rằng ẩm thực là cách kể chuyện văn hóa chân thực nhất. Bài viết là chân dung minh họa, không quảng bá một nhà hàng cụ thể."
-        ]
+        }
       },
       {
         "id": "tg-32",
@@ -1999,12 +1563,7 @@
         "image": {
           "src": "https://picsum.photos/seed/tg32/720/450",
           "alt": "Ảnh minh họa tin thế giới"
-        },
-        "content": [
-          "Bộ phim tài liệu được quay trong nhiều năm, ghi lại đời sống ở các đảo nhỏ. Người làm phim sống cùng bà con, theo thuyền ra khơi và có mặt trong những bữa cơm ven biển.",
-          "Phim cho thấy sự thay đổi của cộng đồng ngư dân trước biến đổi khí hậu: biển động thất thường, nguồn cá thay đổi và việc phải tìm sinh kế mới. Những người trong phim nói về nỗi lo nhưng cũng về sự gắn bó với biển.",
-          "Người làm phim mong tác phẩm giúp khán giả hiểu hơn về những cộng đồng ít được nhắc tới. Phim được trình chiếu cho chính người dân đảo xem trước."
-        ]
+        }
       }
     ],
     "phap-luat": [
@@ -2017,14 +1576,7 @@
         "image": {
           "src": "https://picsum.photos/seed/pl01/720/450",
           "alt": "Ảnh minh họa tin pháp luật"
-        },
-        "content": [
-          "Từ ngày 01/12, một số quy định mới liên quan đến hợp đồng lao động chính thức có hiệu lực, tác động trực tiếp đến cách doanh nghiệp soạn thảo hợp đồng và cách người lao động theo dõi quyền lợi của mình. Các chuyên gia khuyến nghị cả hai bên nên đọc kỹ phần thay đổi trước khi ký hoặc gia hạn hợp đồng.",
-          "Điểm đáng chú ý là quy định về thời hạn hợp đồng và điều kiện chuyển từ hợp đồng xác định thời hạn sang không xác định thời hạn. Doanh nghiệp cần ghi rõ thời điểm bắt đầu, thời điểm kết thúc và lý do gia hạn, tránh tình trạng hợp đồng được ký nối tiếp nhiều lần mà không có căn cứ.",
-          "Về thử việc, văn bản mới yêu cầu thỏa thuận thử việc phải nêu rõ thời gian, mức lương trong thời gian thử việc, công việc cụ thể và tiêu chí đánh giá. Người lao động có quyền yêu cầu xem lại thỏa thuận nếu thấy nội dung chưa rõ ràng trước khi bắt đầu làm việc.",
-          "Luật sư tư vấn lao động cho rằng người lao động nên lưu lại bản sao hợp đồng, bảng lương và các thông báo về ca làm việc. Khi có tranh chấp, những giấy tờ này là cơ sở quan trọng để đối chiếu với nội dung đã thỏa thuận.",
-          "Các doanh nghiệp, đặc biệt là nhóm doanh nghiệp vừa và nhỏ, được khuyến nghị rà soát toàn bộ mẫu hợp đồng đang dùng trong thời gian tới và cập nhật theo quy định mới. Việc chủ động điều chỉnh sớm sẽ giúp hạn chế rủi ro pháp lý khi cơ quan chức năng kiểm tra."
-        ]
+        }
       },
       {
         "id": "pl-02",
@@ -2035,14 +1587,7 @@
         "image": {
           "src": "https://picsum.photos/seed/pl02/720/450",
           "alt": "Ảnh minh họa tin pháp luật"
-        },
-        "content": [
-          "Phiên tòa xét xử vụ tranh chấp quyền sử dụng đất giữa hai gia đình sống cùng một xã vừa được mở lại sau nhiều năm kéo dài qua nhiều cấp xét xử. Phần lớn người tham dự là các thành viên gia đình và hàng xóm, những người đã theo dõi vụ việc từ khi bắt đầu.",
-          "Theo hồ sơ, tranh chấp bắt nguồn từ một thửa đất được tách thành nhiều phần qua các giao dịch chuyển nhượng không có giấy tờ đầy đủ. Mỗi bên đều đưa ra giấy tờ và lời khai riêng, khiến việc xác định ranh giới và quá trình sử dụng đất trở nên phức tạp.",
-          "Hội đồng xét xử yêu cầu các bên bổ sung chứng cứ về quá trình sử dụng đất trong nhiều năm, bao gồm biên bản làm việc của chính quyền địa phương, sơ đồ đo đạc và lời khai của người làm chứng. Tòa cũng yêu cầu làm rõ các giao dịch chuyển nhượng liên quan để xác định tính hợp pháp.",
-          "Luật sư của một bên cho rằng hồ sơ có nhiều khoảng trống thời gian và cần thêm kết quả đo đạc hiện trạng. Phía bên kia đề nghị tòa xem xét các tài liệu từ thời điểm ban đầu của việc sử dụng đất để làm căn cứ.",
-          "Sau khi nghe các bên trình bày, hội đồng quyết định hoãn phiên tòa để thu thập thêm chứng cứ theo quy định. Các chuyên gia pháp lý nhận định, những vụ tranh chấp đất đai kéo dài thường bắt nguồn từ việc thiếu giấy tờ ghi nhận quá trình sử dụng đất ngay từ đầu, vì vậy người dân nên giữ gìn hồ sơ đất đai cẩn thận."
-        ]
+        }
       },
       {
         "id": "pl-03",
@@ -2053,14 +1598,7 @@
         "image": {
           "src": "https://picsum.photos/seed/pl03/720/450",
           "alt": "Ảnh minh họa tin pháp luật"
-        },
-        "content": [
-          "Nhiều gia đình có người thừa kế đang sinh sống ở nước ngoài gặp khó khăn khi làm thủ tục khai nhận di sản. Nguyên nhân thường là thiếu giấy tờ hợp lệ hoặc không nắm rõ trình tự công chứng, hợp pháp hóa lãnh sự tại nước sở tại.",
-          "Bước đầu tiên là xác định chính xác danh sách người thừa kế, quan hệ với người để lại di sản và các tài sản cần khai nhận. Người thừa kế ở nước ngoài cần chuẩn bị giấy tờ tùy thân, giấy tờ chứng minh quan hệ huyết thống hoặc hôn nhân, và bản sao giấy chứng tử của người để lại di sản.",
-          "Các giấy tờ lập ở nước ngoài thường phải được công chứng tại cơ quan có thẩm quyền của nước sở tại, sau đó hợp pháp hóa lãnh sự tại cơ quan đại diện Việt Nam hoặc thực hiện theo quy định về miễn hợp pháp hóa lãnh sự nếu có điều ước quốc tế áp dụng. Bản dịch tiếng Việt cần được thực hiện và chứng thực theo đúng quy định.",
-          "Khi đã đủ hồ sơ, người thừa kế có thể ủy quyền cho một người thân ở trong nước để nộp hồ sơ tại cơ quan có thẩm quyền và nhận kết quả. Giấy ủy quyền cũng cần được lập đúng hình thức và hợp pháp hóa theo quy định.",
-          "Luật sư khuyến nghị gia đình nên tham khảo sớm ý kiến của tổ chức công chứng hoặc luật sư để biết chính xác giấy tờ cần thiết, vì yêu cầu có thể khác nhau giữa các địa phương và giữa các quốc gia. Việc chuẩn bị đầy đủ ngay từ đầu giúp tiết kiệm thời gian và chi phí đi lại."
-        ]
+        }
       },
       {
         "id": "pl-04",
@@ -2071,14 +1609,7 @@
         "image": {
           "src": "https://picsum.photos/seed/pl04/720/450",
           "alt": "Ảnh minh họa tin pháp luật"
-        },
-        "content": [
-          "Cơ quan chức năng vừa đưa ra khuyến cáo về tình trạng các ứng dụng và trang web cho vay trực tuyến hoạt động không minh bạch. Nhiều người dân, đặc biệt là người có nhu cầu vay vốn gấp, đã rơi vào tình trạng bị đòi nợ liên tục và bị đe dọa.",
-          "Theo phản ánh, một số đối tượng yêu cầu người vay cấp quyền truy cập danh bạ, hình ảnh và tin nhắn trên điện thoại ngay khi cài đặt ứng dụng. Sau đó, thông tin này bị sử dụng để gọi điện, nhắn tin đến người thân, bạn bè của người vay nhằm gây áp lực trả nợ.",
-          "Các hình thức đòi nợ gây áp lực tinh thần, như đăng tải thông tin lên mạng xã hội, sử dụng lời lẽ xúc phạm hoặc đe dọa, đều có thể bị xử lý theo quy định của pháp luật. Việc thu thập và sử dụng thông tin cá nhân khi chưa được sự đồng ý rõ ràng cũng là hành vi bị nghiêm cấm.",
-          "Người dân được khuyến cáo chỉ vay vốn từ tổ chức tín dụng được cấp phép và kiểm tra thông tin doanh nghiệp trên cổng thông tin chính thức trước khi giao dịch. Khi bị đe dọa hoặc xâm phạm, người vay nên lưu lại bằng chứng như tin nhắn, cuộc gọi và ảnh chụp màn hình, rồi trình báo đến cơ quan công an gần nhất.",
-          "Các chuyên gia cũng lưu ý, không nên cung cấp mã xác thực, mật khẩu hay thông tin thẻ ngân hàng cho bất kỳ ai xưng danh nhân viên cho vay. Cảnh giác ngay từ đầu là cách hiệu quả nhất để tránh rơi vào vòng xoáy nợ nần và các hành vi xâm phạm quyền riêng tư."
-        ]
+        }
       },
       {
         "id": "pl-05",
@@ -2089,14 +1620,7 @@
         "image": {
           "src": "https://picsum.photos/seed/pl05/720/450",
           "alt": "Ảnh minh họa tin pháp luật"
-        },
-        "content": [
-          "Một vụ việc hình sự tại địa phương bước vào giai đoạn điều tra khi lời khai của các bên có nhiều điểm mâu thuẫn. Điều tra viên phải đối chiếu hàng chục lời khai, camera an ninh và các dấu vết hiện trường để dựng lại diễn biến thực tế của sự việc.",
-          "Theo ghi nhận, người làm chứng đầu tiên mô tả thời điểm xảy ra sự việc khác với lời khai của người bị hại khoảng vài chục phút. Sự chênh lệch nhỏ này khiến cơ quan điều tra phải kiểm tra lại nhiều nguồn dữ liệu, từ nhật ký ra vào khu dân cư đến dữ liệu định vị của phương tiện.",
-          "Điều tra viên cho biết, việc lời khai không khớp nhau là điều thường gặp, bởi trí nhớ con người dễ bị ảnh hưởng bởi cảm xúc và thời gian. Vì vậy, quy trình điều tra cần ưu tiên tìm kiếm chứng cứ khách quan, như hình ảnh, tài liệu và dấu vết vật chất, thay vì chỉ dựa vào lời khai.",
-          "Sau nhiều lần đối chất và thu thập bổ sung, các dữ liệu kỹ thuật dần làm rõ trình tự của vụ việc. Cơ quan điều tra xác định một số lời khai ban đầu có sai lệch do nhầm lẫn, trong khi một số chi tiết khác được xác nhận qua chứng cứ độc lập.",
-          "Vụ việc là minh chứng cho vai trò của quá trình điều tra thận trọng trong việc bảo đảm công lý. Các chuyên gia nhấn mạnh, việc kiểm tra chéo nhiều nguồn chứng cứ không chỉ giúp xác định đúng người có liên quan mà còn bảo vệ những người vô tội khỏi bị oan sai."
-        ]
+        }
       },
       {
         "id": "pl-06",
@@ -2318,14 +1842,7 @@
         "image": {
           "src": "https://picsum.photos/seed/kd01/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        },
-        "content": [
-          "Ngay từ đầu ngày giao dịch, giá một số mặt hàng nông, thủy sản chủ lực tại các vùng sản xuất trọng điểm đồng loạt đi lên. Bưởi da xanh phục vụ xuất khẩu ghi nhận mức giá khoảng 45.000 đồng mỗi kilôgam, trong khi cá tra nguyên liệu cũng nhích lên theo nhu cầu thu mua của các nhà máy chế biến.",
-          "Thương lái tại vùng trồng bưởi cho biết nguồn hàng đang khan hiếm do thời tiết đầu mùa ảnh hưởng đến năng suất, trong khi đơn đặt hàng từ thị trường nước ngoài vẫn duy trì ở mức cao. Nhiều vườn bưởi đã được ký hợp đồng bao tiêu trước vụ, giúp người trồng yên tâm hơn về đầu ra.",
-          "Với cá tra, các doanh nghiệp chế biến cho rằng giá tăng chủ yếu đến từ việc đẩy nhanh tiến độ đơn hàng cuối năm. Một số hộ nuôi có ao đến kỳ thu hoạch đã bán ra sớm để tránh rủi ro biến động giá trong thời gian tới.",
-          "Các chuyên gia thị trường nhận định, đà tăng giá có thể chưa bền vững nếu nguồn cung sớm phục hồi hoặc nhu cầu nhập khẩu chững lại. Người sản xuất được khuyến nghị theo dõi sát diễn biến thị trường, không nên vội mở rộng diện tích chỉ vì giá tăng ngắn hạn.",
-          "Ngoài hai mặt hàng trên, giá rau củ quả đầu ngày cũng có xu hướng ổn định so với tuần trước. Người tiêu dùng được khuyến cáo nên tham khảo bảng giá của các chợ đầu mối và siêu thị để so sánh trước khi mua sắm."
-        ]
+        }
       },
       {
         "id": "kd-02",
@@ -2336,14 +1853,7 @@
         "image": {
           "src": "https://picsum.photos/seed/kd02/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        },
-        "content": [
-          "Chính sách hỗ trợ thuế mới dành cho doanh nghiệp và hộ kinh doanh vừa được công bố, nhằm giảm gánh nặng chi phí trong bối cảnh nhiều ngành còn khó khăn về đơn hàng và dòng tiền. Theo nội dung thông báo, chính sách sẽ được áp dụng cho kỳ tính thuế tiếp theo.",
-          "Các đối tượng được hưởng ưu đãi chủ yếu là nhóm doanh nghiệp nhỏ và vừa, cùng hộ kinh doanh có doanh thu trong ngưỡng quy định. Doanh nghiệp cần đối chiếu điều kiện cụ thể để xác định mình có thuộc diện áp dụng hay không, vì mỗi nhóm có thể có tiêu chí khác nhau.",
-          "Kế toán doanh nghiệp được khuyên nên tính toán lại dự báo thuế phải nộp trong kỳ tới, đồng thời kiểm tra hồ sơ kê khai để bảo đảm đủ căn cứ khi áp dụng ưu đãi. Việc chuẩn bị sớm sẽ giúp tránh sai sót khi quyết toán cuối năm.",
-          "Các hiệp hội ngành hàng đánh giá chính sách có tác dụng tích cực đối với dòng tiền của doanh nghiệp, nhất là trong giai đoạn đầu tư và mở rộng sản xuất. Tuy nhiên, họ cũng đề nghị cơ quan chức năng sớm hướng dẫn chi tiết để tránh hiểu sai khi triển khai.",
-          "Người kinh doanh được khuyến nghị theo dõi các văn bản hướng dẫn chính thức từ cơ quan thuế, không nên căn cứ vào thông tin lan truyền trên mạng xã hội khi chưa đối chiếu nguồn gốc."
-        ]
+        }
       },
       {
         "id": "kd-03",
@@ -2354,14 +1864,7 @@
         "image": {
           "src": "https://picsum.photos/seed/kd03/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        },
-        "content": [
-          "Mức lương tối thiểu vùng dự kiến điều chỉnh từ ngày 1-1-2027 vừa được đưa ra lấy ý kiến, với mức tăng cao nhất áp dụng cho vùng I, nơi tập trung nhiều khu công nghiệp và đô thị lớn. Việc điều chỉnh được xây dựng trên cơ sở tình hình kinh tế xã hội và chỉ số giá tiêu dùng.",
-          "Đại diện người lao động cho rằng mức tăng là cần thiết để bảo đảm đời sống công nhân trước áp lực chi phí nhà ở, đi lại và ăn uống ngày càng cao. Trong khi đó, một số doanh nghiệp sử dụng nhiều lao động giản đơn bày tỏ lo ngại về áp lực chi phí nhân công trong bối cảnh đơn hàng chưa thực sự ổn định.",
-          "Các chuyên gia lao động khuyến nghị doanh nghiệp rà soát lại bảng lương, cơ cấu chi phí và kế hoạch sử dụng lao động trong năm tới để có phương án thích ứng phù hợp. Một số đơn vị có thể tính đến cải tiến quy trình hoặc tăng năng suất để bù đắp phần chi phí tăng thêm.",
-          "Đối với người lao động, điều quan trọng là kiểm tra kỹ mức lương được ghi trong hợp đồng, bảo đảm không thấp hơn mức tối thiểu vùng theo quy định khi có hiệu lực. Mức lương thực nhận cũng cần được đối chiếu với các khoản phụ cấp và bảo hiểm.",
-          "Theo dự kiến, các mức lương mới sẽ được công bố chính thức sau khi hoàn tất quy trình lấy ý kiến và thẩm định. Doanh nghiệp và người lao động nên theo dõi thông báo từ cơ quan có thẩm quyền để cập nhật kịp thời."
-        ]
+        }
       },
       {
         "id": "kd-04",
@@ -2372,14 +1875,7 @@
         "image": {
           "src": "https://picsum.photos/seed/kd04/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        },
-        "content": [
-          "Thành phố vừa công bố quy hoạch mở thêm nhiều không gian công cộng dọc bờ sông, bao gồm các tuyến đường đi bộ, công viên và khu sinh hoạt cộng đồng. Dự án được kỳ vọng không chỉ cải thiện chất lượng sống mà còn tạo động lực cho hoạt động kinh doanh dịch vụ quanh khu vực.",
-          "Theo quy hoạch, các tuyến đi bộ sẽ được nối liền với hệ thống giao thông công cộng hiện hữu, thuận tiện cho người dân và du khách tiếp cận. Dọc theo tuyến, nhiều vị trí được dành cho cửa hàng, quán cà phê và không gian trưng bày sản phẩm địa phương.",
-          "Giới kinh doanh bất động sản và dịch vụ cho rằng khu vực ven sông có thể trở thành điểm nóng thương mại mới. Tuy nhiên, các chuyên gia đô thị lưu ý cần kiểm soát mật độ xây dựng để không làm mất đi tính chất không gian mở mà quy hoạch hướng tới.",
-          "Các hộ kinh doanh nhỏ trong khu vực được khuyến khích tham gia lấy ý kiến và đăng ký ưu tiên thuê mặt bằng khi dự án triển khai. Chính quyền địa phương cho biết sẽ công bố lộ trình thi công theo từng giai đoạn để người dân và doanh nghiệp chủ động chuẩn bị.",
-          "Dự án dự kiến được triển khai trong nhiều năm, với giai đoạn đầu tập trung vào các đoạn đường và công viên có sẵn nền tảng hạ tầng, giúp đưa không gian mới vào sử dụng nhanh hơn."
-        ]
+        }
       },
       {
         "id": "kd-05",
@@ -2390,14 +1886,7 @@
         "image": {
           "src": "https://picsum.photos/seed/kd05/720/450",
           "alt": "Ảnh minh họa tin kinh doanh"
-        },
-        "content": [
-          "Nhiều đề xuất mới nhằm giảm ùn tắc giao thông vào giờ cao điểm vừa được đưa ra tại một hội nghị chuyên đề. Trọng tâm là phân luồng phương tiện hợp lý, mở rộng vận tải công cộng và điều chỉnh thời gian làm việc, học tập ở một số khu vực đông dân cư.",
-          "Đại diện các doanh nghiệp vận tải cho rằng mở thêm tuyến xe buýt và tăng tần suất chạy vào giờ cao điểm sẽ giúp giảm đáng kể lượng xe cá nhân đổ ra đường. Họ đề nghị cơ quan quản lý có chính sách ưu đãi về nhiên liệu và bến bãi để khuyến khích doanh nghiệp đầu tư.",
-          "Một số chuyên gia kinh tế đô thị đề xuất áp dụng linh hoạt giờ làm việc đối với doanh nghiệp, giúp giãn bớt dòng người tham gia giao thông cùng một thời điểm. Họ cho rằng các giải pháp này cần đi kèm đánh giá tác động cụ thể đối với từng ngành nghề.",
-          "Về phía doanh nghiệp bãi đỗ xe, đề xuất tập trung vào việc mở thêm điểm gửi xe tại các nút giao trọng điểm và khuyến khích người dân gửi xe ở bãi ngoài trung tâm rồi chuyển sang phương tiện công cộng. Mô hình này đã được thử nghiệm ở một số đô thị lớn trong khu vực.",
-          "Các đề xuất sẽ được tổng hợp và báo cáo cơ quan có thẩm quyền để xem xét. Người dân và doanh nghiệp có thể theo dõi để nắm rõ các chính sách được áp dụng và chuẩn bị phương án di chuyển phù hợp."
-        ]
+        }
       },
       {
         "id": "kd-06",
@@ -2443,14 +1932,7 @@
         "image": {
           "src": "https://picsum.photos/seed/cn01/720/450",
           "alt": "Ảnh minh họa tin công nghệ"
-        },
-        "content": [
-          "Nhiều trường học trên cả nước đang thử nghiệm các công cụ trí tuệ nhân tạo hỗ trợ việc học tập và chấm bài. Các công cụ này có thể gợi ý bài tập theo năng lực từng học sinh, giải thích lại kiến thức khi các em chưa hiểu và giúp giáo viên tiết kiệm thời gian chấm bài tự luận.",
-          "Giáo viên tham gia thử nghiệm cho rằng AI giúp họ nắm bắt nhanh hơn những khó khăn chung của lớp học, từ đó điều chỉnh bài giảng kịp thời. Tuy nhiên, nhiều người cũng nhấn mạnh rằng công nghệ chỉ là công cụ hỗ trợ, không thể thay thế vai trò định hướng và chăm sóc của thầy cô.",
-          "Về rủi ro, các chuyên gia giáo dục lo ngại học sinh lạm dụng AI để làm bài thay vì tự suy nghĩ, khiến kỹ năng tư duy và viết bị suy giảm. Dữ liệu cá nhân của học sinh khi sử dụng nền tảng AI cũng cần được bảo vệ chặt chẽ.",
-          "Để khắc phục, nhiều trường đề xuất xây dựng quy định rõ ràng về việc sử dụng AI trong bài tập, đồng thời thiết kế bài kiểm tra chú trọng quá trình suy luận thay vì chỉ đánh giá kết quả cuối cùng. Phụ huynh cũng được khuyến khích trao đổi cùng con về cách dùng công cụ một cách có trách nhiệm.",
-          "Các chuyên gia kết luận rằng việc đưa AI vào trường học cần đi kèm đào tạo cho giáo viên và đánh giá hiệu quả thường xuyên, thay vì chạy theo xu hướng công nghệ một cách ồ ạt."
-        ]
+        }
       },
       {
         "id": "cn-02",
@@ -2461,14 +1943,7 @@
         "image": {
           "src": "https://picsum.photos/seed/cn02/720/450",
           "alt": "Ảnh minh họa tin công nghệ"
-        },
-        "content": [
-          "Ứng dụng định danh điện tử vừa được nâng cấp với nhiều tính năng mới, giúp người dùng xác thực danh tính nhanh hơn trên thiết bị di động. Thay vì phải mang theo giấy tờ hoặc đến cơ quan chức năng, người dùng có thể hoàn tất nhiều thao tác ngay trên điện thoại.",
-          "Điểm mới nổi bật là quy trình xác thực sinh trắc học được tối ưu, cho phép đăng nhập và ký xác nhận chỉ trong vài thao tác. Hệ thống cũng bổ sung khả năng cập nhật thông tin cá nhân và kiểm tra trạng thái giấy tờ điện tử ngay trong ứng dụng.",
-          "Các chuyên gia an ninh mạng khuyến nghị người dùng bật xác thực hai lớp, không chia sẻ mã xác nhận cho bất kỳ ai và chỉ cài đặt ứng dụng từ kho chính thức. Khi điện thoại bị mất, cần khóa tài khoản kịp thời qua kênh hỗ trợ được cung cấp.",
-          "Theo đánh giá từ một số người dùng thử nghiệm, thao tác mới giúp tiết kiệm đáng kể thời gian khi làm thủ tục trực tuyến, đặc biệt đối với người thường xuyên giao dịch với ngân hàng và cơ quan nhà nước.",
-          "Việc mở rộng định danh điện tử được xem là bước quan trọng trong tiến trình chuyển đổi số, khi mà các dịch vụ công và thương mại ngày càng dựa trên xác thực số."
-        ]
+        }
       },
       {
         "id": "cn-03",
@@ -2479,14 +1954,7 @@
         "image": {
           "src": "https://picsum.photos/seed/cn03/720/450",
           "alt": "Ảnh minh họa tin công nghệ"
-        },
-        "content": [
-          "Một startup công nghệ do người Việt sáng lập vừa hoàn tất vòng gọi vốn hạt giống, thu hút sự quan tâm của một số quỹ đầu tư trong và ngoài nước. Số vốn huy động sẽ được dùng để hoàn thiện sản phẩm và mở rộng đội ngũ kỹ thuật.",
-          "Sản phẩm của công ty tập trung vào giải pháp thanh toán và quản lý dòng tiền cho doanh nghiệp nhỏ, nơi việc đối soát giao dịch thường còn thủ công. Nền tảng cho phép chủ cửa hàng theo dõi thu chi, nhận thanh toán qua nhiều kênh và xuất báo cáo tự động.",
-          "Nhà sáng lập chia sẻ, ý tưởng xuất phát từ việc quan sát nhiều chủ hộ kinh doanh phải ghi sổ bằng tay, dẫn đến sai sót và khó kiểm soát dòng tiền. Đội ngũ đã thử nghiệm sản phẩm với một nhóm khách hàng nhỏ trước khi mở rộng.",
-          "Các nhà đầu tư đánh giá cao tiềm năng thị trường thanh toán số cho doanh nghiệp nhỏ tại Việt Nam, nhưng cũng nhắc nhở rằng cạnh tranh trong lĩnh vực này khá gay gắt. Khả năng giữ chân khách hàng và tuân thủ quy định về an toàn tài chính sẽ là thước đo quan trọng trong giai đoạn tới.",
-          "Công ty dự kiến ra mắt phiên bản mở rộng trong vòng một năm, đồng thời tìm kiếm đối tác để kết nối với các ngân hàng và nền tảng thương mại điện tử."
-        ]
+        }
       },
       {
         "id": "cn-04",
@@ -2497,14 +1965,7 @@
         "image": {
           "src": "https://picsum.photos/seed/cn04/720/450",
           "alt": "Ảnh minh họa tin công nghệ"
-        },
-        "content": [
-          "Thị trường thiết bị đeo thông minh ghi nhận mức tăng trưởng mạnh trong quý III, với đồng hồ thông minh và vòng đeo tay theo dõi sức khỏe chiếm phần lớn doanh số. Người tiêu dùng ngày càng quan tâm đến các chỉ số như nhịp tim, giấc ngủ và số bước chân hằng ngày.",
-          "Các hãng bán lẻ cho biết nhóm sản phẩm có giá dễ tiếp cận và tích hợp nhiều tính năng theo dõi sức khỏe đang bán chạy nhất. Ngoài ra, việc các thiết bị kết nối tốt hơn với ứng dụng điện thoại cũng góp phần thúc đẩy nhu cầu.",
-          "Tuy nhiên, các chuyên gia khuyến cáo người dùng không nên xem dữ liệu từ thiết bị đeo là chẩn đoán y tế. Những chỉ số này mang tính tham khảo, và khi có dấu hiệu bất thường cần đi khám bác sĩ.",
-          "Vấn đề bảo mật dữ liệu sức khỏe cũng được đặt ra. Người dùng nên xem kỹ chính sách quyền riêng tư của nhà sản xuất, cách dữ liệu được lưu trữ và có thể chia sẻ với bên thứ ba hay không.",
-          "Dự báo cho thấy nhu cầu sẽ tiếp tục duy trì trong những tháng cuối năm, đặc biệt khi các chương trình khuyến mại mua sắm cuối năm diễn ra sôi động."
-        ]
+        }
       },
       {
         "id": "cn-05",
@@ -2515,14 +1976,7 @@
         "image": {
           "src": "https://picsum.photos/seed/cn05/720/450",
           "alt": "Ảnh minh họa tin công nghệ"
-        },
-        "content": [
-          "Cơ quan chức năng cảnh báo về sự gia tăng của các tin nhắn giả mạo thông báo từ ngân hàng, thường yêu cầu người nhận bấm vào đường dẫn để xác nhận tài khoản hoặc nhận ưu đãi. Đường dẫn này dẫn đến trang web giả giống hệt giao diện ngân hàng thật.",
-          "Theo mô tả của nạn nhân, các trang giả thường yêu cầu nhập tên đăng nhập, mật khẩu, mã OTP và số thẻ. Sau khi người dùng nhập thông tin, đối tượng nhanh chóng chiếm quyền truy cập tài khoản và chuyển tiền đi.",
-          "Người dân được khuyến cáo không bấm vào đường dẫn lạ trong tin nhắn, kể cả khi tin nhắn có vẻ đến từ tên ngân hàng quen thuộc. Thay vào đó, nên gọi trực tiếp đến số hotline in trên thẻ hoặc đăng nhập bằng ứng dụng chính thức đã cài sẵn.",
-          "Khi nghi ngờ bị lừa, cần liên hệ ngay ngân hàng để khóa tài khoản, đổi mật khẩu và báo cơ quan công an gần nhất. Lưu lại tin nhắn và thông tin giao dịch cũng giúp quá trình xử lý thuận lợi hơn.",
-          "Các chuyên gia an toàn thông tin nhấn mạnh rằng ngân hàng sẽ không yêu cầu khách hàng cung cấp mật khẩu hay mã OTP qua tin nhắn hay điện thoại. Ghi nhớ nguyên tắc này là cách phòng tránh đơn giản nhưng hiệu quả nhất."
-        ]
+        }
       },
       {
         "id": "cn-06",
@@ -2533,12 +1987,7 @@
         "image": {
           "src": "https://picsum.photos/seed/cn06/720/450",
           "alt": "Ảnh minh họa tin công nghệ"
-        },
-        "content": [
-          "Một trung tâm dữ liệu mới đang được xây dựng tại khu vực miền Nam, với mục tiêu cung cấp hạ tầng điện toán đám mây cho doanh nghiệp và cơ quan trong vùng. Dự án được triển khai theo từng giai đoạn để đảm bảo tiến độ.",
-          "Theo kế hoạch, trung tâm sẽ có hệ thống làm mát tiết kiệm năng lượng, đường truyền dự phòng và khả năng mở rộng khi nhu cầu lưu trữ tăng. Các doanh nghiệp nhỏ được kỳ vọng sử dụng dịch vụ với chi phí thấp hơn so với tự đầu tư máy chủ.",
-          "Chủ đầu tư cho biết sẽ công bố lộ trình và tiêu chuẩn an toàn dữ liệu trước khi đưa vào vận hành. Đây là nội dung minh họa dành cho bản demo học tập."
-        ]
+        }
       },
       {
         "id": "cn-07",
@@ -2549,12 +1998,7 @@
         "image": {
           "src": "https://picsum.photos/seed/cn07/720/450",
           "alt": "Ảnh minh họa tin công nghệ"
-        },
-        "content": [
-          "Một số xe điện tự lái được thử nghiệm trên các tuyến đường đã chọn sẵn, trong điều kiện được kiểm soát và luôn có người giám sát ngồi trong xe. Mục tiêu của thử nghiệm là đánh giá khả năng nhận diện làn đường, biển báo và người đi bộ.",
-          "Các kỹ sư cho biết dữ liệu từ cảm biến và camera được ghi lại để phân tích những tình huống khó như giao lộ đông đúc, thời tiết mưa hoặc ánh sáng yếu. Từ đó, nhóm phát triển điều chỉnh thuật toán trước mỗi đợt thử nghiệm mới.",
-          "Cơ quan quản lý yêu cầu đơn vị thử nghiệm báo cáo định kỳ về an toàn và thông báo rõ phạm vi hoạt động. Đây là nội dung minh họa, không phải thông tin về một sản phẩm thương mại."
-        ]
+        }
       },
       {
         "id": "cn-08",
@@ -2565,12 +2009,185 @@
         "image": {
           "src": "https://picsum.photos/seed/cn08/720/450",
           "alt": "Ảnh minh họa tin công nghệ"
-        },
-        "content": [
-          "Khám chữa bệnh từ xa đang được nhiều cơ sở y tế triển khai để giảm thời gian đi lại cho người bệnh, đặc biệt ở vùng xa. Bác sĩ có thể tư vấn qua video, theo dõi đơn thuốc và hẹn tái khám trên một nền tảng chung.",
-          "Hồ sơ bệnh án điện tử giúp người bệnh không phải mang theo nhiều giấy tờ khi khám ở các cơ sở khác nhau. Dữ liệu được mã hóa và chỉ những người được ủy quyền mới truy cập được, theo quy định về bảo mật thông tin y tế.",
-          "Các chuyên gia lưu ý khám từ xa không thay thế cho khám trực tiếp trong những trường hợp cần thăm khám và xét nghiệm. Người dân nên cung cấp thông tin trung thực và làm theo hướng dẫn của bác sĩ. Đây là nội dung minh họa, không phải tư vấn y tế."
-        ]
+        }
+      }
+    ],
+    "giao-duc": [
+      {
+        "id": "edu-01",
+        "title": "Khi lớp học mở ra những cách học mới",
+        "summary": "Từ một câu hỏi nhỏ đến dự án của cả lớp, việc học trở nên gần gũi hơn khi học sinh được tự khám phá và cùng nhau tìm lời giải.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-03T08:30:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        }
+      },
+      {
+        "id": "edu-02",
+        "title": "Chọn ngành học: bắt đầu từ sự hiểu mình",
+        "summary": "Một buổi trò chuyện hướng nghiệp giúp học sinh nhận diện sở thích và tìm hiểu những lựa chọn sau phổ thông.",
+        "section": "Tuyển sinh",
+        "publishedAt": "2026-11-03T08:15:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        }
+      },
+      {
+        "id": "edu-03",
+        "title": "Một góc thư viện, nhiều thế giới để khám phá",
+        "summary": "Những giờ đọc sách cùng bạn bè nuôi dưỡng thói quen đặt câu hỏi và chia sẻ điều vừa học được.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-03T08:00:00+07:00",
+        "image": {
+          "src": "/images/education/reading.jpg",
+          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
+        }
+      },
+      {
+        "id": "edu-04",
+        "title": "Người thầy kiên nhẫn với từng câu hỏi",
+        "summary": "Không chỉ giảng bài, thầy cô còn là người khích lệ học trò thử lại sau mỗi lần chưa thành công.",
+        "section": "Chân dung nhà giáo",
+        "publishedAt": "2026-11-03T07:45:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        }
+      },
+      {
+        "id": "edu-05",
+        "title": "Chuẩn bị hồ sơ học tập: từng bước nhỏ để tự tin hơn",
+        "summary": "Sắp xếp giấy tờ, ghi lại hoạt động và đọc kỹ yêu cầu là những bước đầu cho một kế hoạch học tập có chủ đích.",
+        "section": "Tuyển sinh",
+        "publishedAt": "2026-11-02T17:00:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        }
+      },
+      {
+        "id": "edu-06",
+        "title": "Câu lạc bộ đọc sách kết nối những người bạn mới",
+        "summary": "Một cuốn sách có thể trở thành điểm khởi đầu cho cuộc trò chuyện giữa những học sinh chưa từng quen biết.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-02T16:30:00+07:00",
+        "image": {
+          "src": "/images/education/reading.jpg",
+          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
+        }
+      },
+      {
+        "id": "edu-07",
+        "title": "Hành trang du học không chỉ có ngoại ngữ",
+        "summary": "Kỹ năng tự chăm sóc, quản lý chi tiêu và tìm kiếm hỗ trợ cũng cần được chuẩn bị trước một hành trình xa nhà.",
+        "section": "Du học",
+        "publishedAt": "2026-11-02T15:20:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        }
+      },
+      {
+        "id": "edu-08",
+        "title": "Để mỗi học sinh đều có cơ hội lên tiếng",
+        "summary": "Những hoạt động nhóm nhỏ tạo thêm không gian cho học sinh chia sẻ ý tưởng theo cách riêng của mình.",
+        "section": "Câu chuyện giáo dục",
+        "publishedAt": "2026-11-02T14:00:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        }
+      },
+      {
+        "id": "edu-09",
+        "title": "Cô giáo và những buổi học từ khu vườn nhỏ",
+        "summary": "Quan sát một chiếc lá, ghi lại sự thay đổi của cây giúp kiến thức khoa học trở nên sinh động.",
+        "section": "Chân dung nhà giáo",
+        "publishedAt": "2026-11-02T11:30:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        }
+      },
+      {
+        "id": "edu-10",
+        "title": "Tìm học bổng với một kế hoạch vừa sức",
+        "summary": "Thay vì gửi hồ sơ vội vàng, người học có thể bắt đầu bằng danh sách tiêu chí và lịch chuẩn bị phù hợp.",
+        "section": "Du học",
+        "publishedAt": "2026-11-02T10:15:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        }
+      },
+      {
+        "id": "edu-11",
+        "title": "Học cách kiểm chứng thông tin ngay từ lớp học",
+        "summary": "So sánh nhiều nguồn và đặt câu hỏi về bằng chứng giúp học sinh xây dựng thói quen tiếp nhận thông tin cẩn trọng.",
+        "section": "Câu chuyện giáo dục",
+        "publishedAt": "2026-11-02T09:00:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        }
+      },
+      {
+        "id": "edu-12",
+        "title": "Ngày hội hướng nghiệp: thử trước khi chọn",
+        "summary": "Trải nghiệm công việc qua dự án nhỏ là một cách để học sinh hiểu rõ hơn điều mình muốn theo đuổi.",
+        "section": "Tuyển sinh",
+        "publishedAt": "2026-11-01T16:45:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        }
+      },
+      {
+        "id": "edu-13",
+        "title": "Bữa trưa ở trường và những câu chuyện sẻ chia",
+        "summary": "Những cuộc trò chuyện giản dị trong giờ nghỉ góp phần tạo nên một môi trường học tập thân thiện.",
+        "section": "Nhịp sống học đường",
+        "publishedAt": "2026-11-01T14:30:00+07:00",
+        "image": {
+          "src": "/images/education/reading.jpg",
+          "alt": "Nhóm học sinh cùng đọc sách trong thư viện"
+        }
+      },
+      {
+        "id": "edu-14",
+        "title": "Thầy cô cùng học với công nghệ mới",
+        "summary": "Một nhóm giáo viên chia sẻ cách lựa chọn công cụ số phù hợp, giữ sự tương tác với học sinh ở trung tâm.",
+        "section": "Chân dung nhà giáo",
+        "publishedAt": "2026-11-01T10:00:00+07:00",
+        "image": {
+          "src": "/images/education/library.jpg",
+          "alt": "Các bạn trẻ học tập trong không gian thư viện"
+        }
+      },
+      {
+        "id": "edu-15",
+        "title": "Làm quen môi trường học tập đa văn hóa",
+        "summary": "Lắng nghe, tôn trọng khác biệt và chủ động hỏi giúp người học kết nối tốt hơn trong một cộng đồng mới.",
+        "section": "Du học",
+        "publishedAt": "2026-10-31T15:00:00+07:00",
+        "image": {
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Sinh viên trao đổi bài học bên sách và máy tính"
+        }
+      },
+      {
+        "id": "edu-16",
+        "title": "Một lời động viên có thể thay đổi buổi học",
+        "summary": "Nhìn nhận nỗ lực thay vì chỉ nhìn điểm số giúp học sinh mạnh dạn tiếp tục thử sức với điều mới.",
+        "section": "Câu chuyện giáo dục",
+        "publishedAt": "2026-10-31T09:30:00+07:00",
+        "image": {
+          "src": "/images/education/classroom.jpg",
+          "alt": "Học sinh đọc sách trong lớp học đầy ánh sáng"
+        }
       }
     ],
     "nha-dat": [
@@ -3538,439 +3155,255 @@
           "Đây là diễn biến do tác giả tự xây dựng, không phải bản đính chính của tòa soạn có thật. Bài nhấn mạnh trách nhiệm cập nhật lời đã chia sẻ trong phạm vi tài liệu của bài tập, không cấp nhãn đã xác minh cho nội dung bên ngoài."
         ]
       }
-    ],
-    "xe": [
+    ]
+  },
+  "videos": [
+    {
+      "title": "Người dân thay đổi thói quen di chuyển nhờ sự tiện lợi của metro",
+      "image": "/images/sections/xe.svg",
+      "href": "https://tuoitre.vn/video/nguoi-dan-thay-doi-thoi-quen-di-chuyen-nho-su-tien-loi-cua-metro-202368.htm"
+    },
+    {
+      "title": "Khám phá những không gian đọc sách tại TP.HCM",
+      "image": "/images/education/reading.jpg",
+      "href": "https://tuoitre.vn/video/chuyen-dong-tphcm-san-toa-do-tri-thuc-diem-danh-nhung-khong-gian-doc-sach-truyen-cam-hung-tai-tphcm-202940.htm"
+    },
+    {
+      "title": "Khám phá hang động Bo Cúng ở Thanh Hóa",
+      "image": "/images/sections/du-lich.svg",
+      "href": "https://tuoitre.vn/video/ngam-ve-dep-hoang-so-cua-hang-dong-bo-cung-dep-nhat-xu-thanh-203128.htm"
+    }
+  ],
+  "community": {
+    "posts": [
       {
-        "id": "xe-tin-02",
-        "slug": "xe",
-        "title": "Xe BYD bị tố 'nhái' Land Rover Defender đã có lệnh cấm bán",
-        "summary": "Tòa án tại Hà Lan ra phán quyết sơ bộ về thiết kế mẫu SUV Ti7 của BYD.",
-        "section": "Ô tô",
-        "publishedAt": "2026-11-21T13:29:00+07:00",
+        "id": "cd-01",
+        "topicId": "sinh-vien",
+        "title": "Học nhóm thế nào để ai cũng có phần việc của mình?",
+        "author": "Minh An · nhân vật demo",
+        "publishedAt": "2026-11-12T08:30:00+07:00",
+        "demoLikes": 24,
         "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/byd-ti7-1-17952391235791340506388.jpg",
-          "alt": "Mẫu SUV BYD Ti7 với cảm biến trên nóc. Ảnh: BYD"
+          "src": "/images/education/teamwork.jpg",
+          "alt": "Ảnh minh họa hoạt động học nhóm"
         },
-        "content": [
-          "Vụ kiện xoay quanh kiểu dáng mà Jaguar Land Rover đã đăng ký cho Defender. Lệnh cấm kinh doanh Ti7 áp dụng trong Liên minh châu Âu, còn thị trường Anh nằm ngoài phạm vi phán quyết.",
-          "Jaguar Land Rover đưa sáu mẫu đăng ký bảo hộ ra làm căn cứ. Sau khi đối chiếu, tòa xác định Ti7 xâm phạm một trong sáu mẫu đó. Các chi tiết được xem xét cùng nhau gồm vòm bánh xe, đường cửa sổ bên hông và cách tạo hình phần vai thân xe.",
-          "BYD lập luận rằng dáng vuông đã xuất hiện trên nhiều xe khác và chỉ ra sự khác nhau ở đèn, lưới tản nhiệt cùng nắp ca-pô. Tòa vẫn nhận định tổng thể hai thiết kế quá gần nhau. Mười công ty thuộc BYD chịu tác động của phán quyết sơ bộ này."
-        ]
+        "content": "Nhóm học của tôi từng dành cả buổi để phân chia công việc, rồi sát hạn mới nhận ra có phần bị bỏ quên. Trong tình huống minh họa này, cả nhóm thử ghi một mục tiêu nhỏ cho từng buổi và thống nhất người tổng hợp.\n\nKhi một bạn chưa hiểu bài, chúng tôi dành thời gian giải thích thay vì chỉ gửi đáp án. Việc đổi vai người trình bày cũng giúp mỗi thành viên được thử sức.\n\nBạn thường phân chia công việc như thế nào để việc học nhóm bớt áp lực? Mời bạn kể một cách làm phù hợp với mình trong phần bình luận demo."
       },
       {
-        "id": "xe-tin-04",
-        "slug": "xe",
-        "title": "Đường Mai Chí Thọ thông thoáng, xe máy vẫn lấn làn xe đạp",
-        "summary": "Trên đường Mai Chí Thọ, người đi xe đạp vẫn phải chia sẻ làn riêng với xe máy.",
-        "section": "Giao thông",
-        "publishedAt": "2026-11-20T20:24:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/20/base64-17951768786401632853007.jpeg",
-          "alt": "Xe máy đi vào phần đường dành cho xe đạp trên đường Mai Chí Thọ. Ảnh: Trí Đức"
-        },
-        "content": [
-          "Ghi nhận chiều 20-11 cho thấy tình trạng lấn làn xuất hiện ngay cả lúc đường vắng. Lực lượng cảnh sát giao thông cho biết sẽ tăng tuần tra để xử lý người đi sai làn.",
-          "Trên trục đường này, một số công trình đang thi công khiến việc đi lại khó khăn vào giờ cao điểm. Tuy vậy, hình ảnh phóng viên ghi nhận lúc đường thoáng cho thấy ngay cả khi làn xe máy còn chỗ, vẫn có người chọn chạy sang phần đường của xe đạp.",
-          "Ngoài việc bố trí lực lượng ngoài đường, cảnh sát dùng hình ảnh từ camera để nhận diện vi phạm. Tại thời điểm báo thông tin, đơn vị đã lập biên bản 142 trường hợp và gửi thông báo phạt nguội cho 385 trường hợp khác. Biển báo, vạch phản quang và cọc phân làn cũng được rà soát."
-        ]
+        "id": "cd-02",
+        "topicId": "giao-thong",
+        "title": "Nhường nhau một chút ở lối vào bãi xe",
+        "author": "Bạn đọc ẩn danh · demo",
+        "publishedAt": "2026-11-11T17:10:00+07:00",
+        "demoLikes": 57,
+        "content": "Lối vào bãi xe trong câu chuyện giả định khá hẹp. Khi hai dòng xe cùng muốn đi trước, mọi người mất nhiều thời gian hơn cả việc chờ một nhịp.\n\nMột bạn đề nghị từng bên đi lần lượt và để trống đường cho người đi bộ. Cách trao đổi nhẹ nhàng khiến buổi chiều dễ chịu hơn.\n\nBạn có ý tưởng nào để việc ra vào bãi xe ở trường gọn gàng hơn?"
       },
       {
-        "id": "xe-tin-05",
-        "slug": "xe",
-        "title": "VinFast ra mắt 2 xe máy điện mới, giá từ 59,9 triệu đồng",
-        "summary": "Sadie và Rasad đã có giá bán chính thức tại Việt Nam.",
-        "section": "Xe máy",
-        "publishedAt": "2026-11-20T08:01:00+07:00",
+        "id": "cd-03",
+        "topicId": "cong-so",
+        "title": "Tin nhắn công việc sau giờ làm: trả lời ngay hay để sáng mai?",
+        "author": "Hà Linh · nhân vật demo",
+        "publishedAt": "2026-11-11T12:00:00+07:00",
+        "demoLikes": 82,
         "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/660/471584752817336320/2026/11/20/sadie-6-17950823569371858610439-17951346269632107577914.png",
-          "alt": "Hai mẫu xe máy điện mới của VinFast. Ảnh: VinFast"
+          "src": "/images/news/thoi-su-1.jpg",
+          "alt": "Tranh minh họa một cuộc trò chuyện"
         },
-        "content": [
-          "VinFast giới thiệu hai mẫu xe ngày 19-11. Sadie có giá 59,9 triệu đồng, còn Rasad giá 78,9 triệu đồng. Hai mẫu khác nhau về thiết kế và trang bị.",
-          "Sadie theo phong cách scooter cổ điển, có cốp 30 lít dưới yên. Màn hình 5 inch có thể kết nối với điện thoại qua Bluetooth để hiện bản đồ hoặc báo cuộc gọi. Chủ xe cũng có thể xem mức pin và lịch sử hành trình bằng ứng dụng của hãng.",
-          "Một khác biệt dễ nhận thấy khi đặt hai mẫu cạnh nhau là Rasad có dáng maxi-scooter, còn Sadie dùng các đường cong và nhiều chi tiết mạ crôm. Với người đi phố, những thông tin như chỗ để đồ, chức năng lùi và hỗ trợ khởi hành ngang dốc của Sadie giúp hình dung cách dùng xe hằng ngày."
-        ]
+        "content": "Trong nhóm làm việc giả định, mỗi người hiểu chữ “gấp” theo một cách khác nhau. Có người trả lời mọi tin nhắn vào buổi tối, có người chỉ đọc vào sáng hôm sau.\n\nNhóm thử thống nhất giờ trao đổi và cách đánh dấu những việc cần xử lý ngay. Người gửi cũng ghi rõ thời hạn để người nhận chủ động sắp xếp.\n\nTheo bạn, một thỏa thuận nhỏ nào có thể giúp cả nhóm tôn trọng thời gian nghỉ của nhau?"
       },
       {
-        "id": "xe-tin-03",
-        "slug": "xe",
-        "title": "Học sinh biến xe xăng 'cổ lỗ' thành xe điện, tự làm từ phanh đến lắp pin",
-        "summary": "Một nhóm nữ sinh ở Úc đưa chiếc Suzuki Carry đời 1975 trở lại đường phố bằng động cơ điện.",
-        "section": "Ô tô",
-        "publishedAt": "2026-11-19T19:00:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/19/hoc-sinh-bien-xe-xang-thanh-xe-dien-1-1795059145449869310061.jpg",
-          "alt": "Chiếc Suzuki Carry sau khi được học sinh chuyển sang chạy điện. Ảnh: Queenwood"
-        },
-        "content": [
-          "Học sinh trường Queenwood mất bốn năm để hoàn thành chiếc xe tải nhỏ. Các em trực tiếp sửa phần cơ khí, lắp hệ thống điện và giải quyết những yêu cầu an toàn để xe có thể đăng ký lưu hành.",
-          "Dự án bắt đầu năm 2022 với học sinh từ lớp 8 đến lớp 12 tại bang New South Wales. Khi chiếc xe tải nhẹ được đưa về trường, các em phải tìm hiểu cả phần khung, hệ thống phanh và cách bố trí pin. Mỗi công việc đều phục vụ mục tiêu cuối cùng là đưa xe trở lại đường công cộng.",
-          "Một trong những thành viên đầu tiên là Aaliya. Sau khi vào đại học, cô quay lại Queenwood để hướng dẫn học sinh khóa sau. Những dụng cụ và kỹ năng từng dùng để sửa chiếc xe cũ vì thế tiếp tục được sử dụng trong xưởng của trường."
-        ]
+        "id": "cd-04",
+        "topicId": "phu-huynh",
+        "title": "Để con tự chuẩn bị cặp sách, cha mẹ bắt đầu từ đâu?",
+        "author": "An Nhiên · nhân vật demo",
+        "publishedAt": "2026-11-10T19:20:00+07:00",
+        "demoLikes": 39,
+        "content": "Một gia đình trong dữ liệu demo thử để con tự chuẩn bị đồ dùng cho ngày mai. Ban đầu, cha mẹ chỉ cùng con lập một danh sách ngắn thay vì làm hộ.\n\nCó hôm con quên một cuốn vở, cả nhà xem lại bước nào cần thay đổi. Câu chuyện tập trung vào việc lắng nghe và luyện thói quen, không đưa ra quy tắc chung cho mọi trẻ.\n\nBạn muốn chia sẻ trải nghiệm đồng hành cùng con trong một việc nhỏ hằng ngày?"
       },
       {
-        "id": "xe-tin-01",
-        "slug": "xe",
-        "title": "VinFast sắp ra mắt 2 xe máy điện mới",
-        "summary": "VinFast giới thiệu hình ảnh hai mẫu xe máy điện dự kiến ra mắt trong tháng 11-2026.",
-        "section": "Xe máy",
-        "publishedAt": "2026-11-13T00:00:00+07:00",
+        "id": "cd-05",
+        "topicId": "cong-nghe",
+        "title": "Một buổi tối tắt thông báo, bạn sẽ dành thời gian cho điều gì?",
+        "author": "Quang · nhân vật demo",
+        "publishedAt": "2026-11-10T08:00:00+07:00",
+        "demoLikes": 63,
+        "content": "Nhân vật trong câu chuyện minh họa thử tắt các thông báo không cần thiết trong một buổi tối. Thay vì liên tục mở điện thoại, bạn ấy đọc nốt một chương sách.\n\nViệc này không phải lời khuyên phải rời bỏ công nghệ. Bạn ấy vẫn giữ những kênh liên lạc cần thiết và chọn thời gian phù hợp.\n\nNếu có thêm một khoảng yên tĩnh, bạn muốn làm điều gì?"
+      },
+      {
+        "id": "cd-06",
+        "topicId": "noi-di-roi-tinh",
+        "title": "Một kệ sách chung ở hành lang có thể bắt đầu từ vài cuốn cũ",
+        "author": "Khánh Vy · nhân vật demo",
+        "publishedAt": "2026-11-09T16:30:00+07:00",
+        "demoLikes": 46,
         "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/660/471584752817336320/2026/11/13/xe-may-dien-vinfast-moi-1-1794543745320-17945437459331576645318-17945500409812094769299.jpeg",
-          "alt": "Hình ảnh VinFast công bố trước buổi ra mắt. Ảnh: VinFast"
+          "src": "/images/education/library.jpg",
+          "alt": "Ảnh thư viện minh họa cho câu chuyện chia sẻ sách"
         },
-        "content": [
-          "VinFast công bố hình ảnh hé lộ hai mẫu xe máy điện, nhưng tại thời điểm thông tin được đăng, hãng chưa xác nhận tên sản phẩm, giá bán hay thông số của phiên bản thương mại. Đại lý dự đoán hai xe có thể là Rasad và Sadie, với lịch giới thiệu dự kiến ngày 19-11.",
-          "Trong các bản concept giới thiệu trước đó, Rasad mang kiểu dáng maxi-scooter và có công suất dự kiến 7.100 W. Sadie có thân xe gọn hơn và công suất dự kiến 4.500 W. Thông số cuối cùng cần chờ công bố chính thức.",
-          "Ở bản thiết kế ban đầu, Rasad có đầu xe cao và kính chắn gió lớn, trong khi các nét tròn và phần thân nhỏ gọn giúp nhận ra Sadie. Ảnh hé lộ cho thấy một vài chi tiết đã thay đổi so với xe ý tưởng, nên người mua còn phải chờ hãng giới thiệu bản bán ra để đối chiếu."
-        ]
+        "content": "Trong khu trọ giả định, vài người muốn chia sẻ sách nhưng chưa biết đặt ở đâu. Họ hỏi ý kiến người cùng sống trước khi tận dụng một góc hành lang.\n\nKệ nhỏ có giấy ghi cách mượn và trả, đồng thời chừa lối đi thông thoáng. Mọi người bắt đầu với số sách vừa đủ để dễ chăm sóc.\n\nBạn nghĩ một không gian chung cần thỏa thuận điều gì trước khi đặt kệ sách?"
+      },
+      {
+        "id": "cd-07",
+        "topicId": "khoi-nghiep",
+        "title": "Thử một ý tưởng nhỏ trước khi đặt tên cho cửa hàng",
+        "author": "Gia Bảo · nhân vật demo",
+        "publishedAt": "2026-11-09T09:10:00+07:00",
+        "demoLikes": 31,
+        "content": "Hai người bạn trong tình huống demo muốn làm sổ tay thủ công. Thay vì chuẩn bị thật nhiều mẫu, họ thử một số ít để hỏi ý kiến về cách sử dụng.\n\nNhững góp ý về kích thước và giấy viết giúp cả hai hiểu rõ hơn điều mình cần học. Đây là câu chuyện trao đổi ý tưởng, không phải tư vấn đầu tư hay cam kết thu nhập.\n\nBạn từng thay đổi ý tưởng sau khi lắng nghe người sử dụng chưa?"
+      },
+      {
+        "id": "cd-08",
+        "topicId": "sinh-vien",
+        "title": "Tuần đầu ở trọ: cùng bạn cùng phòng thống nhất những gì?",
+        "author": "Bình Minh · nhân vật demo",
+        "publishedAt": "2026-11-08T14:00:00+07:00",
+        "demoLikes": 71,
+        "content": "Trong một phòng trọ giả định, ba người có lịch học khác nhau. Họ dành một buổi trao đổi về giờ yên tĩnh, việc dọn dẹp và cách dùng đồ chung.\n\nThay vì một bảng nội quy dài, mỗi người nêu điều mình cần và thống nhất thử trong một tuần. Những điểm chưa hợp lý được điều chỉnh sau đó.\n\nTheo bạn, cuộc trò chuyện đầu tiên với bạn cùng phòng nên bắt đầu như thế nào?"
+      },
+      {
+        "id": "cd-09",
+        "topicId": "giao-thong",
+        "title": "Đi xe buýt cùng bạn mới: hành trình bớt bỡ ngỡ",
+        "author": "Mai Anh · nhân vật demo",
+        "publishedAt": "2026-11-08T07:30:00+07:00",
+        "demoLikes": 28,
+        "content": "Một sinh viên trong câu chuyện tự biên soạn đi cùng bạn lần đầu sử dụng xe buýt. Cả hai kiểm tra hành trình và dành thêm thời gian cho việc tìm điểm dừng.\n\nĐiều đáng nhớ là có người giải thích từng bước và nhắc giữ gìn không gian chung. Câu chuyện không cung cấp tuyến hay lịch chạy thực tế.\n\nBạn còn nhớ điều khiến mình bỡ ngỡ trong chuyến xe đầu tiên?"
+      },
+      {
+        "id": "cd-10",
+        "topicId": "phu-huynh",
+        "title": "Bữa cơm gia đình có cần một khoảng thời gian không màn hình?",
+        "author": "Thu An · nhân vật demo",
+        "publishedAt": "2026-11-07T18:15:00+07:00",
+        "demoLikes": 52,
+        "image": {
+          "src": "/images/news/thoi-su-2.jpg",
+          "alt": "Tranh gia đình minh họa cho đồ án"
+        },
+        "content": "Gia đình giả định trong bài thử cất điện thoại trong một phần bữa tối. Người lớn cũng thực hiện thỏa thuận như các thành viên nhỏ tuổi.\n\nMọi người kể một chuyện vui hoặc một điều chưa thuận lợi trong ngày. Nếu có việc cần liên lạc, cả nhà trao đổi trước thay vì áp dụng cứng nhắc.\n\nBạn thích bắt đầu câu chuyện ở bàn ăn bằng câu hỏi nào?"
+      },
+      {
+        "id": "cd-11",
+        "topicId": "cong-so",
+        "title": "Người mới cần được hỏi, không chỉ cần một tập tài liệu",
+        "author": "Hải Đăng · nhân vật demo",
+        "publishedAt": "2026-11-07T09:00:00+07:00",
+        "demoLikes": 90,
+        "content": "Trong nhóm công việc minh họa, nhân viên mới được giao tài liệu nhưng ngại đặt câu hỏi. Một đồng nghiệp đề nghị có khoảng trao đổi ngắn mỗi ngày trong tuần đầu.\n\nNhững câu hỏi nhỏ về quy trình được giải thích kịp thời. Người hướng dẫn cũng nhận ra một số tài liệu cần viết rõ hơn.\n\nBạn mong được hỗ trợ điều gì trong những ngày đầu ở một môi trường mới?"
+      },
+      {
+        "id": "cd-12",
+        "topicId": "cong-nghe",
+        "title": "Dọn thư mục ảnh: giữ kỷ niệm mà vẫn tìm lại được",
+        "author": "Lan Chi · nhân vật demo",
+        "publishedAt": "2026-11-06T20:00:00+07:00",
+        "demoLikes": 18,
+        "content": "Một bạn trong dữ liệu demo có nhiều ảnh trùng và khó tìm lại ảnh chuyến đi cũ. Bạn ấy bắt đầu đặt tên thư mục theo năm và sự kiện.\n\nTrước khi xóa, bạn kiểm tra bản sao và chỉ xử lý những tệp mình hiểu rõ. Bài viết là lời gợi chuyện về cách tổ chức, không yêu cầu chia sẻ ảnh cá nhân.\n\nBạn thường sắp xếp kỷ niệm số bằng cách nào?"
+      },
+      {
+        "id": "cd-13",
+        "topicId": "noi-di-roi-tinh",
+        "title": "Một lời cảm ơn viết tay trong khu phố",
+        "author": "Bạn đọc ẩn danh · demo",
+        "publishedAt": "2026-11-06T10:00:00+07:00",
+        "demoLikes": 34,
+        "content": "Câu chuyện giả định bắt đầu từ một mẩu giấy cảm ơn người đã giúp tưới cây. Sau đó, vài người hàng xóm thử ghi lại những việc tử tế nhỏ trong tuần.\n\nKhông ai cần ghi tên hay đăng hình của người khác. Tấm bảng chung chỉ là một cách nhắc nhau trân trọng sự quan tâm gần gũi.\n\nBạn muốn nói lời cảm ơn cho điều nhỏ bé nào hôm nay?"
+      },
+      {
+        "id": "cd-14",
+        "topicId": "khoi-nghiep",
+        "title": "Cùng làm dự án: nói rõ kỳ vọng trước khi bắt đầu",
+        "author": "Tuệ Minh · nhân vật demo",
+        "publishedAt": "2026-11-05T15:45:00+07:00",
+        "demoLikes": 42,
+        "content": "Nhóm bạn trong bài demo muốn làm một sản phẩm học tập. Một người coi đây là bài tập cuối tuần, người khác lại muốn dành cả tháng phát triển.\n\nKhi nói rõ thời gian và mục tiêu, họ chọn một phiên bản nhỏ có thể hoàn thành cùng nhau. Phần việc của từng người được ghi lại để tiện trao đổi.\n\nBạn thường thống nhất kỳ vọng với cộng sự bằng cách nào?"
       }
     ],
-    "du-lich": [
+    "comments": [
       {
-        "id": "du-lich-tin-02",
-        "slug": "du-lich",
-        "title": "Chủ tịch xã miền núi làm web du lịch, khách nước ngoài khen ‘chuẩn tuyệt đối’",
-        "summary": "Du khách đến Kim Phú có thể tra đường đi và giá dịch vụ trên một trang web song ngữ.",
-        "section": "Kinh nghiệm",
-        "publishedAt": "2026-11-21T15:10:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/chu-tich-xa-kim-phu-thuyen-qua-hung-trau-trong-suong-som-ubnd-xa-kim-phu-1795245387640613139621.jpg",
-          "alt": "Thuyền đi qua Hung Trâu, xã Kim Phú, trong sương sớm. Ảnh: UBND xã Kim Phú"
-        },
-        "content": [
-          "Ông Hoàng Tự Quốc Hùng, chủ tịch xã Kim Phú, xây dựng trang Visit Kim Phú khi thấy khách khó tìm thông tin trước chuyến đi. Tại điểm tham quan, khách có thể quét mã để nghe thuyết minh.",
-          "Trang có hai phiên bản tiếng Việt và tiếng Anh. Thay vì phải hỏi riêng từng nơi, khách có thể tra đường tới điểm tham quan, nghe thuyết minh và tìm hiểu giá ăn ở. Thông tin do cán bộ xã kiểm tra trước khi đưa lên; một số cơ sở còn có mã QR gắn với giá đã công bố.",
-          "Một chi tiết quan trọng với người chuẩn bị chuyến đi là xã không đứng ra bán tour hay nhận tiền đặt cọc. Khách liên hệ trực tiếp với hộ kinh doanh trong danh sách. Nếu giá thực tế khác giá niêm yết, người dùng có thể phản ánh lại với xã."
-        ]
+        "id": "seed-comment-1",
+        "postId": "cd-01",
+        "author": "Bạn học · demo",
+        "content": "Nhóm mình thử đổi người tổng hợp mỗi buổi để ai cũng được tham gia.",
+        "createdAt": "2026-11-12T09:00:00+07:00"
       },
       {
-        "id": "du-lich-tin-03",
-        "slug": "du-lich",
-        "title": "Trật tự viên du lịch TP.HCM 'thử nghiệm' hiệu quả ở Vũng Tàu",
-        "summary": "Vũng Tàu thử nghiệm lực lượng trật tự viên để hỗ trợ du khách.",
-        "section": "Kinh nghiệm",
-        "publishedAt": "2026-11-21T13:08:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/179516005110831529075458982338143152907545898233814b753fd82a979e571ca70d9b1510de970-1795234524766968783810.jpg",
-          "alt": "Trật tự viên du lịch làm nhiệm vụ tại Vũng Tàu. Ảnh: L.P."
-        },
-        "content": [
-          "Sau hai tháng triển khai tại phường Vũng Tàu, các trật tự viên vừa hỗ trợ khách vừa góp phần giữ trật tự và mỹ quan tại điểm du lịch.",
-          "Công việc ở 15 chốt trực trải từ hướng dẫn sang đường đến tìm trẻ lạc và trả lại tài sản đánh rơi. Khi xảy ra tai nạn, trật tự viên phối hợp với cảnh sát phân luồng và bảo vệ hiện trường. Các tổ tuần tra cũng nhắc nhở những trường hợp chèo kéo khách ở điểm đông người.",
-          "Vào mùa lễ, lượng khách có thể gấp nhiều lần ngày thường. Đơn vị phụ trách dự kiến điều chỉnh nhân sự theo từng khung giờ và từng địa điểm, chú ý các bãi tắm, tuyến đường ven biển và khoảng thời gian giao ca buổi tối."
-        ]
+        "id": "seed-comment-2",
+        "postId": "cd-03",
+        "author": "Đồng nghiệp · demo",
+        "content": "Ghi rõ thời hạn trong tin nhắn giúp mình sắp xếp công việc dễ hơn.",
+        "createdAt": "2026-11-11T13:00:00+07:00"
       },
       {
-        "id": "du-lich-tin-04",
-        "slug": "du-lich",
-        "title": "Ngày Văn hóa Việt Nam: Đi du lịch Hà Giang xem 3 đêm nghi lễ nhảy lửa huyền bí của người Pà Thẻn",
-        "summary": "Du khách có dịp xem nghệ nhân Pà Thẻn thực hành nghi lễ nhảy lửa trong ba đêm hội.",
-        "section": "Điểm đến",
-        "publishedAt": "2026-11-21T06:22:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/20/2aobordyiewlm1pc13q6frnjp0a8rotia7whdagm-1795193347532412005568.jpg",
-          "alt": "Ông Đỗ Hùng Đức tại ngày hội văn hóa của tỉnh Tuyên Quang. Ảnh: Văn Long"
-        },
-        "content": [
-          "Chương trình diễn ra nhân ngày hội văn hóa các dân tộc ở Tuyên Quang. Nhảy lửa là nghi lễ của người Pà Thẻn đã được ghi danh là di sản văn hóa phi vật thể cấp quốc gia.",
-          "Lễ hội năm 2026 diễn ra từ ngày 22 đến 24-11 tại xã Tân Trịnh. Nghệ nhân và người dân ở nhiều xã cùng tham gia. Sau phần lễ, những người thực hành bước chân trần vào than hồng. Trong đời sống cộng đồng, nghi lễ gắn với việc tạ ơn và cầu bình an, mùa màng tốt lành.",
-          "Từng có thời gian nghi lễ gần như biến mất trong khoảng nửa thế kỷ. Việc khôi phục có sự tham gia của chính người Pà Thẻn và chính quyền địa phương. Với khách đến dự, ba đêm hội còn là dịp tìm hiểu vì sao cộng đồng tiếp tục truyền lại nghi lễ này."
-        ]
-      },
-      {
-        "id": "du-lich-tin-01",
-        "slug": "du-lich",
-        "title": "Dự kiến thu phí khách du lịch nghỉ qua đêm ở Cao nguyên đá Đồng Văn",
-        "summary": "Đề xuất thu phí đối với khách du lịch lưu trú qua đêm tại Cao nguyên đá Đồng Văn.",
-        "section": "Điểm đến",
-        "publishedAt": "2026-11-13T00:00:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/13/base64-17945595556991640367686.jpeg",
-          "alt": "Cảnh quan vùng cao nguyên đá Đồng Văn. Ảnh: Vũ Tuấn"
-        },
-        "content": [
-          "UBND tỉnh Tuyên Quang đang lấy ý kiến về đề án phát triển công viên địa chất, trong đó có phương án thu 30.000 đồng mỗi người cho một đêm lưu trú. Cách tổ chức thu vẫn đang được nghiên cứu; cơ sở lưu trú là một địa điểm dự kiến thu phí.",
-          "Theo phương án được nêu, 60% số thu dự kiến nộp ngân sách để phục vụ bảo vệ và phát triển di sản, 40% dành cho các xã trong vùng công viên. Khoản thu được kỳ vọng hỗ trợ bảo tồn, hạ tầng và trải nghiệm du lịch.",
-          "Đối tượng mà đề án hướng tới gồm khách trong nước và quốc tế ở qua đêm trong vùng công viên. Theo thống kê được công bố cùng đề án, từ 2021 đến 2025, lượng khách và doanh thu du lịch tại đây tăng trung bình 15–20% mỗi năm, cao hơn mức tăng chung khoảng 10% của tỉnh."
-        ]
-      },
-      {
-        "id": "du-lich-tin-05",
-        "slug": "du-lich",
-        "title": "Việt Nam hưởng lợi từ làn sóng tìm kiếm du lịch ẩm thực",
-        "summary": "Món ăn trở thành một lý do để du khách tìm kiếm chuyến đi đến Việt Nam.",
-        "section": "Ẩm thực",
-        "publishedAt": "2026-09-09T16:38:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/9/9/ed9837363d7ebd20e46f-1788939661714291026877.jpg",
-          "alt": "Món ăn trong bài viết về du lịch ẩm thực Việt Nam. Ảnh: Hải Kim"
-        },
-        "content": [
-          "Theo số liệu tìm kiếm trên Trip.com mà Tuổi Trẻ dẫn lại, Việt Nam xếp thứ tư trong số các điểm đến ẩm thực thuộc khu vực châu Á – Thái Bình Dương.",
-          "Trong tám tháng đầu năm 2026, số lượt tìm thông tin ẩm thực trên nền tảng tăng 45% so với cùng kỳ. Hà Nội, TP.HCM và Đà Nẵng đều xuất hiện trong các cụm từ được quan tâm. Số liệu phản ánh hành vi tìm kiếm trên nền tảng, nên cần phân biệt với số khách thực tế đến từng thành phố.",
-          "Khoảng 41% lượt tìm kiếm về đồ ăn dẫn tới việc người dùng xem tiếp các dịch vụ du lịch khác. Ở nhóm nhà hàng cao cấp, danh sách được công bố ghi nhận Gia và KOKI ở Hà Nội, cùng Ănăn Saigon tại TP.HCM, ở hạng Bạch Kim."
-        ]
+        "id": "seed-comment-3",
+        "postId": "cd-11",
+        "author": "Người đọc · demo",
+        "content": "Một người hướng dẫn sẵn sàng lắng nghe sẽ giúp người mới tự tin hơn.",
+        "createdAt": "2026-11-07T11:00:00+07:00"
       }
     ],
-    "van-hoa": [
+    "polls": [
       {
-        "id": "van-hoa-tin-03",
-        "slug": "van-hoa",
-        "title": "Cuộc thi Đi tìm người nấu phở ngon 2026 trở lại, sẽ có Đệ nhất phở sáng tạo",
-        "summary": "Cuộc thi nấu phở năm 2026 mở rộng cơ hội cho những người muốn thử cách chế biến mới.",
-        "section": "Đời sống",
-        "publishedAt": "2026-11-21T14:36:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/screenshot-2026-11-21-at-143009-1795246227544907932435.png",
-          "alt": "Thí sinh Nguyễn Trần Quốc Đạt ở cuộc thi nấu phở năm 2025. Ảnh: Hữu Hạnh"
-        },
-        "content": [
-          "Cuộc thi do Tuổi Trẻ và các đơn vị phối hợp phát động ngày 21-11. Người Việt Nam và người nước ngoài trên 18 tuổi đều có thể dự thi nếu trực tiếp nấu phở.",
-          "Cuộc thi có từ năm 2019, gắn với Ngày của Phở 12-12. Qua các mùa, bên cạnh phở bò và phở gà quen thuộc, người dự mang tới những cách nấu gắn với nguyên liệu địa phương, từ phở ngô ở Hà Giang đến phở khô Gia Lai và phở sâm Ngọc Linh.",
-          "Những người từng đoạt giải Hoa hồi vàng còn tham gia giới thiệu món ăn tại các kỳ Vietnam Phở Festival ở nước ngoài. Hạng mục dành cho món phở sáng tạo năm nay tiếp nối câu chuyện đó bằng một câu hỏi cụ thể cho người thi: đặc sản quê mình có thể góp gì vào một tô phở?"
+        "id": "hoc-tap",
+        "question": "Bạn thích học theo cách nào?",
+        "options": [
+          {
+            "id": "nhom",
+            "label": "Học nhóm, cùng nhau trao đổi",
+            "demoVotes": 18
+          },
+          {
+            "id": "tu-hoc",
+            "label": "Tự học trong không gian yên tĩnh",
+            "demoVotes": 22
+          },
+          {
+            "id": "ket-hop",
+            "label": "Kết hợp tùy nội dung",
+            "demoVotes": 10
+          }
         ]
       },
       {
-        "id": "van-hoa-tin-02",
-        "slug": "van-hoa",
-        "title": "Khai mạc Hội sách Côn Đảo: Báo Tuổi Trẻ trao 40 suất học bổng cho học sinh khó khăn",
-        "summary": "Hội sách Côn Đảo kết hợp trưng bày tư liệu lịch sử với trao học bổng cho học sinh.",
-        "section": "Sách",
-        "publishedAt": "2026-11-21T14:29:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/2aobore8uor7rbhdkobymhivup902jkickyvio5q-17952439513941131754968.jpg",
-          "alt": "Đại biểu tham quan các gian sách ở Côn Đảo. Ảnh: Vũ Phượng"
-        },
-        "content": [
-          "Hội sách mở cửa sáng 21-11 với chủ đề “Huyền thoại Côn Đảo”. Ngoài các không gian đọc, chương trình còn dành 40 suất học bổng cho học sinh có hoàn cảnh khó khăn tại địa phương.",
-          "Người đọc có thể tìm hiểu quá khứ của đảo qua nhật ký, bút tích và hồi ức của các cựu tù chính trị. Một khu trưng bày riêng kể chuyện thời chiến bằng thư từ. Cách sắp đặt những lá thư bên cạnh hình ảnh về biển và di tích đưa người xem về hoàn cảnh mà mỗi trang viết ra đời.",
-          "Hội sách cũng dành chỗ cho sách thiếu nhi. Với học sinh trên đảo, lễ khai mạc vừa là dịp tiếp cận sách ngay tại nơi mình sống, vừa có hoạt động trao học bổng. Chương trình diễn ra trước hai ngày kỷ niệm về di sản và văn hóa vào 23 và 24-11."
+        "id": "di-lai",
+        "question": "Trong tình huống demo, bạn chọn cách nào đến trường?",
+        "options": [
+          {
+            "id": "xe-buyt",
+            "label": "Xe buýt hoặc phương tiện công cộng",
+            "demoVotes": 12
+          },
+          {
+            "id": "xe-dap",
+            "label": "Đi bộ hoặc xe đạp",
+            "demoVotes": 8
+          },
+          {
+            "id": "ca-nhan",
+            "label": "Phương tiện cá nhân",
+            "demoVotes": 10
+          }
         ]
       },
       {
-        "id": "van-hoa-tin-04",
-        "slug": "van-hoa",
-        "title": "Trao hơn 4.000 tư liệu liên quan đến cụ Phan Châu Trinh nhân Ngày Văn hóa Việt Nam",
-        "summary": "Gia tộc Phan Châu Trinh trao một bộ tư liệu số cho đơn vị lưu giữ di sản ở Đà Nẵng.",
-        "section": "Di sản",
-        "publishedAt": "2026-11-21T14:18:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/gia-toc-phan-chau-trinh-edit-rotate-17952459687181070645287.jpg",
-          "alt": "Đại diện gia tộc Phan Châu Trinh bàn giao tư liệu tại Đà Nẵng. Ảnh: Trường Trung"
-        },
-        "content": [
-          "Bộ sưu tập gồm 4.013 tệp ảnh và tư liệu về cuộc đời, hoạt động của nhà yêu nước. Việc bàn giao diễn ra trong chuỗi hoạt động hưởng ứng Ngày Văn hóa Việt Nam.",
-          "Bảo tàng Đà Nẵng tiếp nhận bộ tư liệu vào năm đánh dấu một thế kỷ kể từ khi Phan Châu Trinh qua đời. Đối với gia đình, việc trao tặng mở ra khả năng lưu giữ lâu dài và giúp người nghiên cứu cùng các thế hệ sau tiếp cận những tài liệu về hoạt động của ông.",
-          "Trong đợt tiếp nhận này còn có vật dụng sinh hoạt của cư dân xứ Quảng, hiện vật dân tộc học và tài liệu thời chiến do nhiều gia đình gìn giữ. Con số 4.115 hiện vật, tài liệu của cả đợt vì vậy bao gồm cả phần đóng góp ngoài bộ sưu tập của gia tộc."
-        ]
-      },
-      {
-        "id": "van-hoa-tin-05",
-        "slug": "van-hoa",
-        "title": "Ngày Văn hóa Việt Nam lần đầu tiên: Sân khấu giảm giá vé ‘mua 2 tặng 1’, rạp phim ‘bung deal hết ý’",
-        "summary": "Các sân khấu và rạp phim giới thiệu ưu đãi vé nhân Ngày Văn hóa Việt Nam.",
-        "section": "Đời sống",
-        "publishedAt": "2026-11-21T06:30:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/1460/471584752817336320/2026/11/14/base64-1794646844831779191704.jpeg",
-          "alt": "Cảnh trong vở diễn về Lê Văn Duyệt của sân khấu Idecaf. Ảnh: Linh Đoan"
-        },
-        "content": [
-          "Khán giả có thêm lựa chọn xem kịch và điện ảnh trong dịp 24-11. Một số sân khấu áp dụng chương trình mua hai vé tặng một vé.",
-          "Cách dùng vé khác nhau theo từng nhà hát. Sân khấu Trương Hùng Minh áp dụng ưu đãi cho các vở trong tháng 11, còn ở sân khấu 5B, người mua hai vé nhận phiếu để đổi vé cho lần sau. Người muốn rủ bạn xem cùng cần chú ý điểm khác biệt này khi chọn suất.",
-          "Tại Hà Nội, Nhà hát Tuổi Trẻ lên lịch diễn từ ngày 22 đến 29-11 và giảm 20% giá vé. Khán giả có thể chọn Hồn Trương Ba, da hàng thịt hoặc Quân khu Nam Đồng. Nhà hát Kịch Việt Nam dành vé tặng cho một số suất diễn cụ thể."
-        ]
-      },
-      {
-        "id": "van-hoa-tin-01",
-        "slug": "van-hoa",
-        "title": "Đồng Nai lần đầu tổ chức Tuần Văn hóa - Đại đoàn kết với 24 hoạt động",
-        "summary": "Đồng Nai tổ chức tuần lễ văn hóa và đại đoàn kết với 24 hoạt động.",
-        "section": "Đời sống",
-        "publishedAt": "2026-11-13T00:00:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/13/19-17945495365221625943092.jpg",
-          "alt": "Buổi giới thiệu Tuần Văn hóa – Đại đoàn kết tại Đồng Nai. Ảnh: H.M."
-        },
-        "content": [
-          "Tuần Văn hóa - Đại đoàn kết dự kiến diễn ra từ ngày 18 đến 24-11-2026 với 24 hoạt động về văn hóa, thể thao và du lịch. Chương trình kết nối dịp Ngày hội Đại đoàn kết toàn dân tộc với Ngày Văn hóa Việt Nam.",
-          "Ngoài chương trình nghệ thuật, người tham dự có thể tìm hiểu ẩm thực, sản phẩm địa phương và các nghề truyền thống. Các xã, phường cũng tổ chức hoạt động để người dân ở nhiều khu vực có điều kiện tham gia.",
-          "Đêm khai mạc được bố trí tại công viên Quảng trường ở phường Tân Triều, kết nối với Lộc Thành và Tà Lài. Ở các hoạt động trải nghiệm, khách có thể tìm hiểu nghề gốm Biên Hòa và nghe đờn ca tài tử. Hai không gian riêng giới thiệu văn hóa và món ăn của Đồng Nai."
-        ]
-      }
-    ],
-    "giai-tri": [
-      {
-        "id": "giai-tri-tin-02",
-        "slug": "giai-tri",
-        "title": "Quy tắc Oscar có thể bị phá vỡ trong cuộc đua Phim hay nhất",
-        "summary": "Những phim thuộc nhiều thể loại đang khiến hạng mục cao nhất của Oscar 2027 khó dự đoán.",
-        "section": "Phim",
-        "publishedAt": "2026-11-21T14:25:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2025/7/2/dominic-mclaughlin-harry-potter-3-1751433378414577497174.png",
-          "alt": "Christopher Nolan và tạo hình của Matt Damon trong The Odyssey. Ảnh: AFP/Universal"
-        },
-        "content": [
-          "Bài viết điểm qua các ứng viên như The Odyssey, Project Hail Mary và Wildwood, đồng thời xem xét những tiền lệ của hạng mục Phim hay nhất trước mùa trao giải.",
-          "Nếu phim ra rạp từ mùa hè, liệu đến khi bỏ phiếu các thành viên Viện Hàn lâm còn nhớ đến nó? Trường hợp Oppenheimer là một đối chứng đáng chú ý: phim phát hành tháng 7-2023 nhưng đến tháng 3 năm sau vẫn giành bảy tượng vàng. The Odyssey của Christopher Nolan đang đứng trước phép thử tương tự.",
-          "Các phim làm tiếp một loạt phim lại gặp tiền lệ khác. Trong lịch sử giải, số phần tiếp theo giành giải cao nhất rất ít, dù từng có ngoại lệ như phần hai của Bố già. Với mười chỗ trong danh sách đề cử và nhiều ứng viên còn cạnh tranh, những nhận định hiện tại vẫn chỉ là dự đoán."
-        ]
-      },
-      {
-        "id": "giai-tri-tin-03",
-        "slug": "giai-tri",
-        "title": "'Hoàng hậu tái hôn' dẫn đầu Disney+ toàn cầu",
-        "summary": "Phim giả tưởng Hàn Quốc có Shin Min Ah vươn lên đầu bảng chương trình truyền hình trên Disney+.",
-        "section": "Phim",
-        "publishedAt": "2026-11-21T12:08:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/anh-man-hinh-2026-11-21-luc-115041-17952366856131467262074.png",
-          "alt": "Shin Min Ah trong vai hoàng hậu Navier. Ảnh: Disney+"
-        },
-        "content": [
-          "Theo bảng xếp hạng FlixPatrol được Tuổi Trẻ dẫn lại, Hoàng hậu tái hôn đạt vị trí này sau 17 ngày phát hành.",
-          "Tác phẩm được chuyển thể từ truyện tranh mạng, lấy bối cảnh một triều đình giả tưởng. Navier, nhân vật của Shin Min Ah, phải đối diện với yêu cầu ly hôn khi hoàng đế Sovieshu muốn đến với Rashta. Quyết định của Navier tại thời điểm đó mở ra xung đột chính của bộ phim.",
-          "Cô đề nghị được tái hôn với hoàng tử Heinrey của một đế quốc khác. Bên cạnh câu chuyện tình cảm, khán giả vì thế còn theo dõi lựa chọn của một người đang giữ vị trí hoàng hậu. Phim lên đầu bảng ở nhiều thị trường khác nhau, từ Nhật Bản tới Pháp, Ba Lan và Tây Ban Nha."
-        ]
-      },
-      {
-        "id": "giai-tri-tin-04",
-        "slug": "giai-tri",
-        "title": "James Bond trở lại thế nào sau cái chết trong No Time to Die?",
-        "summary": "Cái kết của No Time to Die đặt ra câu hỏi về cách mở đầu phần phim James Bond tiếp theo.",
-        "section": "Phim",
-        "publishedAt": "2026-11-21T11:45:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/20/robert-pattinsongetty-2-1794876397900-179518571972651242424.jpeg",
-          "alt": "Diễn viên Robert Pattinson. Ảnh: AFP"
-        },
-        "content": [
-          "Daniel Craig khép lại vai diễn khi nhân vật 007 của anh hy sinh. Dòng chữ hẹn James Bond trở lại ở cuối phim khiến cách tiếp nối loạt phim trở thành chủ đề bàn luận.",
-          "Ở hồi kết của phim trước, Bond bị nhiễm các hạt nano có thể gây nguy hiểm cho người thân nếu anh đến gần họ. Anh ở lại căn cứ của Safin khi tên lửa đánh trúng mục tiêu. Chính tình huống này khiến việc viết tiếp câu chuyện phức tạp hơn một lần thay diễn viên thông thường.",
-          "Biên kịch Steven Knight và đạo diễn Denis Villeneuve đứng trước hai hướng kể chuyện: tiếp nối dòng sự kiện cũ hoặc dựng lại nhân vật từ một điểm khởi đầu khác. Bài viết đặt các khả năng ấy cạnh nhau như những giả thuyết; lựa chọn cuối cùng nằm ở kịch bản của phần phim mới."
-        ]
-      },
-      {
-        "id": "giai-tri-tin-01",
-        "slug": "giai-tri",
-        "title": "Giảng viên y khoa trở lại với âm nhạc sau 5 lần thi hát thất bại",
-        "summary": "Bác sĩ Phan Hoàng Hải trở lại với âm nhạc sau những lần tham gia cuộc thi ca hát.",
-        "section": "Âm nhạc",
-        "publishedAt": "2026-11-13T00:00:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/13/base64-1794569072687891923842.jpeg",
-          "alt": "Giảng viên, bác sĩ Phan Hoàng Hải. Ảnh do nhân vật cung cấp"
-        },
-        "content": [
-          "Phan Hoàng Hải từng dự thi Vietnam Idol ba lần và Giọng hát Việt hai lần. Khi đứng trước cơ hội du học và lựa chọn tiếp tục thi hát, anh ưu tiên con đường học tập; năm 2019, anh trở thành giảng viên chính thức tại Trường đại học Y Dược TP.HCM.",
-          "Sau thời gian tập trung vào chuyên môn, anh bắt đầu đầu tư trở lại cho âm nhạc. Dự án đầu tiên mang tên Tiểu tinh cầu gồm năm ca khúc do nhạc sĩ Trần Tuấn Khai sáng tác, với một phần ý tưởng do Hoàng Hải đóng góp.",
-          "Hải từng muốn học thanh nhạc ngay sau phổ thông. Những năm đi học rồi làm việc trong ngành y, anh vẫn thu âm và tham gia Blouse Trắng, nơi các bác sĩ biểu diễn để gây quỹ hỗ trợ người bệnh. Những buổi hát ấy nối quãng thời gian học nghề với lần anh trở lại phòng thu."
-        ]
-      },
-      {
-        "id": "giai-tri-tin-05",
-        "slug": "giai-tri",
-        "title": "Nghệ sĩ Thành Lộc có hai vai diễn trong Giáng Hương: Sân khấu về khuya",
-        "summary": "Thành Lộc đảm nhận hai nhân vật trong vở khai trương kịch đoàn mang tên ông.",
-        "section": "Sân khấu",
-        "publishedAt": "2026-09-18T19:23:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/9/18/thanhloc-kimxuan-1789724069132697961978.jpg",
-          "alt": "Các nghệ sĩ trong vở Giáng Hương: Sân khấu về khuya. Ảnh: Kịch đoàn Thành Lộc"
-        },
-        "content": [
-          "Trong Giáng Hương: Sân khấu về khuya, ông vào vai Quốc Sơn và luân phiên với Hữu Châu ở vai Ba Hoài. Địa điểm biểu diễn là Nhà hát Bến Thành.",
-          "Bản dựng năm 2023 từng có Thành Lộc trong vai chính Lĩnh Nam. Khi dựng lại tác phẩm của Nguyễn Thành Châu, ông giao vai này cho Lương Thế Thành và tự chọn hai nhân vật nhìn gánh hát từ hai vị trí khác nhau. Ông đồng thời đảm nhiệm vai trò đạo diễn.",
-          "Quốc Sơn là một ông chủ khá giả có thể tranh luận với Lĩnh Nam về nghệ thuật. Ba Hoài lại là người làm công trong đoàn, từng trải qua danh vọng và có nỗi niềm riêng. Trước buổi ra mắt dự kiến ngày 30-9, vé của năm suất đầu đã được bán hết."
-        ]
-      }
-    ],
-    "the-thao": [
-      {
-        "id": "the-thao-tin-04",
-        "slug": "the-thao",
-        "title": "Dư luận Thái Lan sốc nặng khi đội nhà mất vé dự giải U17 châu Á",
-        "summary": "Trận thua Iraq trên sân nhà khiến U17 Thái Lan lỡ vòng chung kết châu Á 2027.",
-        "section": "Bóng đá",
-        "publishedAt": "2026-11-21T11:32:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/20/u17-thai-lan-edit-17951862011721583065673.jpg",
-          "alt": "U17 Thái Lan và U17 Iraq trong trận quyết định ngôi đầu bảng B. Ảnh: Changsuek"
-        },
-        "content": [
-          "Thái Lan thắng cả ba lượt đầu nhưng để Iraq vượt lên ở trận quyết định của bảng B. Tỉ số 1-2 khiến đội chủ nhà mất ngôi đầu cùng suất đi tiếp.",
-          "Đội chủ nhà bước vào lượt cuối với chín điểm, hơn Iraq hai điểm và chỉ cần hòa để bảo vệ ngôi đầu. Bàn thua ở phút thứ sáu khiến Thái Lan phải đuổi theo. Họ gỡ hòa bằng phạt đền và có lúc chỉ còn cách tấm vé đi tiếp vài phút thi đấu.",
-          "Bước ngoặt đến ở phút 84 khi Yousif Jale ghi bàn quyết định. Iraq kết thúc vòng loại với mười điểm, còn Thái Lan dừng ở chín. Thể thức chỉ chọn đội đầu bảng khiến ba chiến thắng đầu giải của chủ nhà không đủ bù cho thất bại cuối cùng."
-        ]
-      },
-      {
-        "id": "the-thao-tin-03",
-        "slug": "the-thao",
-        "title": "U17 Việt Nam tự tin ở sân chơi World Cup",
-        "summary": "U17 Việt Nam ghi hai bàn vào lưới Bỉ trong lần đầu dự World Cup ở lứa tuổi này.",
-        "section": "Bóng đá",
-        "publishedAt": "2026-11-21T11:15:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/chu-ngoc-nguyen-luc-17952275277681482060977.jpg",
-          "alt": "Chu Ngọc Nguyễn Lực mang áo số 10 trong trận gặp U17 Bỉ. Ảnh: VFF"
-        },
-        "content": [
-          "Ở trận mở màn bảng G tại Qatar, đội Việt Nam thua 2-3 trước đương kim á quân U17 châu Âu. Khoảng cách một bàn cho thấy hai đội đã bám đuổi nhau về tỉ số.",
-          "Hai pha lập công đến theo những cách ít thấy ở một trận ra quân. Lê Sỹ Bách dùng gót chân dứt điểm, còn Chu Ngọc Nguyễn Lực đưa bóng thẳng vào lưới từ chấm phạt góc. Đại diện Việt Nam ghi bàn từ phút thứ tư và vẫn tìm cách tấn công sau khi đối thủ lật lại thế trận.",
-          "Trước giải, đội đã có hai tháng chuẩn bị cùng huấn luyện viên Cristiano Roland, qua các đợt tập huấn ở Hàn Quốc và UAE rồi sang Qatar sớm. Năm trận giao hữu trong giai đoạn cuối giúp cầu thủ có cơ hội thử sức với đối thủ mạnh trước lần đầu ra sân ở World Cup."
-        ]
-      },
-      {
-        "id": "the-thao-tin-02",
-        "slug": "the-thao",
-        "title": "Tâm điểm bóng đá cuối tuần: Man United chạm trán Liverpool",
-        "summary": "Trận Liverpool gặp Manchester United trên sân Anfield là tâm điểm lịch bóng đá cuối tuần.",
-        "section": "Bóng đá",
-        "publishedAt": "2026-11-21T10:00:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/21/isak-liverpool-edit-17952309252991622261331.jpg",
-          "alt": "Liverpool trước cuộc đối đầu với Manchester United. Ảnh: Reuters"
-        },
-        "content": [
-          "Bài viết tổng hợp các cặp đấu đáng chú ý ở châu Âu. Ngoài cuộc đối đầu tại Anh, lịch thi đấu còn có trận Nice tiếp PSG trên sân Allianz Riviera.",
-          "Trước chuyến làm khách ở Nice, PSG đã thắng bảy trận liên tiếp tại Ligue 1. Đội chủ nhà cũng có lý do để tự tin với năm chiến thắng sau sáu trận gần nhất. Trận này diễn ra lúc 23h15 ngày 21-11 theo giờ Việt Nam, trước trận Newcastle tiếp Arsenal lúc 0h30.",
-          "Tại Tây Ban Nha, Barcelona gặp Villarreal vào 20h ngày 22-11. Sau 12 vòng, đội bóng xứ Catalan có 33 điểm và vừa thắng Atletico Madrid. Người theo dõi nhiều giải vì thế có thể bắt đầu với trận ở Pháp tối thứ bảy rồi chuyển sang các trận Anh và Tây Ban Nha trong ngày chủ nhật."
-        ]
-      },
-      {
-        "id": "the-thao-tin-01",
-        "slug": "the-thao",
-        "title": "Việt Nam vượt Thái Lan, Indonesia và Malaysia ở Olympic trẻ",
-        "summary": "Thành tích của đoàn Việt Nam và các nước Đông Nam Á tại Olympic trẻ Dakar 2026.",
-        "section": "Thể thao học đường",
-        "publishedAt": "2026-11-13T00:00:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/13/nguyen-khac-le-hoang-1-1794576369450422948645.jpg",
-          "alt": "Võ sĩ Nguyễn Khắc Lê Hoàng tại Olympic trẻ. Ảnh: Cục Thể dục thể thao"
-        },
-        "content": [
-          "Tính đến tối 13-11, đoàn Việt Nam có hai huy chương bạc và đứng trên một số đoàn Đông Nam Á nhờ số huy chương bạc. Bảng xếp hạng toàn đại hội lúc đó chưa phải kết quả chung cuộc, dù các vận động viên trong khu vực đã hoàn tất thi đấu.",
-          "Nguyễn Khắc Lê Hoàng giành bạc ở nội dung wushu, còn Dương Văn Hoàng Quy về nhì ở chung kết 200 m bướm nam. Singapore dẫn đầu nhóm Đông Nam Á với một huy chương vàng, một bạc và một đồng.",
-          "Indonesia giành ba huy chương, nhiều hơn Việt Nam một chiếc, nhưng chỉ có một huy chương bạc. Đó là lý do đoàn xếp sau Việt Nam dù tổng số huy chương cao hơn. Đoàn Việt Nam dự đại hội với mười vận động viên ở bảy môn, trong đó có bơi, wushu, xe đạp và vật bãi biển."
-        ]
-      },
-      {
-        "id": "the-thao-tin-05",
-        "slug": "the-thao",
-        "title": "Runner Ngọc Hoa bò về đích ở Giải marathon quốc gia 2026",
-        "summary": "Hoàng Thị Ngọc Hoa nỗ lực hoàn tất cự ly marathon tại giải vô địch quốc gia 2026.",
-        "section": "Chạy bộ",
-        "publishedAt": "2026-03-29T10:37:00+07:00",
-        "image": {
-          "src": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/3/29/ngoc-hoa-1-17747550862821612042573.jpg",
-          "alt": "Hoàng Thị Ngọc Hoa ở đoạn cuối đường chạy marathon. Ảnh: TPM"
-        },
-        "content": [
-          "Vận động viên của Bình Phước kiệt sức ở những mét cuối và phải bò qua vạch đích. Cô đã hoàn thành đường chạy 42,195 km.",
-          "Sáng 29-3 tại Nha Trang, chân chạy sinh năm 2000 đã ở phía trước trong phần lớn cuộc đua. Tới những trăm mét cuối, Phạm Thị Hồng Lệ vượt lên. Khi còn khoảng 200 mét, Ngọc Hoa bắt đầu loạng choạng; đến sát đích, cô ngã xuống mặt đường.",
-          "Kết quả ghi nhận Ngọc Hoa về nhì sau 2 giờ 44 phút 7 giây, còn Hồng Lệ giành chức vô địch với 2 giờ 42 phút 1 giây. Trước giải năm nay, Ngọc Hoa đã bốn lần vô địch marathon quốc gia và từng giành huy chương đồng ở SEA Games 31."
+        "id": "lam-viec",
+        "question": "Bạn thích không gian làm việc nào?",
+        "options": [
+          {
+            "id": "tai-nha",
+            "label": "Tại nhà",
+            "demoVotes": 0
+          },
+          {
+            "id": "van-phong",
+            "label": "Văn phòng",
+            "demoVotes": 0
+          },
+          {
+            "id": "linh-hoat",
+            "label": "Linh hoạt cả hai",
+            "demoVotes": 0
+          }
         ]
       }
     ]

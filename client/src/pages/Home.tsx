@@ -1,16 +1,22 @@
-import { Link, useRouteLoaderData } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import { useAppSelector } from '../store/hooks.ts'
 import HomeFocus from '../components/HomeFocus.tsx'
 import HomeEditorialSections from '../components/HomeEditorialSections.tsx'
 import HotTags from '../components/HotTags.tsx'
 import NewsList from '../components/NewsList.tsx'
+import CategoryStates from '../components/category/CategoryStates.tsx'
+import { useAPI } from '../hooks/useAPI.ts'
 import { newsArticlePath, routes } from '../routing/routes.ts'
-import { selectNewsArticles, selectPopularNews } from '../store/slice/NewsSlice.ts'
+import { newsWithContentPath, normalizeArticles } from '../services/articleDataService.ts'
+import { selectNewsViews, sortPopularNews } from '../store/slice/NewsSlice.ts'
+import { normalizeVideos } from '../services/videoDataService.ts'
 
 export default function Home() {
-    const loaderData = useRouteLoaderData('root') as { newsError?: string } | undefined
-    const news = useAppSelector(selectNewsArticles)
-    const popular = useAppSelector(selectPopularNews)
+    const { status, data, error, retry } = useAPI(newsWithContentPath, normalizeArticles)
+    const { data: videos } = useAPI('/api/videos', normalizeVideos)
+    const views = useAppSelector(selectNewsViews)
+    const news = data ?? []
+    const popular = sortPopularNews(news, views)
     const otherNews = news.slice(9)
     const recommended = otherNews.find((article) => article.guide) ?? otherNews[0]
     const feedNews = otherNews.filter((article) => article.id !== recommended?.id)
@@ -18,11 +24,15 @@ export default function Home() {
 
     return (
         <>
-            {loaderData?.newsError && <div className="container" role="alert" style={{ color: '#ed1c24', marginBottom: 16 }}>Không tải được tin tức: {loaderData.newsError}. Hãy kiểm tra fake API đang chạy.</div>}
-            <HomeFocus articles={news.slice(0, 4)} sideList={news.slice(4, 10)} recommended={recommended} />
+            {status === 'ready' ? (
+                news.length > 0
+                    ? <HomeFocus articles={news.slice(0, 4)} sideList={news.slice(4, 10)} recommended={recommended} />
+                    : <div className="container"><CategoryStates status="empty" /></div>
+            ) : <div className="container"><CategoryStates status={status} error={error} onRetry={retry} /></div>}
             <HotTags />
             <HomeEditorialSections />
-            <NewsList
+            {status === 'ready' && (
+                <NewsList
                     articles={feedNews}
                     sidebar={
                         <>
@@ -40,16 +50,16 @@ export default function Home() {
                                 </div>
                             )}
 
-                            <div className="mn-side-widget">
+                            {videos?.[0] && <div className="mn-side-widget">
                                 <h2 className="tt-section-heading"><Link to={routes.video}>Video &amp; Zoom</Link></h2>
-                                <Link to={routes.video} className="mn-video-teaser">
+                                <a href={videos[0].href} className="mn-video-teaser" target="_blank" rel="noreferrer">
                                     <div className="mn-video-teaser__thumb">
-                                        <img src="/images/education/reading.jpg" alt="Khám phá không gian đọc sách TP.HCM" loading="lazy" />
-                                        <span className="mn-play-badge" aria-hidden="true">▶ 02:45</span>
+                                        {videos[0].image && <img src={videos[0].image} alt="" loading="lazy" />}
+                                        <span className="mn-play-badge" aria-hidden="true">▶</span>
                                     </div>
-                                    <p>Chuyển động TP.HCM: Những không gian đọc sách truyền cảm hứng</p>
-                                </Link>
-                            </div>
+                                    <p>{videos[0].title}</p>
+                                </a>
+                            </div>}
 
                             {guideBoxNews.length > 0 && (
                                 <div className="mn-side-widget">
@@ -66,6 +76,7 @@ export default function Home() {
                         </>
                     }
                 />
+            )}
         </>
     )
 }

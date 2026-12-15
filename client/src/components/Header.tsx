@@ -2,8 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { headerLinks, menu, sectionLinks } from '../data/menu.ts'
 import { newsArticlePath, routes } from '../routing/routes.ts'
-import { useAppSelector } from '../store/hooks.ts'
-import { selectNewsArticles } from '../store/slice/NewsSlice.ts'
+import type { Article } from '../types/Article.ts'
 
 function UtilityIcon({ kind }: { kind: string }) {
     if (kind === 'podcast') {
@@ -44,18 +43,27 @@ export default function Header() {
     const searchInput = useRef<HTMLInputElement>(null)
     const [searchOpen, setSearchOpen] = useState(false)
     const [query, setQuery] = useState('')
-    const articles = useAppSelector(selectNewsArticles)
+    const [articles, setArticles] = useState<Article[]>([])
     const { pathname, search } = useLocation()
     const navigate = useNavigate()
 
-    useEffect(() => { if (searchOpen) searchInput.current?.focus() }, [searchOpen])
+    useEffect(() => {
+        if (!searchOpen) return
+        searchInput.current?.focus()
+        if (articles.length > 0) return
+        let active = true
+        fetch('/api/news?withContent=true')
+            .then((res) => (res.ok ? res.json() : []))
+            .then((data: unknown) => {
+                if (active && Array.isArray(data)) setArticles(data as Article[])
+            })
+            .catch(() => {})
+        return () => { active = false }
+    }, [searchOpen, articles.length])
 
     const trimmed = query.trim().toLowerCase()
     const matches = trimmed
-        ? articles.filter((a) => a.title.toLowerCase().includes(trimmed)
-            || a.zone.toLowerCase().includes(trimmed)
-            || a.sapo.toLowerCase().includes(trimmed)
-            || a.content?.some((paragraph) => paragraph.toLowerCase().includes(trimmed))).slice(0, 6)
+        ? articles.filter((a) => a.title.toLowerCase().includes(trimmed) || a.zone.toLowerCase().includes(trimmed)).slice(0, 6)
         : []
 
     return (
@@ -68,12 +76,10 @@ export default function Header() {
                     </Link>
 
                     <nav aria-label="Tiện ích" className="site-masthead__utilities">
-                        {headerLinks.map(({ title, href, external }) => {
-                            const icon = title === 'Podcast' ? 'podcast' : title === 'YouTube' ? 'youtube' : 'default'
-                            return external
-                                ? <a key={title} href={href} className="site-masthead__util-link"><UtilityIcon kind={icon} /><span>{title}</span></a>
-                                : <NavLink key={title} to={href} className="site-masthead__util-link"><UtilityIcon kind={icon} /><span>{title}</span></NavLink>
-                        })}
+                        {headerLinks.map(({ title, href, external, icon }) => external
+                            ? <a key={title} href={href} className="site-masthead__util-link"><UtilityIcon kind={icon} /><span>{title}</span></a>
+                            : <NavLink key={title} to={href} className="site-masthead__util-link"><UtilityIcon kind={icon} /><span>{title}</span></NavLink>
+                        )}
                         <button
                             type="button"
                             className="site-masthead__icon-btn"
@@ -86,7 +92,6 @@ export default function Header() {
                         <Link className="site-masthead__icon-btn" to={routes.community} aria-label="Bạn đọc & Cộng đồng" title="Bạn đọc">
                             <span className="account-icon" aria-hidden="true" />
                         </Link>
-                        <Link className="site-masthead__subscribe" to={routes.guides}>Đăng ký Tuổi Trẻ Sao</Link>
                     </nav>
                 </div>
 

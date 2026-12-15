@@ -71,7 +71,9 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <p className="site-footer__disclosure">© Demo học tập, không phải trang chính thức của Báo Tuổi Trẻ.</p>
+                <div className="site-footer__copyright">
+                    <p>© Copyright 2026 Báo điện tử Tuổi Trẻ · Đồ án môn học mô phỏng giao diện báo điện tử.</p>
+                </div>
             </div>
         </footer>
     )

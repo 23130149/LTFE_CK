@@ -11,6 +11,8 @@ export interface EditorialArticle {
     publishedAt: string;
     image: { src: string; alt: string };
     content: string[];
+    sourceUrl?: string;
+    contentSource?: 'rss-summary' | 'article-page';
 }
 
 export interface EditorialSection {
@@ -29,4 +31,4 @@ export const editorialSections: readonly EditorialSection[] = [
     { slug: 'giai-tri', path: routes.entertainment, title: 'Giải trí', description: 'Góc nhìn về phim ảnh, âm nhạc và sân khấu.', topics: ['Phim', 'Âm nhạc', 'Sân khấu'], image: '/images/sections/giai-tri.svg' },
     { slug: 'the-thao', path: routes.sports, title: 'Thể thao', description: 'Vận động, tập luyện và tinh thần thể thao mỗi ngày.', topics: ['Bóng đá', 'Chạy bộ', 'Thể thao học đường'], image: '/images/sections/the-thao.svg' },
 ];
-export const EDITORIAL_API_SLUGS: readonly string[] = editorialSections.map((section) => section.slug);
+

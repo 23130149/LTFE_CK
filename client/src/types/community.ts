@@ -32,6 +32,12 @@ export interface CommunityPoll {
     options: readonly { id: string; label: string; demoVotes: number }[];
 }
 
+export interface CommunityData {
+    posts: readonly CommunityPost[];
+    comments: readonly CommunityComment[];
+    polls: readonly CommunityPoll[];
+}
+
 export interface CommunityBrowserState {
     version: 1;
     posts: CommunityPost[];

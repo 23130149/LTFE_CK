@@ -1,10 +1,10 @@
-import { createSelector, createSlice } from '@reduxjs/toolkit'
+import { createSlice } from '@reduxjs/toolkit'
 import type { PayloadAction } from '@reduxjs/toolkit'
 import type { Article } from '../../types/Article.ts'
 import type { RootState } from '../Store.ts'
 
 type NewsViews = Record<number, number>
-type NewsState = { articles: Article[]; views: NewsViews }
+type NewsState = { views: NewsViews }
 
 const storageKey = 'ltfe-ck:news-views:v1'
 
@@ -34,28 +34,22 @@ export function saveNewsViews(views: NewsViews) {
     }
 }
 
-const initialState = (): NewsState => ({ articles: [], views: readNewsViews() })
+const initialState = (): NewsState => ({ views: readNewsViews() })
 
 const newsSlice = createSlice({
     name: 'news',
     initialState,
     reducers: {
-        load: (state, action: PayloadAction<Article[]>) => {
-            state.articles = action.payload
-        },
         countArticleView: (state, action: PayloadAction<number>) => {
             const id = action.payload
-            if (state.articles.some(article => article.id === id)) {
-                state.views[id] = Math.min((state.views[id] ?? 0) + 1, Number.MAX_SAFE_INTEGER)
-            }
+            state.views[id] = Math.min((state.views[id] ?? 0) + 1, Number.MAX_SAFE_INTEGER)
         },
     },
 })
 
-export const { load, countArticleView } = newsSlice.actions
+export const { countArticleView } = newsSlice.actions
 export default newsSlice.reducer
 
-export const selectNewsArticles = (state: RootState) => state.news.articles
 export const selectNewsViews = (state: RootState) => state.news.views
 
 export function getNewsViewCount(article: Article, views: NewsViews) {
@@ -66,8 +60,10 @@ function newestFirst(a: Article, b: Article) {
     return (Date.parse(b.publishedAt ?? '') || 0) - (Date.parse(a.publishedAt ?? '') || 0)
 }
 
-export const selectLatestNews = createSelector([selectNewsArticles], articles => articles.toSorted(newestFirst))
+export function sortLatestNews(articles: Article[]) {
+    return articles.toSorted(newestFirst)
+}
 
-export const selectPopularNews = createSelector([selectNewsArticles, selectNewsViews], (articles, views) =>
-    articles.toSorted((a, b) => getNewsViewCount(b, views) - getNewsViewCount(a, views) || newestFirst(a, b)),
-)
+export function sortPopularNews(articles: Article[], views: NewsViews) {
+    return articles.toSorted((a, b) => getNewsViewCount(b, views) - getNewsViewCount(a, views) || newestFirst(a, b))
+}

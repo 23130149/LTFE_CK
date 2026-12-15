@@ -25,7 +25,13 @@ export const sectionLinks: NavigationItem[] = [
     { title: 'Cộng đồng', href: '/cong-dong' },
 ];
 
-export const menu: NavigationItem[] = [...quickNewsLinks.filter(({ href }) => href !== routes.video), ...sectionLinks];
+export const menu: NavigationItem[] = [
+    { title: 'Mới nhất', href: routes.latest },
+    { title: 'Zoom', href: `${routes.video}?tab=zoom` },
+    { title: 'Xem nhiều', href: routes.popular },
+    { title: 'Video', href: routes.video },
+    ...sectionLinks,
+];
 
 export const newsTopics = {
     economy: 'Diễn đàn Kinh tế mùa Thu',
@@ -39,7 +45,8 @@ export const newsTopics = {
 export const hotTags: string[] = Object.values(newsTopics);
 
 export const headerLinks = [
-    { title: 'Podcast', href: 'https://podcast.tuoitre.vn/', external: true },
-    { title: 'YouTube', href: 'https://www.youtube.com/@baotuoitre', external: true },
-    { title: 'Cần biết', href: routes.guides, external: false },
+    { title: 'Podcast', href: 'https://podcast.tuoitre.vn/', external: true, icon: 'podcast' },
+    { title: 'YouTube', href: 'https://www.youtube.com/@baotuoitre', external: true, icon: 'youtube' },
+    { title: 'Cần biết', href: routes.guides, external: false, icon: 'pin' },
+    { title: 'Quảng cáo', href: '#site-footer', external: true, icon: 'megaphone' },
 ];

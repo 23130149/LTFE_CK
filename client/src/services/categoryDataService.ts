@@ -1,6 +1,5 @@
-import { categoryMessages, educationConfig, realEstateConfig, healthConfig, factCheckConfig, thoiSuConfig, theGioiConfig, phapLuatConfig, kinhDoanhConfig, congNgheConfig } from '../config/categoryConfig.ts';
-import type { CategoryArticle, CategoryLoadOptions, CategorySources } from '../types/category.ts';
-import { EDITORIAL_API_SLUGS } from '../data/editorialSections.ts';
+import { categoryMessages } from '../config/categoryConfig.ts';
+import type { CategoryArticle } from '../types/category.ts';
 
 export class CategoryDataError extends Error {
     constructor() { super(categoryMessages.invalidData); this.name = 'CategoryDataError'; }
@@ -13,6 +12,13 @@ function safeImageSource(value: unknown): string {
     if (source.startsWith('/images/')) return source;
     try { const url = new URL(source); return ['https:', 'http:'].includes(url.protocol) ? url.href : ''; }
     catch { return ''; }
+}
+
+function safeSourceUrl(value: unknown): string | undefined {
+    try {
+        const url = new URL(text(value));
+        return url.protocol === 'https:' && (url.hostname === 'tuoitre.vn' || url.hostname.endsWith('.tuoitre.vn')) ? url.href : undefined;
+    } catch { return undefined; }
 }
 
 export function normalizeCategoryArticles(value: unknown): CategoryArticle[] {
@@ -30,40 +36,8 @@ export function normalizeCategoryArticles(value: unknown): CategoryArticle[] {
             section: text(item.section), publishedAt: date && Number.isFinite(Date.parse(date)) ? date : '',
             path: /^\/[a-z0-9][a-z0-9/-]*$/.test(path) ? path : undefined,
             content: Array.isArray(item.content) ? item.content.map(text).filter(Boolean) : undefined,
+            sourceUrl: safeSourceUrl(item.sourceUrl),
+            contentSource: item.contentSource === 'article-page' ? 'article-page' : 'rss-summary',
             image: { src: safeImageSource(image?.src), alt: text(image?.alt) || title } };
     });
 }
-
-export function createCategoryDataService(sources: CategorySources) {
-    return async (slug: string, { signal }: CategoryLoadOptions = {}): Promise<CategoryArticle[]> => {
-        signal?.throwIfAborted();
-        if (!Object.hasOwn(sources, slug) || typeof sources[slug] !== 'function') throw new CategoryDataError();
-        const data = await sources[slug]({ signal });
-        signal?.throwIfAborted();
-        return normalizeCategoryArticles(data);
-    };
-}
-
-const fetchCategoryFromApi = async (slug: string, signal?: AbortSignal): Promise<unknown> => {
-    const response = await fetch(`/api/categories/${slug}`, { signal });
-    if (!response.ok) throw new Error(categoryMessages.errorDescription);
-    try {
-        return await response.json();
-    } catch (error) {
-        signal?.throwIfAborted();
-        if (error instanceof SyntaxError) throw new CategoryDataError();
-        throw error;
-    }
-};
-
-export const API_CATEGORY_SLUGS: readonly string[] = [
-    thoiSuConfig.slug, theGioiConfig.slug, phapLuatConfig.slug, kinhDoanhConfig.slug, congNgheConfig.slug, educationConfig.slug,
-    realEstateConfig.slug, healthConfig.slug, factCheckConfig.slug,
-    ...EDITORIAL_API_SLUGS,
-];
-
-export const loadCategoryNews = createCategoryDataService(
-    Object.fromEntries(API_CATEGORY_SLUGS.map((slug) => [
-        slug, ({ signal }: CategoryLoadOptions) => fetchCategoryFromApi(slug, signal),
-    ])),
-);

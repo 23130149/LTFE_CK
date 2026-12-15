@@ -10,6 +10,8 @@ export interface Article {
     demoViews?: number;
     guide?: boolean;
     topics?: string[];
+    sourceUrl?: string;
+    contentSource?: 'rss-summary' | 'article-page';
 }
 
 export type { NavigationItem as MenuItem } from './navigation.ts';

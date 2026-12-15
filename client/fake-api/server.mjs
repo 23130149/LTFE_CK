@@ -1,3 +1,4 @@
+import { renderFeed } from './rss.mjs';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 
@@ -17,12 +18,17 @@ function newsDetail(item, categories) {
 createServer(async (request, response) => {
     const url = new URL(request.url, 'http://localhost');
     const categoryMatch = url.pathname.match(/^\/api\/categories\/([a-z-]+)$/);
-    if (request.method !== 'GET' || (!categoryMatch && !['/api/articles', '/api/news', '/api/search/categories'].includes(url.pathname))) {
+    if (request.method !== 'GET' || (!categoryMatch && !['/rss.xml', '/api/articles', '/api/news', '/api/search/categories'].includes(url.pathname))) {
         response.writeHead(404).end();
         return;
     }
     try {
         const data = JSON.parse(await readFile(new URL('./db.json', import.meta.url), 'utf8'));
+        if (url.pathname === '/rss.xml') {
+            const feed = renderFeed(data.categories, process.env.SITE_ORIGIN, process.env.RSS_APPROVED_PATHS);
+            response.writeHead(200, { 'Content-Type': 'application/rss+xml; charset=utf-8', 'Cache-Control': 'no-store' }).end(feed);
+            return;
+        }
         if (url.pathname === '/api/search/categories') {
             const index = Object.fromEntries(Object.entries(data.categories).map(([slug, items]) => [
                 slug, Array.isArray(items) ? items.map(({ id, title, summary, section }) => ({ id, title, summary, section })) : null,

@@ -276,7 +276,6 @@ export function createApiServer(options = {}) {
         const curatedRaw = requestedZone ? data.news.filter((item) => item.zone === requestedZone) : data.news;
         const curated = curatedRaw.map((item) => (withContent ? newsDetail(item, data.categories) : { ...item, dataSource: 'curated-snapshot' }));
 
-        // Merge live RSS first (when available), keeping retained RSS + curated baseline reachable for stable URLs/bookmarks
         let merged = [...rssMapped, ...retainedExtras, ...curated];
 
         if (requestedTopic) {
@@ -306,7 +305,6 @@ export function createApiServer(options = {}) {
         const { items: rssItems, freshness } = await refreshFeedIfNeeded(slug);
         const rssDataSource = freshness.dataSource === 'rss-cache' ? 'rss-cache' : 'rss';
         const rssMapped = rssItems.map((item) => rssItemToCategoryArticle(item, slug, rssDataSource));
-        // Include retained RSS articles only for direct resolution if not already active (keeps list clean while preserving detail routes)
         const activeIds = new Set(rssMapped.map((a) => a.id));
         const retainedExtras = store.getFeedArticles(slug, { includeRetained: true })
             .filter((item) => !activeIds.has(item.id))
@@ -336,7 +334,6 @@ export function createApiServer(options = {}) {
         let anyStale = false;
         let latestFetch = null;
 
-        // Sequential/bounded refresh per slug (respects global max 2 concurrency)
         for (const slug of slugs) {
             const { items, freshness } = await refreshFeedIfNeeded(slug);
             if (freshness.dataSource === 'rss') anyRss = true;
@@ -399,7 +396,6 @@ export function createApiServer(options = {}) {
         for (const [slug, items] of Object.entries(data.categories || {})) {
             const entries = [];
             const seen = new Set();
-            // Include active + retained persisted RSS metadata ONLY under each article's deterministic primarySlug to prevent duplicate Search hits!
             const rssRecords = store.getFeedArticles(slug, { includeRetained: true });
             const meta = store.getFeedMeta(slug);
             if (meta?.lastSuccessfulFetchAt && (!latestFetch || meta.lastSuccessfulFetchAt > latestFetch)) {
@@ -615,7 +611,6 @@ export function createApiServer(options = {}) {
             return;
         }
         if (!ingestor.enabled || !startupWarmSlugs.length) return;
-        // Bounded non-blocking warm of priority feeds only (max 2 concurrent enforced by ingestor)
         for (const slug of startupWarmSlugs) {
             refreshFeedIfNeeded(slug).catch(() => {});
         }

@@ -7,7 +7,6 @@ export const DEFAULT_MAX_ARTICLES = 1500;
 export const DEFAULT_MAX_FEED_ITEMS = 60;
 export const DEFAULT_MAX_STORE_BYTES = 3 * 1024 * 1024;
 
-// Deterministic priority order so canonical primarySlug never depends on which feed finished fetching first.
 export const CANONICAL_SLUG_PRIORITY = Object.freeze([
     'thoi-su',
     'the-gioi',
@@ -188,7 +187,6 @@ export function createMetadataStore(options = {}) {
     let writeQueue = Promise.resolve();
     let writeSeq = 0;
 
-    // Track retired numericIds in-process so an evicted item's numericId is not immediately reused for an unrelated colliding article.
     const retiredNumericIds = new Set();
 
     async function load() {
@@ -244,17 +242,12 @@ export function createMetadataStore(options = {}) {
         for (const [slug, meta] of Object.entries(targetState.feeds)) {
             feedSizes.set(slug, meta.activeIds.length);
             meta.activeIds.forEach((id, pos) => {
-                // Keep highest priority (smallest position / smallest feed) when an article is active in multiple feeds
                 const rank = { pos, feedSize: meta.activeIds.length };
                 const prev = activeDepth.get(id);
                 if (!prev || pos < prev.pos) activeDepth.set(id, rank);
             });
         }
 
-        // Priority to evict:
-        // 1) Inactive (retained-only) articles ALWAYS before active articles
-        // 2) Among inactive articles: oldest lastSeenAt first, then deterministic id
-        // 3) Among active articles (only when unavoidable): tail items of largest feeds first (fair bounded allocation so no single feed is wiped to 0!), then oldest lastSeenAt, then id
         return allIds.sort((a, b) => {
             const aActive = activeDepth.has(a);
             const bActive = activeDepth.has(b);
@@ -267,7 +260,6 @@ export function createMetadataStore(options = {}) {
             }
             const ra = activeDepth.get(a);
             const rb = activeDepth.get(b);
-            // Deeper position in feed evicted first (e.g., item #55 before item #1) -> preserves top items of EVERY feed!
             if (ra.pos !== rb.pos) return rb.pos - ra.pos;
             if (ra.feedSize !== rb.feedSize) return rb.feedSize - ra.feedSize;
             const aTs = Date.parse(targetState.articles[a]?.lastSeenAt || '') || 0;
@@ -297,7 +289,6 @@ export function createMetadataStore(options = {}) {
         capacityDegraded = false;
         capacityWarning = '';
 
-        // 1) Enforce maxArticles ceiling (inactive-first, then fair tail-first among active)
         const currentIds = Object.keys(targetState.articles);
         if (currentIds.length > maxArticles) {
             const ordered = buildEvictionOrder(targetState);
@@ -305,17 +296,14 @@ export function createMetadataStore(options = {}) {
             removeArticleIds(targetState, drop);
         }
 
-        // 2) Enforce strict UTF-8 byte ceiling (no hardcoded 50-item floor; inactive-first, then fair tail-first active)
         let serialized = JSON.stringify(targetState);
         while (Buffer.byteLength(serialized, 'utf8') > maxStoreBytes) {
             const ordered = buildEvictionOrder(targetState);
             if (ordered.length === 0) {
-                // Even an empty articles dictionary exceeds a tiny configured byte limit (feed metadata only)
                 capacityDegraded = true;
                 capacityWarning = `Giới hạn dung lượng (${maxStoreBytes} B) nhỏ hơn phần metadata tối thiểu.`;
                 break;
             }
-            // Drop proportionally when far above limit, or 1-by-1 near boundary to keep maximum valid records <= maxStoreBytes
             const currentBytes = Buffer.byteLength(serialized, 'utf8');
             const excessRatio = (currentBytes - maxStoreBytes) / currentBytes;
             const dropCount = Math.max(1, Math.min(ordered.length, Math.ceil(ordered.length * Math.min(0.35, excessRatio * 1.15))));
@@ -401,7 +389,6 @@ export function createMetadataStore(options = {}) {
         const activeSeen = new Set();
 
         for (const item of incoming) {
-            // Deduplicate across feeds by persisted ID OR normalized sourceUrl so cross-listed RSS articles share ONE canonical identity!
             const existing = state.articles[item.id] || findExistingBySourceUrl(item.sourceUrl);
             const canonicalId = existing?.id || item.id;
             if (activeSeen.has(canonicalId)) continue;
@@ -411,10 +398,8 @@ export function createMetadataStore(options = {}) {
             feedSlugs.add(feedSlug);
             const slugList = [...feedSlugs];
 
-            // Stable deterministic primarySlug (never flip an already-assigned category slug; promote home-only when a category slug appears)
             const primarySlug = resolvePrimarySlug(existing?.primarySlug, slugList);
 
-            // Resolve numericId collision without overwriting any existing or recently-retired numericId
             let numericId = existing?.numericId ?? item.numericId;
             while (
                 (state.numericIndex[String(numericId)] && state.numericIndex[String(numericId)] !== canonicalId)
@@ -430,7 +415,6 @@ export function createMetadataStore(options = {}) {
                 numericId,
                 feedSlugs: slugList,
                 primarySlug,
-                // Preserve first non-'Trang chủ' zone if incoming is from 'home'
                 zone: (item.zone && item.zone !== 'Trang chủ') ? item.zone : (existing?.zone || item.zone),
                 firstSeenAt: existing?.firstSeenAt || nowIso,
                 lastSeenAt: nowIso,
@@ -452,7 +436,6 @@ export function createMetadataStore(options = {}) {
             activeIds.push(canonicalId);
         }
 
-        // Preserve previous IDs in retainedIds so direct article URLs remain resolvable after RSS rolloff
         const retainedSet = new Set(activeIds);
         for (const oldId of prevMeta.retainedIds || []) {
             if (Object.hasOwn(state.articles, oldId) && retainedSet.size < maxFeedItems * 3) {
@@ -487,7 +470,6 @@ export function createMetadataStore(options = {}) {
             lastAttemptedFetchAt: nowIso,
             lastError: String(errorMessage || 'Lỗi kết nối RSS.'),
         };
-        // Persist failure timestamp only if already writable; never overwrite lastSuccessfulFetchAt or activeIds!
         if (writable) await schedulePersist();
         return state.feeds[feedSlug];
     }

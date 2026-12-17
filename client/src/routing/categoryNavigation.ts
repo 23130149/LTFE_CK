@@ -30,6 +30,7 @@ export function getScrollKey(location: Location) {
     return listState?.scrollKey ?? (key === 'default' ? `${pathname}${search}${hash}` : key);
 }
 
+const MAX_SCROLL_ENTRIES = 50;
 const scrollPositions = new Map<string, number>();
 
 export function useCategoryScrollRestoration(enabled: boolean) {
@@ -45,7 +46,12 @@ export function useCategoryScrollRestoration(enabled: boolean) {
             document.getElementById(hash.slice(1))?.scrollIntoView();
         }
         return () => {
+            scrollPositions.delete(key);
             scrollPositions.set(key, window.scrollY);
+            if (scrollPositions.size > MAX_SCROLL_ENTRIES) {
+                const oldestKey = scrollPositions.keys().next().value;
+                if (oldestKey !== undefined) scrollPositions.delete(oldestKey);
+            }
         };
     }, [enabled, key, hash]);
 }

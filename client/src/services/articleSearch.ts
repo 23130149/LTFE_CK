@@ -7,8 +7,29 @@ export function fold(value: string) {
     return value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replaceAll('đ', 'd').trim().replace(/\s+/g, ' ')
 }
 
-function entry(source: string, id: string | number, path: string, title: string, zone: string, summary: string, metadata: string) {
-    return { source, id, path, title, zone, summary, headline: fold(title), keywords: fold([zone, summary, metadata].join(' ')) }
+function entry(
+    source: string,
+    id: string | number,
+    path: string,
+    title: string,
+    zone: string,
+    summary: string,
+    metadata: string,
+    identityKey: string,
+    sourceUrl?: string,
+) {
+    return {
+        source,
+        id,
+        path,
+        title,
+        zone,
+        summary,
+        identityKey,
+        sourceUrl,
+        headline: fold(title),
+        keywords: fold([zone, summary, metadata].join(' ')),
+    }
 }
 
 export type SearchEntry = ReturnType<typeof entry>
@@ -24,7 +45,9 @@ export async function fetchCategoryIndex(signal: AbortSignal) {
         const zone = sectionLinks.find(link => link.href === path)?.title ?? slug
         try {
             for (const item of normalizeCategoryArticles(data[slug])) {
-                entries.push(entry(slug, item.id, categoryArticlePath(path, item.id), item.title, zone, item.summary, item.section))
+                const canonical = item.canonicalPath || categoryArticlePath(path, item.id)
+                const identityKey = item.id.startsWith('rss-') ? `rss:${item.id}` : `path:${canonical}`
+                entries.push(entry(slug, item.id, canonical, item.title, zone, item.summary, item.section, identityKey, item.sourceUrl))
             }
         } catch {
             missing.push(zone)
@@ -34,15 +57,37 @@ export async function fetchCategoryIndex(signal: AbortSignal) {
 }
 
 export function indexArticles(categories: SearchEntry[], news: Article[]) {
-    const byPath = new Map(categories.map(item => [item.path, item]))
+    const byIdentity = new Map<string, SearchEntry>()
+    const seenPaths = new Set<string>()
+    const seenSourceUrls = new Set<string>()
+
+    function add(item: SearchEntry) {
+        if (byIdentity.has(item.identityKey) || seenPaths.has(item.path)) return
+        if (item.sourceUrl && seenSourceUrls.has(item.sourceUrl)) return
+        byIdentity.set(item.identityKey, item)
+        seenPaths.add(item.path)
+        if (item.sourceUrl) seenSourceUrls.add(item.sourceUrl)
+    }
+
+    for (const item of categories) {
+        add(item)
+    }
     for (const item of news) {
         const path = item.canonicalPath ?? newsArticlePath(item.id)
-        if (!byPath.has(path)) {
-            byPath.set(path, entry('news', item.id, path, item.title, item.zone, item.sapo,
-                [...item.topics ?? [], ...item.content ?? []].join(' ')))
-        }
+        const identityKey = item.rssId ? `rss:${item.rssId}` : `path:${path}`
+        add(entry(
+            'news',
+            item.id,
+            path,
+            item.title,
+            item.zone,
+            item.sapo,
+            [...item.topics ?? [], ...item.content ?? []].join(' '),
+            identityKey,
+            item.sourceUrl,
+        ))
     }
-    return [...byPath.values()]
+    return [...byIdentity.values()]
 }
 
 export function searchArticles(index: SearchEntry[], query: string) {

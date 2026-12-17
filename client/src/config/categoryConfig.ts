@@ -62,7 +62,7 @@ export const healthConfig = Object.freeze<CategoryConfig>({
     sidebarTitle: 'Sức khỏe đáng chú ý',
     sidebarDescription: 'Đọc thêm những câu chuyện cùng chủ đề.',
     sidebarNote: 'Danh sách được chọn theo chủ đề. Hãy hỏi nhân viên y tế khi cần tư vấn sức khỏe.',
-    imageCaption: 'Tranh minh họa cho tình huống sức khỏe giả định.',
+    imageCaption: 'Ảnh minh họa cho tình huống sức khỏe giả định.',
 });
 
 export const factCheckConfig = Object.freeze<CategoryConfig>({
@@ -79,7 +79,7 @@ export const factCheckConfig = Object.freeze<CategoryConfig>({
     sidebarTitle: 'Góc đọc thận trọng',
     sidebarDescription: 'Những tình huống minh họa về đường dẫn, hình ảnh và nguồn thông tin.',
     sidebarNote: 'Nhãn dùng để phân nhóm bài viết theo chủ đề.',
-    imageCaption: 'Tranh minh họa cho tình huống giả định về kiểm chứng thông tin.',
+    imageCaption: 'Ảnh minh họa cho tình huống giả định về kiểm chứng thông tin.',
 });
 
 export const educationConfig = Object.freeze<CategoryConfig>({

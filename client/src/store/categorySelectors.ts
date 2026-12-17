@@ -16,7 +16,8 @@ const DEFAULT_SELECTION: CategorySelection = {}
 const selectArticleList = (articles: CategoryArticle[]) => articles
 const selectOptions = (_articles: CategoryArticle[], options: CategorySelection = DEFAULT_SELECTION) => options
 
-export const selectCategoryArticles = (state: RootState, slug: string) => state.categoryNews[slug] ?? NO_ARTICLES
+export const selectCategoryArticles = (state: RootState, slug: string) => state.categoryNews.bySlug[slug] ?? NO_ARTICLES
+export const selectCategoryMeta = (state: RootState, slug: string) => state.categoryNews.meta[slug]
 
 export function selectRelatedCategoryArticles(articles: CategoryArticle[], article?: CategoryArticle) {
     return article

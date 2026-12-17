@@ -4,20 +4,20 @@ import { routes } from '../routing/routes.ts'
 
 export default function Footer() {
     const footerNav = [
-        { title: 'Trang chủ', href: routes.home, end: true },
-        ...quickNewsLinks.map((item) => ({ ...item, end: false })),
-        ...sectionLinks.map((item) => ({ ...item, end: false })),
+        { title: 'Trang chủ', href: routes.home, end: true, external: false },
+        ...quickNewsLinks.map((item) => ({ ...item, end: false, external: Boolean(item.external) })),
+        ...sectionLinks.map((item) => ({ ...item, end: false, external: false })),
     ]
 
     return (
-        <footer className="site-footer" id="site-footer">
+        <footer className="site-footer" id="site-footer" tabIndex={-1}>
             <div className="container">
                 <div className="site-footer__bar">
                     <nav aria-label="Danh mục chân trang">
                         <ul className="site-footer__quick">
-                            {footerNav.map(({ title, href, end }) => (
+                            {footerNav.map(({ title, href, end, external }) => (
                                 <li key={href}>
-                                    <NavLink to={href} end={end}>{title}</NavLink>
+                                    {external ? <a href={href}>{title}</a> : <NavLink to={href} end={end}>{title}</NavLink>}
                                 </li>
                             ))}
                         </ul>
@@ -26,7 +26,7 @@ export default function Footer() {
 
                 <div className="site-footer__content">
                     <div className="site-footer__brand">
-                        <Link to={routes.home} className="site-footer__logo" aria-label="Tuổi Trẻ · Trang chủ">
+                        <Link to={routes.home} className="site-footer__logo" aria-label="Trang chủ · Nguồn tham khảo Tuổi Trẻ">
                             <img src="/tuoi-tre-logo.svg" alt="Tuổi Trẻ" />
                             <span>CƠ QUAN BÁO VÀ PHÁT THANH, TRUYỀN HÌNH TP.HCM</span>
                         </Link>
@@ -45,10 +45,10 @@ export default function Footer() {
                         <p>Hotline: 0918.033.133 - Email: tto@tuoitre.com.vn</p>
                         <p>Quảng cáo: 028.39974848</p>
                         <ul className="site-footer__policy">
-                            <li><Link to={routes.guides}>Thông tin tòa soạn</Link></li>
-                            <li><Link to={routes.factCheck}>Điều khoản bảo mật</Link></li>
+                            <li><a href="https://tuoitre.vn/thong-tin-toa-soan.htm" target="_blank" rel="noopener noreferrer">Thông tin tòa soạn</a></li>
+                            <li><span>Điều khoản bảo mật</span></li>
                             <li><Link to={routes.community}>Liên hệ góp ý</Link></li>
-                            <li><Link to={routes.latest}>RSS</Link></li>
+                            <li><a href="/rss.xml">RSS</a></li>
                         </ul>
                     </div>
 

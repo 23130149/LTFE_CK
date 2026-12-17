@@ -51,3 +51,9 @@ Desktop.ini
 *-private.pem
 id_rsa
 id_ed25519
+
+# Local Docker releases and backups
+/releases/
+/backups/
+/clientnewfromfriend/
+client/fake-api/.rss-store.json*

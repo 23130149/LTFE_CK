@@ -21,7 +21,8 @@ export default function Category() {
 
     const guides = useAppSelector(selectGuides)
     const hotTags = useAppSelector(selectNewsTopics)
-    const { newsError } = useRouteLoaderData('root') as { newsError: string }
+    const rootData = useRouteLoaderData('root') as { newsError?: string } | undefined
+    const newsError = rootData?.newsError ?? ''
     const item = menu.find(entry => entry.href === path)
     let title: string
     let articles = news

@@ -26,19 +26,12 @@ export default function HomeFocus({ articles, sideList, recommended }: Props) {
                 <aside className="section__hf-list" aria-label="Tin đáng chú ý">
                     <div className="hf-utility-row">
                         <p className="time-d">{today}</p>
-                        <p className="hf-weather" title="Thời tiết TP. Hồ Chí Minh">
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-                                <circle cx="12" cy="12" r="4" />
-                                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
-                            </svg>
-                            <span>TP.HCM · 26°-34°C</span>
-                        </p>
                     </div>
 
                     {spotlight && (
                         <div className="hf-spotlight">
                             <span className="hf-spotlight__label">GÓC NHÌN</span>
-                            <Link to={newsArticlePath(spotlight.id)} className="hf-spotlight__link">
+                            <Link to={spotlight.canonicalPath ?? newsArticlePath(spotlight.id)} className="hf-spotlight__link">
                                 <span className="hf-spotlight__avatar" aria-hidden="true">TT</span>
                                 <span className="hf-spotlight__title">{spotlight.title}</span>
                             </Link>
@@ -47,7 +40,7 @@ export default function HomeFocus({ articles, sideList, recommended }: Props) {
 
                     {headlines.map((a) => (
                         <div key={a.id} className="box-category-item side-item">
-                            <Link to={newsArticlePath(a.id)} className="box-category-link-title">{a.title}</Link>
+                            <Link to={a.canonicalPath ?? newsArticlePath(a.id)} className="box-category-link-title">{a.title}</Link>
                         </div>
                     ))}
                 </aside>
@@ -59,12 +52,11 @@ export default function HomeFocus({ articles, sideList, recommended }: Props) {
                         </div>
                     )}
                     <div className="focus-grid">
-                        {subFeatures.map((a, i) => (
+                        {subFeatures.map((a) => (
                             <div key={a.id} className="focus-sub-item">
                                 <ArticleCard
                                     article={a}
                                     showSapo={false}
-                                    badge={i === 1 ? 'NÓNG' : i === 2 ? 'Phân tích' : undefined}
                                 />
                             </div>
                         ))}
@@ -76,17 +68,6 @@ export default function HomeFocus({ articles, sideList, recommended }: Props) {
                         <div className="hf-side-box">
                             <h2 id="home-recommendation-heading" className="tt-section-heading">Đáng đọc</h2>
                             <ArticleCard article={recommended} />
-                        </div>
-                        <div className="hf-market-box" aria-label="Số liệu thị trường tham khảo">
-                            <div className="hf-market-box__head">
-                                <h3>Thị trường</h3>
-                                <span>Cập nhật</span>
-                            </div>
-                            <ul>
-                                <li><span>Giá vàng SJC</span><strong>84,20 - 86,70 tr</strong></li>
-                                <li><span>USD / VND</span><strong>25.180 - 25.490</strong></li>
-                                <li><span>VN-Index</span><strong className="is-up">1.276,40 (+0,4%)</strong></li>
-                            </ul>
                         </div>
                     </aside>
                 )}

@@ -3,6 +3,7 @@ import { routes } from '../routing/routes.ts';
 
 export const quickNewsLinks: NavigationItem[] = [
     { title: 'Mới nhất', href: routes.latest },
+    { title: 'Zoom', href: 'https://tuoitre.vn/short-video.htm', external: true },
     { title: 'Xem nhiều', href: routes.popular },
     { title: 'Video', href: routes.video },
 ];
@@ -25,7 +26,7 @@ export const sectionLinks: NavigationItem[] = [
     { title: 'Cộng đồng', href: '/cong-dong' },
 ];
 
-export const menu: NavigationItem[] = [...quickNewsLinks.filter(({ href }) => href !== routes.video), ...sectionLinks];
+export const menu: NavigationItem[] = [...quickNewsLinks, ...sectionLinks];
 
 export const newsTopics = {
     economy: 'Diễn đàn Kinh tế mùa Thu',
@@ -42,4 +43,5 @@ export const headerLinks = [
     { title: 'Podcast', href: 'https://podcast.tuoitre.vn/', external: true },
     { title: 'YouTube', href: 'https://www.youtube.com/@baotuoitre', external: true },
     { title: 'Cần biết', href: routes.guides, external: false },
+    { title: 'Quảng cáo', href: '#site-footer', external: true },
 ];

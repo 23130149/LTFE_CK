@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { editorialSections } from '../data/editorialSections.ts';
 import { useCategoryNews } from '../hooks/useCategoryNews.ts';
 import { editorialArticlePath } from '../routing/routes.ts';
-import { loadCategoryNews } from '../services/categoryDataService.ts';
+import { loadCategoryNewsWithMeta } from '../services/categoryDataService.ts';
 import CategoryImage from './category/CategoryImage.tsx';
 
 export default function HomeEditorialSections() {
@@ -12,7 +12,7 @@ export default function HomeEditorialSections() {
 }
 
 function HomeEditorialSection({ section }: { section: (typeof editorialSections)[number] }) {
-    const { status, articles, error, retry } = useCategoryNews(section.slug, loadCategoryNews);
+    const { status, articles, error, retry } = useCategoryNews(section.slug, loadCategoryNewsWithMeta);
     const [lead, ...supporting] = articles.slice(0, 3);
     const headingId = `home-section-${section.slug}`;
 

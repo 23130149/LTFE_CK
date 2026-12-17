@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Link, NavLink, useLocation, useNavigate, useRevalidator, useRouteLoaderData } from 'react-router-dom'
+import { Link, NavLink, useNavigate, useRevalidator, useRouteLoaderData } from 'react-router-dom'
 import { headerLinks, menu, sectionLinks } from '../data/menu.ts'
 import { fetchCategoryIndex, indexArticles, searchArticles } from '../services/articleSearch.ts'
 import { routes } from '../routing/routes.ts'
@@ -47,24 +47,31 @@ export default function Header() {
     const [searchOpen, setSearchOpen] = useState(false)
     const [query, setQuery] = useState('')
     const articles = useAppSelector(selectNewsArticles)
-    const { pathname, search } = useLocation()
     const navigate = useNavigate()
 
     useEffect(() => { if (searchOpen) searchInput.current?.focus() }, [searchOpen])
 
-    const { newsError } = useRouteLoaderData('root') as { newsError: string }
+    const rootData = useRouteLoaderData('root') as { newsError?: string } | undefined
+    const newsError = rootData?.newsError ?? ''
     const revalidator = useRevalidator()
-    const [catalog, setCatalog] = useState<Awaited<ReturnType<typeof fetchCategoryIndex>>>()
+    const [catalog, setCatalog] = useState<Awaited<ReturnType<typeof fetchCategoryIndex>> & { fetchedAt: number }>()
+    const [retryNonce, setRetryNonce] = useState(0)
+    const catalogRef = useRef(catalog)
     useEffect(() => {
-        if (!searchOpen || catalog) return
+        catalogRef.current = catalog
+    }, [catalog])
+    useEffect(() => {
+        if (!searchOpen) return
+        const current = catalogRef.current
+        if (current && (Date.now() - current.fetchedAt) < 180_000) return
         const controller = new AbortController()
         fetchCategoryIndex(controller.signal).then(result => {
-            if (!controller.signal.aborted) setCatalog(result)
+            if (!controller.signal.aborted) setCatalog({ ...result, fetchedAt: Date.now() })
         }).catch(() => {
-            if (!controller.signal.aborted) setCatalog({ entries: [], missing: ['chuyên mục'] })
+            if (!controller.signal.aborted && !catalogRef.current) setCatalog({ entries: [], missing: ['chuyên mục'], fetchedAt: 0 })
         })
         return () => controller.abort()
-    }, [searchOpen, catalog])
+    }, [searchOpen, retryNonce])
 
     const index = useMemo(() => catalog ? indexArticles(catalog.entries, articles) : [], [articles, catalog])
     const trimmed = query.trim()
@@ -72,7 +79,9 @@ export default function Header() {
     const incomplete = newsError || catalog?.missing.length
     const matches = loading ? [] : searchArticles(index, trimmed)
     function retry() {
+        catalogRef.current = undefined
         setCatalog(undefined)
+        setRetryNonce(value => value + 1)
         if (newsError) void revalidator.revalidate()
     }
 
@@ -80,14 +89,14 @@ export default function Header() {
         <>
             <header className="site-masthead" id="site-top" tabIndex={-1}>
                 <div className="container site-masthead__inner">
-                    <Link to={routes.home} className="site-wordmark" aria-label="Tuổi Trẻ · Trang chủ">
+                    <Link to={routes.home} className="site-wordmark" aria-label="Trang chủ · Nguồn tham khảo Tuổi Trẻ">
                         <img src="/tuoi-tre-logo.svg" alt="Tuổi Trẻ" />
                         <span className="site-wordmark__tagline">CƠ QUAN BÁO VÀ PHÁT THANH, TRUYỀN HÌNH TP.HCM</span>
                     </Link>
 
                     <nav aria-label="Tiện ích" className="site-masthead__utilities">
                         {headerLinks.map(({ title, href, external }) => {
-                            const icon = title === 'Podcast' ? 'podcast' : title === 'YouTube' ? 'youtube' : 'default'
+                            const icon = title === 'Podcast' ? 'podcast' : title === 'YouTube' ? 'youtube' : title === 'Cần biết' ? 'pin' : 'megaphone'
                             return external
                                 ? <a key={title} href={href} className="site-masthead__util-link"><UtilityIcon kind={icon} /><span>{title}</span></a>
                                 : <NavLink key={title} to={href} className="site-masthead__util-link"><UtilityIcon kind={icon} /><span>{title}</span></NavLink>
@@ -173,21 +182,19 @@ export default function Header() {
                         <span aria-hidden="true" className="site-nav__home-icon" />
                     </NavLink>
                     <ul className="site-nav__list">
-                        {menu.map(({ title, href }) => {
-                            const isZoom = title === 'Zoom'
-                            const isActiveZoom = isZoom && pathname === routes.video && search.includes('tab=zoom')
-                            return (
-                                <li key={title}>
-                                    <NavLink
-                                        to={href}
-                                        className={isZoom ? 'site-nav__zoom' : undefined}
-                                        aria-current={isActiveZoom ? 'page' : undefined}
-                                    >
+                        {menu.map(({ title, href, external }) => (
+                            <li key={title}>
+                                {external ? (
+                                    <a href={href} className={title === 'Zoom' ? 'site-nav__zoom' : undefined}>
+                                        {title}
+                                    </a>
+                                ) : (
+                                    <NavLink to={href}>
                                         {title}
                                     </NavLink>
-                                </li>
-                            )
-                        })}
+                                )}
+                            </li>
+                        ))}
                     </ul>
                     <button
                         type="button"
@@ -201,6 +208,12 @@ export default function Header() {
                     <div ref={directory} id="site-section-directory" popover="auto" className="site-nav__directory">
                         <h2>Tất cả chuyên mục</h2>
                         <ul>
+                            <li>
+                                <NavLink to={routes.video} onClick={() => directory.current?.hidePopover()}>Video</NavLink>
+                            </li>
+                            <li>
+                                <a href="https://tuoitre.vn/short-video.htm" onClick={() => directory.current?.hidePopover()}>Zoom</a>
+                            </li>
                             {sectionLinks.map(({ title, href }) => (
                                 <li key={href}>
                                     <NavLink to={href} onClick={() => directory.current?.hidePopover()}>{title}</NavLink>
@@ -210,6 +223,12 @@ export default function Header() {
                     </div>
                 </div>
             </nav>
+
+            <div className="site-notice">
+                <div className="container">
+                    <span>Nguồn tham khảo: Báo điện tử Tuổi Trẻ (tuoitre.vn) · Trang không thuộc hệ thống chính thức của Báo Tuổi Trẻ.</span>
+                </div>
+            </div>
         </>
     )
 }

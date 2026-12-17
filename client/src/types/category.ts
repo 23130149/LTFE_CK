@@ -5,13 +5,28 @@ export interface CategoryImageData {
 
 export interface CategoryArticle {
     id: string;
+    numericId?: number;
     title: string;
     summary: string;
     section: string;
     publishedAt: string;
     image: CategoryImageData;
     path?: string;
+    canonicalPath?: string;
     content?: string[];
+    sourceUrl?: string;
+    author?: string;
+    dataSource?: 'rss' | 'rss-cache' | 'curated-snapshot';
+}
+
+export interface CategoryFreshnessMeta {
+    fetchedAt: number;
+    dataSource: 'rss' | 'rss-cache' | 'curated-snapshot';
+    stale: boolean;
+    refreshStatus: string;
+    lastSuccessfulFetchAt: string | null;
+    emptyFeed?: boolean;
+    networkError?: boolean;
 }
 
 export type CategoryLayout = 'classic' | 'thoi-su' | 'magazine';

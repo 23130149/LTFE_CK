@@ -1,20 +1,28 @@
-import { useState, type Dispatch, type SetStateAction } from 'react'
+import { useMemo, useState } from 'react'
 import type { SectionArticle } from '../../types/Article.ts'
 import ArticleLink from '../../components/section/ArticleLink.tsx'
+import { toggleArticleBookmark } from '../../store/bookmarksPersistence.ts'
+import { useAppSelector } from '../../store/hooks.ts'
+import { selectSavedArticles } from '../../store/slice/BookmarksSlice.ts'
 import Thumb from './Thumb.tsx'
 
 const pad = (n: number) => String(n).padStart(2, '0')
 
-type SavedIds = Set<string | number>
 interface Props {
     articles: SectionArticle[]
     hot: SectionArticle[]
-    savedIds: SavedIds
-    setSavedIds: Dispatch<SetStateAction<SavedIds>>
+    categoryTitle?: string
 }
 
-export default function ThoiSuLayout({ articles, hot, savedIds, setSavedIds }: Props) {
+export default function ThoiSuLayout({ articles, hot, categoryTitle = 'Thời sự' }: Props) {
     const [showAll, setShowAll] = useState(false)
+    const [busyKey, setBusyKey] = useState<string | null>(null)
+    const savedArticles = useAppSelector(selectSavedArticles)
+    const savedKeys = useMemo(() => new Set(savedArticles.map((item) => item.key)), [savedArticles])
+    const savedInSectionCount = useMemo(
+        () => articles.filter((a) => a.href && savedKeys.has(a.href)).length,
+        [articles, savedKeys],
+    )
     const [hero, ...rest] = articles
     const topRight = rest.slice(0, 2)
     const ranked = rest.slice(2, 4)
@@ -24,12 +32,21 @@ export default function ThoiSuLayout({ articles, hot, savedIds, setSavedIds }: P
         setShowAll(true)
         document.getElementById('section-latest')?.scrollIntoView({ block: 'start' })
     }
-    const toggleSaved = (id: string | number) => setSavedIds((previous) => {
-        const next = new Set(previous)
-        if (next.has(id)) next.delete(id)
-        else next.add(id)
-        return next
-    })
+    const toggleSaved = async (article: SectionArticle) => {
+        const key = article.href
+        if (!key || busyKey === key) return
+        setBusyKey(key)
+        try {
+            await toggleArticleBookmark({
+                key,
+                title: article.title,
+                zone: categoryTitle,
+                summary: article.sapo,
+            })
+        } finally {
+            setBusyKey(null)
+        }
+    }
 
     return (
         <>
@@ -103,8 +120,15 @@ export default function ThoiSuLayout({ articles, hot, savedIds, setSavedIds }: P
                                 {a.sapo && <p>{a.sapo}</p>}
                                 <span className="sec-time">{a.time}</span>
                             </div>
-                            <button type="button" className="sec-save" aria-label={`${savedIds.has(a.id) ? 'Bỏ lưu' : 'Lưu bài'}: ${a.title}`} aria-pressed={savedIds.has(a.id)} onClick={() => toggleSaved(a.id)}>
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                            <button
+                                type="button"
+                                className="sec-save"
+                                aria-label={`${a.href && savedKeys.has(a.href) ? 'Bỏ lưu' : 'Lưu bài'}: ${a.title}`}
+                                aria-pressed={Boolean(a.href && savedKeys.has(a.href))}
+                                disabled={Boolean(a.href && busyKey === a.href)}
+                                onClick={() => void toggleSaved(a)}
+                            >
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill={a.href && savedKeys.has(a.href) ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2" aria-hidden="true">
                                     <path d="M6 3h12v18l-6-4-6 4z" />
                                 </svg>
                             </button>
@@ -125,7 +149,9 @@ export default function ThoiSuLayout({ articles, hot, savedIds, setSavedIds }: P
                             </li>
                         ))}
                     </ol>
-                    <p className="sec-time" role="status">{savedIds.size} bài đã lưu tạm trong trang này.</p>
+                    <p className="sec-time" role="status">
+                        {savedInSectionCount} bài đã lưu trong mục này.
+                    </p>
                 </aside>
             </div>
         </>

@@ -12,26 +12,25 @@ interface Props {
     badge?: string
 }
 
-const FALLBACK_IMAGE = '/images/education/classroom.jpg'
-
 export default function ArticleCard({ article, showSapo = true, priority = false, viewCount, badge }: Props) {
-    const url = newsArticlePath(article.id)
+    const url = article.canonicalPath ?? newsArticlePath(article.id)
     const zoneHref = menu.find((m) => m.title === article.zone)?.href
-    const [imgSrc, setImgSrc] = useState(article.image || FALLBACK_IMAGE)
+    const [failedSrc, setFailedSrc] = useState('')
+    const hasImage = Boolean(article.image && failedSrc !== article.image)
 
     return (
         <article className="box-category-item">
-            <Link to={url} className="box-category-link-with-avatar img-resize">
-                <img
-                    src={imgSrc}
-                    alt={article.title}
-                    loading={priority ? 'eager' : 'lazy'}
-                    referrerPolicy="no-referrer"
-                    onError={() => {
-                        if (imgSrc !== FALLBACK_IMAGE) setImgSrc(FALLBACK_IMAGE)
-                    }}
-                />
-            </Link>
+            {hasImage && (
+                <Link to={url} className="box-category-link-with-avatar img-resize">
+                    <img
+                        src={article.image}
+                        alt={article.title}
+                        loading={priority ? 'eager' : 'lazy'}
+                        referrerPolicy="no-referrer"
+                        onError={() => setFailedSrc(article.image)}
+                    />
+                </Link>
+            )}
             <div className="box-category-content">
                 <h3 className="box-category-title-text">
                     {badge && <span className="tt-badge">{badge}</span>}
@@ -44,7 +43,7 @@ export default function ArticleCard({ article, showSapo = true, priority = false
                     <time className="box-category-time" dateTime={article.publishedAt}>{article.time}</time>
                     {viewCount !== undefined && <span className="box-category-time news-views">{viewCount} lượt xem</span>}
                 </div>
-                {showSapo && <p className="box-category-sapo">{article.sapo}</p>}
+                {showSapo && article.sapo && <p className="box-category-sapo">{article.sapo}</p>}
             </div>
         </article>
     )

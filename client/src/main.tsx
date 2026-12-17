@@ -7,6 +7,8 @@ import './styles/home.css'
 import './styles/category.css'
 import './styles/editorial.css'
 import './styles/site-chrome.css'
+import './styles/reader-tools.css'
+import './styles/reading.css'
 
 const rootElement = document.getElementById('root')
 if (!rootElement) throw new Error('Missing root element')

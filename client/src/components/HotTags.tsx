@@ -18,8 +18,8 @@ export default function HotTags() {
                     {topics.map((t) => <Link key={t} to={newsTopicPath(t)} className="item">{t}</Link>)}
                 </div>
                 <div className="ht-actions">
-                    <Link to={routes.community} className="ht-action-pill">Hotline: 0918.033.133</Link>
-                    <a href="#site-footer" className="ht-action-pill">Quảng cáo</a>
+                    <Link to={routes.community} className="ht-action-pill">Góp ý &amp; Cộng đồng</Link>
+                    <a href="#site-footer" className="ht-action-pill">Thông tin dự án</a>
                 </div>
             </div>
         </div>
